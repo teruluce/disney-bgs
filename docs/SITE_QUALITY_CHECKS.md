@@ -83,3 +83,21 @@ The script resizes without cropping or color adjustment, preserves the profile I
 `node scripts/reading_smoke.cjs` checks the 24 non-home reader pages at 320/390/640/641/767/768/1366 px. Set `BGS_BROWSER` to chromium, firefox or webkit. It covers native skip links, main landmarks, table keyboard scrolling and visible focus, no-JavaScript use, image decode, targeted axe rules and overflow. The browser CI matrix runs it with pinned development-only Playwright/axe packages and installed CJK fallback fonts. `BGS_TEST_FONTS=normal` enables a separate normal-font run; default runs block Google Fonts.
 
 For UI-only preservation checks, explicitly choose the pre-change commit: `python scripts/check_reading_preservation.py --base <SHA>`. This is an opt-in comparison for this refactor, not a ban on future editorial changes. See [READING_QUALITY.md](READING_QUALITY.md) for scope and remaining verification limits.
+
+## Responsive article photography (2026-11-30)
+
+`scripts/display-images.json` records display-only JPEGs and their originals,
+widths and quality (88). The existing generator rebuilds them without cropping,
+color changes, EXIF/GPS or upscaling; ICC profiles and originals are preserved.
+Most photographs now have 640/800/1200px candidates where narrower than their
+source, plus the original. The individually curated American Waterfront and
+MiraCosta sets, small maps, illustrations and card crops retain their own sets.
+Fantasy Springs retains its 1000px portrait candidate.
+
+Lazy images use `sizes="auto, …"` with explicit intrinsic dimensions and a
+fallback for browsers without auto sizing. Eager images use the existing frame's
+viewport sizes. Home and Small World image preloads mirror `srcset` and `sizes`
+to avoid duplicate full-size requests. `check_site.py` now checks these invariants.
+Noto Serif JP requests use variable weight ranges with the same font files;
+retain page-specific typography and verify normal and fallback fonts separately.
+Measurements and scope are recorded in `docs/performance/20261130.md`.

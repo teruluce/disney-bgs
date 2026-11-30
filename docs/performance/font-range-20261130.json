@@ -1,0 +1,41 @@
+[
+  {
+    "before": "300;400;500",
+    "after": "300..500",
+    "bytes": [
+      343314,
+      114934
+    ],
+    "same_font_urls": true,
+    "url_counts": [
+      124,
+      124
+    ]
+  },
+  {
+    "before": "400;500;600;700",
+    "after": "400..700",
+    "bytes": [
+      457752,
+      114934
+    ],
+    "same_font_urls": true,
+    "url_counts": [
+      124,
+      124
+    ]
+  },
+  {
+    "before": "200;300;400",
+    "after": "200..400",
+    "bytes": [
+      343314,
+      114934
+    ],
+    "same_font_urls": true,
+    "url_counts": [
+      124,
+      124
+    ]
+  }
+]

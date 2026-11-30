@@ -7,6 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 COMMANDS = (
     [sys.executable, "scripts/seo_audit.py"],
+    [sys.executable, "scripts/check_display_images.py"],
     [sys.executable, "scripts/update_share_links.py", "--check"],
     [sys.executable, "scripts/check_archive.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],

@@ -1813,3 +1813,15 @@
 - 公開確認追記。最終ヘッド `e394a27` の [PR CI](https://github.com/teruluce/disney-bgs/actions/runs/45329725832) は静的SEO・Chromium・Firefox・WebKitの4件すべて成功。2026年11月24日13:58 JSTにマージ。マージコミットは [`7b65e26`](https://github.com/teruluce/disney-bgs/commit/7b65e2648792c6f8e9235213cc5737e215d7c9df)。
 - [GitHub Pagesのビルド・デプロイ](https://github.com/teruluce/disney-bgs/actions/runs/45330026873) 成功。HTTPSで取得した記事・トップ・サイトマップ・専用CSS／JSはマージ済みファイルとバイト単位で一致。[公開記事](https://teruluce.github.io/disney-bgs/bgs-smallworld.html) のDOMを確定稿と再照合し、題・副題・135ブロックすべてが一致。公開ページの7画面幅で目次、写真4点、人物カード4件、キーボード操作とフォーカス復帰を確認。JSエラー、横スクロールなし。320pxと1440pxで記事・人物ダイアログのaxe対象ルール違反なし。PC・タブレット・スマートフォンはブラウザの画面幅で検証。実機とXへの実投稿は対象外。
 - ローカル回帰検査はサイト全体243条件、トップ16条件、読者ページ182条件が成功。Pagesの自動ワークフローには `actions/upload-artifact@v4` のNode.js 20非推奨通知があり、ビルドとデプロイはいずれも成功。
+
+### 2026-11-30（UTC）— Codex-BGS-20261130 / 表示速度・レスポンシブ画像配信
+
+- main `5214b92`、必読4文書、技術監査記録とPR #161、品質検査手順を確認。開始時の未マージPRなし。今回の運営者指示は、全検査成功・意図しない変更なしを条件にPR作成からマージ・公開後検証まで承認。Disney Discoveryのリポジトリは操作していない。
+- 原画像と既存の画像資産・フォントをバイト単位で保持して、表示用640/800/1200px（原寸未満のみ）の候補を追加。55画像要素のsrcset/sizesを追加・拡張。独自紙面、裁断、ICC、既存Fantasy Springsの1000px、個別制作済みAmerican Waterfront/MiraCostaセットを維持。品質88・Lanczos・progressive、EXIF/GPSなし。台帳146派生画像を既存生成手順へ統合。Home/Small Worldはレスポンシブ先読みを同期。Tomorrowlandはauto sizingによる高さ変化を検出し、原写真の寸法明示で補正。
+- Noto Serif JPは同じフォントURL124件を保つ可変ウェイト範囲指定でCSS本文を約343→115KB（圧縮前）へ削減。実書体の5ページは範囲指定前後でピクセル一致。使用していない欧文要求2ページを削除し、Tomorrowlandのgstatic preconnectを補足。既存の書体、ウェイト上限下限、swapを維持。
+- 全27公開ページの画像容量・実表示寸法・優先度・画像選択、全24記事の文脈リンクを点検。Indyのcanonical・サイトマップ・OGP・構造化データ・外部からの内部リンクに不整合なし。考察章の自己リンクをRagingの該当章へ修正し、Tomorrowlandに未来観を共有するPort Discoveryを1件追加。他の本文・固有名詞・出典・クレジット・日時・URL・既存ID・JSON-LDは保持。新規候補と先読みの整合検査を既存CI入口へ追加。
+- 390×844px/DPR 2、下り1.6Mbps・遅延150ms・CPU4倍・キャッシュなし・Google Fonts遮断で前後交互に各3回。RagingのLCP中央値4.232→1.904秒、初期画像413,273→92,102B（77.7%減）。Home画像168,231→104,786B、Small World236,671→63,435B。HomeのLCP中央値は2.780→2.928秒で改善を断定しない。別レイアウト検査との同時実行による時間変動があり、フィールド性能や一律改善を主張しない。
+- 静的SEO27ページ・警告0、共有26件、台帳24記事、Python40件、画像検査、差分検査が成功。既存Chromiumは243条件・トップ16条件・読者182条件に成功。資料室のnpm test、依存関係導入後のバンドルと模擬ランタイム2件も成功。27ページ×390/768/1440pxの全画像デコード・アニメーション停止比較で写真の枠・配置は1px以内一致、横はみ出しなし。比較画像と写真領域を目視し、原寸を高密度PC用候補に保持。詳細な判断・数値・画像台帳・関連リンク点検・測定限界は [測定記録](performance/20261130.md)、比較画像は `.github/review/responsive-20261130/`。
+- 実機、フィールドLCP、検索エンジンの再取得、SNS実投稿は未検証。CI・マージ・公開結果は [PR #162](https://github.com/teruluce/disney-bgs/pull/162) に記録する。
+
+- 末尾の追加関連記事も3画面幅で目視し、Tomorrowlandの紙色・インク色と共通の記録リンクの44px操作領域を適用。既存本文・写真の枠への影響なし。
