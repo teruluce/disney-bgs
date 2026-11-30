@@ -1,0 +1,566 @@
+[
+  {
+    "file": "bgs-raging.html",
+    "run": 0,
+    "port": 8766,
+    "lcp": {
+      "ms": 4168,
+      "src": "raging-camp.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp.jpeg",
+        "bytes": 413273
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-raging.html",
+    "run": 0,
+    "port": 8765,
+    "lcp": {
+      "ms": 1660,
+      "src": "raging-camp-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp-display-800.jpg",
+        "bytes": 92102
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-raging.html",
+    "run": 1,
+    "port": 8766,
+    "lcp": {
+      "ms": 4232,
+      "src": "raging-camp.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp.jpeg",
+        "bytes": 413273
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-raging.html",
+    "run": 1,
+    "port": 8765,
+    "lcp": {
+      "ms": 1904,
+      "src": "raging-camp-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp-display-800.jpg",
+        "bytes": 92102
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-raging.html",
+    "run": 2,
+    "port": 8766,
+    "lcp": {
+      "ms": 4252,
+      "src": "raging-camp.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp.jpeg",
+        "bytes": 413273
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-raging.html",
+    "run": 2,
+    "port": 8765,
+    "lcp": {
+      "ms": 3304,
+      "src": "raging-camp-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "raging-camp-display-800.jpg",
+        "bytes": 92102
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 0,
+    "port": 8766,
+    "lcp": {
+      "ms": 2824,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 0,
+    "port": 8765,
+    "lcp": {
+      "ms": 2416,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 1,
+    "port": 8766,
+    "lcp": {
+      "ms": 3344,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 1,
+    "port": 8765,
+    "lcp": {
+      "ms": 2644,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 2,
+    "port": 8766,
+    "lcp": {
+      "ms": 3272,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-indy.html",
+    "run": 2,
+    "port": 8765,
+    "lcp": {
+      "ms": 2976,
+      "src": null,
+      "tag": "H1",
+      "text": "Indiana Jones Adventure"
+    },
+    "images": [
+      {
+        "name": "indy-temple-display-800.jpg",
+        "bytes": 141569
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 0,
+    "port": 8766,
+    "lcp": {
+      "ms": 2668,
+      "src": "tot-exterior-archive.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive.jpg",
+        "bytes": 167631
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 0,
+    "port": 8765,
+    "lcp": {
+      "ms": 2836,
+      "src": "tot-exterior-archive-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive-display-800.jpg",
+        "bytes": 104186
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 1,
+    "port": 8766,
+    "lcp": {
+      "ms": 2836,
+      "src": "tot-exterior-archive.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive.jpg",
+        "bytes": 167631
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 1,
+    "port": 8765,
+    "lcp": {
+      "ms": 3544,
+      "src": "tot-exterior-archive-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive-display-800.jpg",
+        "bytes": 104186
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 2,
+    "port": 8766,
+    "lcp": {
+      "ms": 2780,
+      "src": "tot-exterior-archive.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive.jpg",
+        "bytes": 167631
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "index.html",
+    "run": 2,
+    "port": 8765,
+    "lcp": {
+      "ms": 2928,
+      "src": "tot-exterior-archive-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "tot-exterior-archive-display-800.jpg",
+        "bytes": 104186
+      },
+      {
+        "name": "favicon.png",
+        "bytes": 600
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 0,
+    "port": 8766,
+    "lcp": {
+      "ms": 2492,
+      "src": "smallworld-exterior-day.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day.jpeg",
+        "bytes": 236671
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 0,
+    "port": 8765,
+    "lcp": {
+      "ms": 2620,
+      "src": "smallworld-exterior-day-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day-display-640.jpg",
+        "bytes": 63435
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 1,
+    "port": 8766,
+    "lcp": {
+      "ms": 4672,
+      "src": "smallworld-exterior-day.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day.jpeg",
+        "bytes": 236671
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 1,
+    "port": 8765,
+    "lcp": {
+      "ms": 2592,
+      "src": "smallworld-exterior-day-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day-display-640.jpg",
+        "bytes": 63435
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 2,
+    "port": 8766,
+    "lcp": {
+      "ms": 2780,
+      "src": "smallworld-exterior-day.jpeg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day.jpeg",
+        "bytes": 236671
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "run": 2,
+    "port": 8765,
+    "lcp": {
+      "ms": 2700,
+      "src": "smallworld-exterior-day-display-800.jpg",
+      "tag": "IMG",
+      "text": ""
+    },
+    "images": [
+      {
+        "name": "smallworld-exterior-day-display-640.jpg",
+        "bytes": 63435
+      }
+    ],
+    "fonts": 0
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 0,
+    "port": 8766,
+    "lcp": {
+      "ms": 2952,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior.jpeg",
+        "bytes": 323491
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 0,
+    "port": 8765,
+    "lcp": {
+      "ms": 2536,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior-display-800.jpg",
+        "bytes": 114053
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 1,
+    "port": 8766,
+    "lcp": {
+      "ms": 2908,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior.jpeg",
+        "bytes": 323491
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 1,
+    "port": 8765,
+    "lcp": {
+      "ms": 2724,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior-display-800.jpg",
+        "bytes": 114053
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 2,
+    "port": 8766,
+    "lcp": {
+      "ms": 3200,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior.jpeg",
+        "bytes": 323491
+      }
+    ],
+    "fonts": 255728
+  },
+  {
+    "file": "bgs-btm.html",
+    "run": 2,
+    "port": 8765,
+    "lcp": {
+      "ms": 2460,
+      "src": null,
+      "tag": "P",
+      "text": "赤い岩山から戻った列車には、機関士の姿がありません。駅舎に残る道具と山を巡る言い伝えから、この鉱山で起きたことをたどりま"
+    },
+    "images": [
+      {
+        "name": "btm-exterior-display-800.jpg",
+        "bytes": 114053
+      }
+    ],
+    "fonts": 255728
+  }
+]

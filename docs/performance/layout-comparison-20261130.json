@@ -1,0 +1,4982 @@
+[
+  {
+    "file": "bgs-americanwaterfront.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 4838.3125
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 348,
+          "height": 214.96875,
+          "x": 21,
+          "y": 5697.71875
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 348,
+          "height": 177.078125,
+          "x": 21,
+          "y": 12068.21875
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 13047.109375
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 348,
+          "height": 377.390625,
+          "x": 21,
+          "y": 14573.484375
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 348,
+          "height": 348,
+          "x": 21,
+          "y": 17432.765625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 4838.3125
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 348,
+          "height": 214.96875,
+          "x": 21,
+          "y": 5697.71875
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 348,
+          "height": 177.078125,
+          "x": 21,
+          "y": 12068.21875
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 13047.109375
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 348,
+          "height": 377.390625,
+          "x": 21,
+          "y": 14573.484375
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 348,
+          "height": 348,
+          "x": 21,
+          "y": 17432.765625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-bb.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "bb-castle.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 918.34375
+        },
+        {
+          "src": "bb-entrance.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1796.1875
+        },
+        {
+          "src": "bb-staircase.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 4029.765625
+        },
+        {
+          "src": "bb-dance.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 7059.421875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "bb-castle-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 918.34375
+        },
+        {
+          "src": "bb-entrance-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1796.1875
+        },
+        {
+          "src": "bb-staircase-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 4029.765625
+        },
+        {
+          "src": "bb-dance-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 7059.421875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-btm.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "btm-exterior.jpeg",
+          "width": 348,
+          "height": 194.921875,
+          "x": 21,
+          "y": 1072.375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "btm-exterior-display-800.jpg",
+          "width": 348,
+          "height": 194.921875,
+          "x": 21,
+          "y": 1072.375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-electricalparade.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy.jpeg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 2125.21875
+        },
+        {
+          "src": "tdl-ep-donald.jpeg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 4991.8125
+        },
+        {
+          "src": "tdl-ep-chipdale.jpeg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 7571.046875
+        },
+        {
+          "src": "tdl-ep-train.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 11727.765625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy-display-800.jpg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 2125.21875
+        },
+        {
+          "src": "tdl-ep-donald-display-800.jpg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 4991.8125
+        },
+        {
+          "src": "tdl-ep-chipdale-display-800.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 7571.046875
+        },
+        {
+          "src": "tdl-ep-train-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 11727.765625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-fs.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-800.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 979.515625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-800.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 979.515625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-genesis.html",
+    "width": 390,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-haunted.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "haunted-exterior.jpg",
+          "width": 348,
+          "height": 194.921875,
+          "x": 21,
+          "y": 911.875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "haunted-exterior-display-800.jpg",
+          "width": 348,
+          "height": 194.921875,
+          "x": 21,
+          "y": 911.875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-indy.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "indy-temple-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 868.796875
+        },
+        {
+          "src": "indy-plane-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 2598.203125
+        },
+        {
+          "src": "indy-footprint-display-800.jpg",
+          "width": 348,
+          "height": 194.78125,
+          "x": 21,
+          "y": 3142.109375
+        },
+        {
+          "src": "indy-queue-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 4973.953125
+        },
+        {
+          "src": "indy-altar-display-800.jpg",
+          "width": 348,
+          "height": 194.796875,
+          "x": 21,
+          "y": 5202.71875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "indy-temple-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 868.796875
+        },
+        {
+          "src": "indy-plane-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 2598.203125
+        },
+        {
+          "src": "indy-footprint-display-800.jpg",
+          "width": 348,
+          "height": 194.78125,
+          "x": 21,
+          "y": 3142.109375
+        },
+        {
+          "src": "indy-queue-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 4973.953125
+        },
+        {
+          "src": "indy-altar-display-800.jpg",
+          "width": 348,
+          "height": 194.796875,
+          "x": 21,
+          "y": 5202.71875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-miracosta.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "zambini-restaurant-800.jpg",
+          "width": 348,
+          "height": 435.5,
+          "x": 21,
+          "y": 1680.359375
+        },
+        {
+          "src": "miracosta-streets-800.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 4153.640625
+        },
+        {
+          "src": "miracosta-lobby-800.jpg",
+          "width": 348,
+          "height": 435.5,
+          "x": 21,
+          "y": 6395.375
+        },
+        {
+          "src": "miracosta-ceiling-800.jpg",
+          "width": 348,
+          "height": 233.421875,
+          "x": 21,
+          "y": 7183.25
+        },
+        {
+          "src": "miracosta-harbor-night-800.jpg",
+          "width": 348,
+          "height": 173,
+          "x": 21,
+          "y": 8564.96875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "zambini-restaurant-800.jpg",
+          "width": 348,
+          "height": 435.5,
+          "x": 21,
+          "y": 1680.359375
+        },
+        {
+          "src": "miracosta-streets-800.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 4153.640625
+        },
+        {
+          "src": "miracosta-lobby-800.jpg",
+          "width": 348,
+          "height": 435.5,
+          "x": 21,
+          "y": 6395.375
+        },
+        {
+          "src": "miracosta-ceiling-800.jpg",
+          "width": 348,
+          "height": 233.421875,
+          "x": 21,
+          "y": 7183.25
+        },
+        {
+          "src": "miracosta-harbor-night-800.jpg",
+          "width": 348,
+          "height": 173,
+          "x": 21,
+          "y": 8564.96875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-mysterious-island.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 350,
+          "height": 234,
+          "x": 20,
+          "y": 5498.53125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 350,
+          "height": 234,
+          "x": 20,
+          "y": 5498.53125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-origins.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1082.390625
+        },
+        {
+          "src": "origins-aquasphere.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 5524.96875
+        },
+        {
+          "src": "origins-columbia-day.jpeg",
+          "width": 348,
+          "height": 173,
+          "x": 21,
+          "y": 8012.9375
+        },
+        {
+          "src": "origins-columbia-night.jpeg",
+          "width": 348,
+          "height": 231.40625,
+          "x": 21,
+          "y": 8263.21875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1082.390625
+        },
+        {
+          "src": "origins-aquasphere-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 5524.96875
+        },
+        {
+          "src": "origins-columbia-day-display-800.jpg",
+          "width": 348,
+          "height": 173,
+          "x": 21,
+          "y": 8012.9375
+        },
+        {
+          "src": "origins-columbia-night-display-800.jpg",
+          "width": 348,
+          "height": 231.40625,
+          "x": 21,
+          "y": 8263.21875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-portdiscovery.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "aquatopia-entrance.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1124.953125
+        },
+        {
+          "src": "aquatopia-boarding-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 4343.15625
+        },
+        {
+          "src": "aquatopia-pool.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 5303.28125
+        },
+        {
+          "src": "aquatopia-vehicles.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 6389.171875
+        },
+        {
+          "src": "aquatopia-night.jpeg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 12771.546875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aquatopia-entrance-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1124.953125
+        },
+        {
+          "src": "aquatopia-boarding-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 4343.15625
+        },
+        {
+          "src": "aquatopia-pool-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 5303.28125
+        },
+        {
+          "src": "aquatopia-vehicles-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 6389.171875
+        },
+        {
+          "src": "aquatopia-night-display-800.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 12771.546875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-raging.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "raging-camp.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 757.4375
+        },
+        {
+          "src": "raging-altar.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 2971.15625
+        },
+        {
+          "src": "raging-warning.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 4405.71875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "raging-camp-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 757.4375
+        },
+        {
+          "src": "raging-altar-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 2971.15625
+        },
+        {
+          "src": "raging-warning-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 4405.71875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sea.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 314,
+          "height": 175.75,
+          "x": 38,
+          "y": 11933.171875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 314,
+          "height": 175.75,
+          "x": 38,
+          "y": 11933.171875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sindbad.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1143.671875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1143.671875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sm.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "sm-day.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1047.796875
+        },
+        {
+          "src": "sm-night-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 9744.453125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "sm-day-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1047.796875
+        },
+        {
+          "src": "sm-night-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 9744.453125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day.jpeg",
+          "width": 315.5185546875,
+          "height": 181.11459350585938,
+          "x": 37.42620086669922,
+          "y": 265.3663330078125
+        },
+        {
+          "src": "smallworld-queue.jpeg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 10672.546875
+        },
+        {
+          "src": "smallworld-groot.jpeg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 14606.515625
+        },
+        {
+          "src": "smallworld-exterior-night-display-800.jpg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 16898.203125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day-display-640.jpg",
+          "width": 315.52020263671875,
+          "height": 181.20834350585938,
+          "x": 37.42538070678711,
+          "y": 265.3663330078125
+        },
+        {
+          "src": "smallworld-queue-display-800.jpg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 10672.640625
+        },
+        {
+          "src": "smallworld-groot-display-800.jpg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 14606.609375
+        },
+        {
+          "src": "smallworld-exterior-night-display-800.jpg",
+          "width": 358.796875,
+          "height": 201.71875,
+          "x": 15.59375,
+          "y": 16898.296875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-soarin.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "soarin-exterior.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1074.046875
+        },
+        {
+          "src": "soarin-interior.jpeg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 8317.03125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "soarin-exterior-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1074.046875
+        },
+        {
+          "src": "soarin-interior-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 8317.03125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-spatial-epic.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1077.3125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 348,
+          "height": 194.875,
+          "x": 21,
+          "y": 1077.3125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tdlhistory.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1801.765625
+        },
+        {
+          "src": "tdl-castle-ribbon.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 4884.734375
+        },
+        {
+          "src": "tdl-rainbow-dancer.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 6623.75
+        },
+        {
+          "src": "tdl-ep-chipdale.jpg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 7511.921875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1801.765625
+        },
+        {
+          "src": "tdl-castle-ribbon-display-800.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 4884.734375
+        },
+        {
+          "src": "tdl-rainbow-dancer-display-800.jpg",
+          "width": 348,
+          "height": 464.65625,
+          "x": 21,
+          "y": 6623.75
+        },
+        {
+          "src": "tdl-ep-chipdale-display-800.jpg",
+          "width": 348,
+          "height": 464.546875,
+          "x": 21,
+          "y": 7511.921875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tl.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tl-space-day.jpeg",
+          "width": 356,
+          "height": 266.90625,
+          "x": 17,
+          "y": 981.734375
+        },
+        {
+          "src": "tl-space-night.jpeg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 2687.9375
+        },
+        {
+          "src": "tl-space-station.jpeg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 2984.4375
+        },
+        {
+          "src": "tl-buzz.jpeg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 7062.484375
+        },
+        {
+          "src": "new-space-mountain.jpg",
+          "width": 356,
+          "height": 206.640625,
+          "x": 17,
+          "y": 12246.8125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tl-space-day-display-800.jpg",
+          "width": 356,
+          "height": 266.90625,
+          "x": 17,
+          "y": 981.734375
+        },
+        {
+          "src": "tl-space-night-display-800.jpg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 2687.9375
+        },
+        {
+          "src": "tl-space-station-display-800.jpg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 2984.4375
+        },
+        {
+          "src": "tl-buzz-display-800.jpg",
+          "width": 356,
+          "height": 266.5,
+          "x": 17,
+          "y": 7062.484375
+        },
+        {
+          "src": "new-space-mountain-display-800.jpg",
+          "width": 356,
+          "height": 206.640625,
+          "x": 17,
+          "y": 12246.8125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tot.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 136,
+          "y": 121
+        },
+        {
+          "src": "tot-exterior-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1169.703125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 136,
+          "y": 121
+        },
+        {
+          "src": "tot-exterior-display-800.jpg",
+          "width": 348,
+          "height": 194.765625,
+          "x": 21,
+          "y": 1169.703125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-worldbazaar.html",
+    "width": 390,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "cinderella-castle.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny.jpg",
+          "width": 348,
+          "height": 260.578125,
+          "x": 21,
+          "y": 1096.953125
+        },
+        {
+          "src": "cinderella-tower-front.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 1801.390625
+        },
+        {
+          "src": "cinderella-castle-plaza.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 3182.640625
+        },
+        {
+          "src": "cinderella-castle-reflection.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 4001.359375
+        },
+        {
+          "src": "cinderella-castle-40th-night.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 4797.4375
+        },
+        {
+          "src": "cinderella-inside-queue.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 5616.640625
+        },
+        {
+          "src": "cinderella-hall-ceiling.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 5951.171875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny-display-800.jpg",
+          "width": 348,
+          "height": 260.578125,
+          "x": 21,
+          "y": 1096.953125
+        },
+        {
+          "src": "cinderella-tower-front-display-800.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 1801.390625
+        },
+        {
+          "src": "cinderella-castle-plaza-display-800.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 3182.640625
+        },
+        {
+          "src": "cinderella-castle-reflection-display-800.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 4001.359375
+        },
+        {
+          "src": "cinderella-castle-40th-night-display-800.jpg",
+          "width": 348,
+          "height": 260.5,
+          "x": 21,
+          "y": 4797.4375
+        },
+        {
+          "src": "cinderella-inside-queue-display-800.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 5616.640625
+        },
+        {
+          "src": "cinderella-hall-ceiling-display-800.jpg",
+          "width": 348,
+          "height": 260.359375,
+          "x": 21,
+          "y": 5951.171875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "index.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 349,
+          "height": 195.4375,
+          "x": 20.5,
+          "y": 390.21875
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 3105.875
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 3557.796875
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4009.71875
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4461.640625
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4890.8125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 5342.734375
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 5794.65625
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 6223.828125
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 6653
+        },
+        {
+          "src": "origins-card.png",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7104.921875
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7556.84375
+        },
+        {
+          "src": "miracosta-harbor-night-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7986.015625
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 8437.9375
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 8889.859375
+        },
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 9319.03125
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 9770.953125
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 10222.875
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 10674.796875
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11126.71875
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11555.890625
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11985.0625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-exterior-archive-display-800.jpg",
+          "width": 349,
+          "height": 195.4375,
+          "x": 20.5,
+          "y": 390.21875
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 3105.875
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 3557.796875
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4009.71875
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4461.640625
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 4890.8125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 5342.734375
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 5794.65625
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 6223.828125
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 6653
+        },
+        {
+          "src": "origins-card.png",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7104.921875
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7556.84375
+        },
+        {
+          "src": "miracosta-harbor-night-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 7986.015625
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 8437.9375
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 8889.859375
+        },
+        {
+          "src": "tot-exterior-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 9319.03125
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 9770.953125
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 10222.875
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 10674.796875
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11126.71875
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11555.890625
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 349,
+          "height": 261.75,
+          "x": 20.5,
+          "y": 11985.0625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "profile.html",
+    "width": 390,
+    "before": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 125.15179443359375,
+          "height": 125.15178680419922,
+          "x": 132.42410278320312,
+          "y": 127.42411041259766
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 125.15179443359375,
+          "height": 125.15178680419922,
+          "x": 132.42410278320312,
+          "y": 127.42411041259766
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "sites.html",
+    "width": 390,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-americanwaterfront.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 3870.296875
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 514,
+          "height": 317.875,
+          "x": 229,
+          "y": 4831.9375
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 514,
+          "height": 262.015625,
+          "x": 229,
+          "y": 10349.515625
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 11267.578125
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 514,
+          "height": 557.34375,
+          "x": 229,
+          "y": 12832.609375
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 514,
+          "height": 514,
+          "x": 229,
+          "y": 15490.625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 3870.296875
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 514,
+          "height": 317.875,
+          "x": 229,
+          "y": 4831.9375
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 514,
+          "height": 262.015625,
+          "x": 229,
+          "y": 10349.515625
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 11267.578125
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 514,
+          "height": 557.34375,
+          "x": 229,
+          "y": 12832.609375
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 514,
+          "height": 514,
+          "x": 229,
+          "y": 15490.625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-bb.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "bb-castle.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "bb-entrance.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 1519.515625
+        },
+        {
+          "src": "bb-staircase.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 3588.765625
+        },
+        {
+          "src": "bb-dance.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 6288.484375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "bb-castle-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "bb-entrance.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 1519.515625
+        },
+        {
+          "src": "bb-staircase-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 3588.765625
+        },
+        {
+          "src": "bb-dance-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 6288.484375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-btm.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "btm-exterior.jpeg",
+          "width": 514,
+          "height": 288.3125,
+          "x": 229,
+          "y": 527.734375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "btm-exterior-display-1200.jpg",
+          "width": 514,
+          "height": 288.3125,
+          "x": 229,
+          "y": 527.734375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-electricalparade.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy.jpeg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 1147.390625
+        },
+        {
+          "src": "tdl-ep-donald.jpeg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 3806.578125
+        },
+        {
+          "src": "tdl-ep-chipdale.jpeg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 6125.328125
+        },
+        {
+          "src": "tdl-ep-train.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 10129.328125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 1147.390625
+        },
+        {
+          "src": "tdl-ep-donald-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 3806.578125
+        },
+        {
+          "src": "tdl-ep-chipdale-display-1200.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 6125.328125
+        },
+        {
+          "src": "tdl-ep-train-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 10129.328125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-fs.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-1000.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 558.984375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-1000.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 558.984375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-genesis.html",
+    "width": 768,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-haunted.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "haunted-exterior.jpg",
+          "width": 514,
+          "height": 288.3125,
+          "x": 229,
+          "y": 777.734375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "haunted-exterior.jpg",
+          "width": 514,
+          "height": 288.3125,
+          "x": 229,
+          "y": 777.734375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-indy.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "indy-temple-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "indy-plane-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 2008.9375
+        },
+        {
+          "src": "indy-footprint.jpeg",
+          "width": 514,
+          "height": 288.125,
+          "x": 229,
+          "y": 2588.890625
+        },
+        {
+          "src": "indy-queue-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 4419.921875
+        },
+        {
+          "src": "indy-altar.jpeg",
+          "width": 514,
+          "height": 288.140625,
+          "x": 229,
+          "y": 4742.015625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "indy-temple-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "indy-plane-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 2008.9375
+        },
+        {
+          "src": "indy-footprint.jpeg",
+          "width": 514,
+          "height": 288.125,
+          "x": 229,
+          "y": 2588.890625
+        },
+        {
+          "src": "indy-queue-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 4419.921875
+        },
+        {
+          "src": "indy-altar.jpeg",
+          "width": 514,
+          "height": 288.140625,
+          "x": 229,
+          "y": 4742.015625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-miracosta.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "zambini-restaurant-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 247,
+          "y": 1162.59375
+        },
+        {
+          "src": "miracosta-streets-960.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 3502.953125
+        },
+        {
+          "src": "miracosta-lobby-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 247,
+          "y": 5707.484375
+        },
+        {
+          "src": "miracosta-ceiling-1280.jpg",
+          "width": 514,
+          "height": 345.078125,
+          "x": 229,
+          "y": 6615.125
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 514,
+          "height": 256,
+          "x": 229,
+          "y": 7969.203125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "zambini-restaurant-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 247,
+          "y": 1162.59375
+        },
+        {
+          "src": "miracosta-streets-960.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 3502.953125
+        },
+        {
+          "src": "miracosta-lobby-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 247,
+          "y": 5707.484375
+        },
+        {
+          "src": "miracosta-ceiling-1280.jpg",
+          "width": 514,
+          "height": 345.078125,
+          "x": 229,
+          "y": 6615.125
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 514,
+          "height": 256,
+          "x": 229,
+          "y": 7969.203125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-mysterious-island.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 516,
+          "height": 344.65625,
+          "x": 228,
+          "y": 4418.671875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 516,
+          "height": 344.65625,
+          "x": 228,
+          "y": 4418.671875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-origins.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "origins-aquasphere.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 4454.15625
+        },
+        {
+          "src": "origins-columbia-day.jpeg",
+          "width": 514,
+          "height": 256,
+          "x": 229,
+          "y": 6664.171875
+        },
+        {
+          "src": "origins-columbia-night.jpeg",
+          "width": 514,
+          "height": 342.09375,
+          "x": 229,
+          "y": 6999.75
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "origins-aquasphere-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 4454.15625
+        },
+        {
+          "src": "origins-columbia-day.jpeg",
+          "width": 514,
+          "height": 256,
+          "x": 229,
+          "y": 6664.171875
+        },
+        {
+          "src": "origins-columbia-night-display-1200.jpg",
+          "width": 514,
+          "height": 342.09375,
+          "x": 229,
+          "y": 6999.75
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-portdiscovery.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "aquatopia-entrance.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 510.828125
+        },
+        {
+          "src": "aquatopia-boarding-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 3408.8125
+        },
+        {
+          "src": "aquatopia-pool.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 4419.125
+        },
+        {
+          "src": "aquatopia-vehicles.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 5477.890625
+        },
+        {
+          "src": "aquatopia-night.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 10900.671875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aquatopia-entrance-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 510.828125
+        },
+        {
+          "src": "aquatopia-boarding-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 3408.8125
+        },
+        {
+          "src": "aquatopia-pool-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 4419.125
+        },
+        {
+          "src": "aquatopia-vehicles.jpeg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 5477.890625
+        },
+        {
+          "src": "aquatopia-night-display-1200.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 10900.671875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-raging.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "raging-camp.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "raging-altar.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 2346.65625
+        },
+        {
+          "src": "raging-warning.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 3669.375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "raging-camp-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "raging-altar-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 2346.65625
+        },
+        {
+          "src": "raging-warning-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 3669.375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sea.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 464,
+          "height": 260.125,
+          "x": 254,
+          "y": 8198.828125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 464,
+          "height": 260.125,
+          "x": 254,
+          "y": 8198.828125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sindbad.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 586.234375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 586.234375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sm.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "sm-day.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "sm-night-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 8216.390625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "sm-day-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "sm-night-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 8216.390625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day.jpeg",
+          "width": 295.33795166015625,
+          "height": 170.9149169921875,
+          "x": 407.72833251953125,
+          "y": 122.7967300415039
+        },
+        {
+          "src": "smallworld-queue.jpeg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 9350.8125
+        },
+        {
+          "src": "smallworld-groot.jpeg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 12979.484375
+        },
+        {
+          "src": "smallworld-exterior-night-display-1200.jpg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 15109.15625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day-display-640.jpg",
+          "width": 295.3398742675781,
+          "height": 170.9929962158203,
+          "x": 407.7273864746094,
+          "y": 122.76548767089844
+        },
+        {
+          "src": "smallworld-queue-display-1200.jpg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 9350.8125
+        },
+        {
+          "src": "smallworld-groot-display-1200.jpg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 12979.484375
+        },
+        {
+          "src": "smallworld-exterior-night-display-1200.jpg",
+          "width": 490.46875,
+          "height": 275.75,
+          "x": 246.796875,
+          "y": 15109.15625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-soarin.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "soarin-exterior.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "soarin-interior.jpeg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 6781.125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "soarin-exterior-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 445.234375
+        },
+        {
+          "src": "soarin-interior-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 6781.125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-spatial-epic.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 556.984375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 514,
+          "height": 288.25,
+          "x": 229,
+          "y": 556.984375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tdlhistory.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 1147.390625
+        },
+        {
+          "src": "tdl-castle-ribbon.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 3883.953125
+        },
+        {
+          "src": "tdl-rainbow-dancer.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 5738.65625
+        },
+        {
+          "src": "tdl-ep-chipdale.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 6763.3125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 1147.390625
+        },
+        {
+          "src": "tdl-castle-ribbon.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 3883.953125
+        },
+        {
+          "src": "tdl-rainbow-dancer.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 247,
+          "y": 5738.65625
+        },
+        {
+          "src": "tdl-ep-chipdale-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 307,
+          "y": 6763.3125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tl.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tl-space-day.jpeg",
+          "width": 500.5625,
+          "height": 375.28125,
+          "x": 235.71875,
+          "y": 426.1875
+        },
+        {
+          "src": "tl-space-night.jpeg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 2042.96875
+        },
+        {
+          "src": "tl-space-station.jpeg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 2447.890625
+        },
+        {
+          "src": "tl-buzz.jpeg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 6001.984375
+        },
+        {
+          "src": "new-space-mountain.jpg",
+          "width": 500.5625,
+          "height": 290.5625,
+          "x": 235.71875,
+          "y": 10438.78125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tl-space-day.jpeg",
+          "width": 500.5625,
+          "height": 375.28125,
+          "x": 235.71875,
+          "y": 426.1875
+        },
+        {
+          "src": "tl-space-night-display-1200.jpg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 2042.96875
+        },
+        {
+          "src": "tl-space-station-display-1200.jpg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 2447.890625
+        },
+        {
+          "src": "tl-buzz-display-1200.jpg",
+          "width": 500.5625,
+          "height": 374.921875,
+          "x": 235.71875,
+          "y": 6001.984375
+        },
+        {
+          "src": "new-space-mountain.jpg",
+          "width": 500.5625,
+          "height": 290.5625,
+          "x": 235.71875,
+          "y": 10438.78125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tot.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 325,
+          "y": 141
+        },
+        {
+          "src": "tot-exterior-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 696.984375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 325,
+          "y": 141
+        },
+        {
+          "src": "tot-exterior-display-1200.jpg",
+          "width": 514,
+          "height": 288.09375,
+          "x": 229,
+          "y": 696.984375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-worldbazaar.html",
+    "width": 768,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "cinderella-castle.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny.jpg",
+          "width": 514,
+          "height": 385.125,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "cinderella-tower-front.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 1390.296875
+        },
+        {
+          "src": "cinderella-castle-plaza.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 2800.90625
+        },
+        {
+          "src": "cinderella-castle-reflection.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 3753.4375
+        },
+        {
+          "src": "cinderella-castle-40th-night.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 4651.4375
+        },
+        {
+          "src": "cinderella-inside-queue.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 5607.984375
+        },
+        {
+          "src": "cinderella-hall-ceiling.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 6098.953125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny.jpg",
+          "width": 514,
+          "height": 385.125,
+          "x": 229,
+          "y": 527.734375
+        },
+        {
+          "src": "cinderella-tower-front-display-1200.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 1390.296875
+        },
+        {
+          "src": "cinderella-castle-plaza.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 2800.90625
+        },
+        {
+          "src": "cinderella-castle-reflection-display-1200.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 3753.4375
+        },
+        {
+          "src": "cinderella-castle-40th-night.jpg",
+          "width": 514,
+          "height": 385,
+          "x": 229,
+          "y": 4651.4375
+        },
+        {
+          "src": "cinderella-inside-queue-display-1200.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 5607.984375
+        },
+        {
+          "src": "cinderella-hall-ceiling-display-1200.jpg",
+          "width": 514,
+          "height": 384.796875,
+          "x": 229,
+          "y": 6098.953125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "index.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 718,
+          "height": 403,
+          "x": 25,
+          "y": 352.171875
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 1719.140625
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 2194.734375
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 2194.734375
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 2670.328125
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 2670.328125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 3145.921875
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 3145.921875
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 3621.515625
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 3621.515625
+        },
+        {
+          "src": "origins-card.png",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 4097.109375
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 4097.109375
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 4572.703125
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 4572.703125
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 5072.34375
+        },
+        {
+          "src": "tot-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 5072.34375
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 5547.9375
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 5547.9375
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 6023.53125
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 6023.53125
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 6499.125
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 6499.125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 718,
+          "height": 403,
+          "x": 25,
+          "y": 352.171875
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 1719.140625
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 2194.734375
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 2194.734375
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 2670.328125
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 2670.328125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 3145.921875
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 3145.921875
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 3621.515625
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 3621.515625
+        },
+        {
+          "src": "origins-card.png",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 4097.109375
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 4097.109375
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 4572.703125
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 4572.703125
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 5072.34375
+        },
+        {
+          "src": "tot-exterior-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 5072.34375
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 5547.9375
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 5547.9375
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 6023.53125
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 6023.53125
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 359,
+          "height": 269.25,
+          "x": 25,
+          "y": 6499.125
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 359,
+          "height": 269.25,
+          "x": 384,
+          "y": 6499.125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "profile.html",
+    "width": 768,
+    "before": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 166.1851806640625,
+          "height": 166.18516540527344,
+          "x": 300.90740966796875,
+          "y": 141.2980499267578
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 166.1851806640625,
+          "height": 166.18516540527344,
+          "x": 300.90740966796875,
+          "y": 141.2980499267578
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "sites.html",
+    "width": 768,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-americanwaterfront.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 3088.640625
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 718,
+          "height": 444.34375,
+          "x": 505,
+          "y": 4016.28125
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 718,
+          "height": 366.390625,
+          "x": 505,
+          "y": 8532
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 9452.4375
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 518,
+          "height": 561.671875,
+          "x": 605,
+          "y": 10824.671875
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 518,
+          "height": 518,
+          "x": 605,
+          "y": 13092.125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aw-harbor-dusk-960.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 3088.640625
+        },
+        {
+          "src": "aw-steamship-advert-692.jpg",
+          "width": 718,
+          "height": 444.34375,
+          "x": 505,
+          "y": 4016.28125
+        },
+        {
+          "src": "aw-elevated-railway-1200.jpg",
+          "width": 718,
+          "height": 366.390625,
+          "x": 505,
+          "y": 8532
+        },
+        {
+          "src": "aw-subway-entrance-840.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 9452.4375
+        },
+        {
+          "src": "aw-toyville-rails-1000.jpg",
+          "width": 518,
+          "height": 561.671875,
+          "x": 605,
+          "y": 10824.671875
+        },
+        {
+          "src": "aw-cape-cod-lighthouse-820.jpg",
+          "width": 518,
+          "height": 518,
+          "x": 605,
+          "y": 13092.125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-bb.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "bb-castle.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "bb-entrance.jpeg",
+          "width": 718,
+          "height": 402.78125,
+          "x": 505,
+          "y": 1502.828125
+        },
+        {
+          "src": "bb-staircase.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3432.828125
+        },
+        {
+          "src": "bb-dance.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 5843.140625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "bb-castle.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "bb-entrance.jpeg",
+          "width": 718,
+          "height": 402.78125,
+          "x": 505,
+          "y": 1502.828125
+        },
+        {
+          "src": "bb-staircase.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3432.828125
+        },
+        {
+          "src": "bb-dance.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 5843.140625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-btm.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "btm-exterior.jpeg",
+          "width": 718,
+          "height": 403.09375,
+          "x": 505,
+          "y": 530.390625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "btm-exterior.jpeg",
+          "width": 718,
+          "height": 403.09375,
+          "x": 505,
+          "y": 530.390625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-electricalparade.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy.jpeg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 1049.953125
+        },
+        {
+          "src": "tdl-ep-donald.jpeg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 3353.234375
+        },
+        {
+          "src": "tdl-ep-chipdale.jpeg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 5367.890625
+        },
+        {
+          "src": "tdl-ep-train.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 8781.96875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-ep-bluefairy-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 1049.953125
+        },
+        {
+          "src": "tdl-ep-donald-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 3353.234375
+        },
+        {
+          "src": "tdl-ep-chipdale-display-1200.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 5367.890625
+        },
+        {
+          "src": "tdl-ep-train.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 8781.96875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-fs.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-1000.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 561.640625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "fantasy-springs-rockwork-waterfall-display-1000.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 561.640625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-genesis.html",
+    "width": 1440,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-haunted.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "haunted-exterior.jpg",
+          "width": 718,
+          "height": 403.09375,
+          "x": 505,
+          "y": 780.390625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "haunted-exterior.jpg",
+          "width": 718,
+          "height": 403.09375,
+          "x": 505,
+          "y": 780.390625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-indy.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "indy-temple.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "indy-plane.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 1935.609375
+        },
+        {
+          "src": "indy-footprint.jpeg",
+          "width": 718,
+          "height": 402.828125,
+          "x": 505,
+          "y": 2571.765625
+        },
+        {
+          "src": "indy-queue.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 4249.3125
+        },
+        {
+          "src": "indy-altar.jpeg",
+          "width": 718,
+          "height": 402.84375,
+          "x": 505,
+          "y": 4686.109375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "indy-temple.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "indy-plane.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 1935.609375
+        },
+        {
+          "src": "indy-footprint.jpeg",
+          "width": 718,
+          "height": 402.828125,
+          "x": 505,
+          "y": 2571.765625
+        },
+        {
+          "src": "indy-queue.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 4249.3125
+        },
+        {
+          "src": "indy-altar.jpeg",
+          "width": 718,
+          "height": 402.84375,
+          "x": 505,
+          "y": 4686.109375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-miracosta.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "zambini-restaurant-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 625,
+          "y": 997.15625
+        },
+        {
+          "src": "miracosta-streets-960.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 3069.328125
+        },
+        {
+          "src": "miracosta-lobby-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 625,
+          "y": 5160.578125
+        },
+        {
+          "src": "miracosta-ceiling-1280.jpg",
+          "width": 718,
+          "height": 482.3125,
+          "x": 505,
+          "y": 6034.21875
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 718,
+          "height": 358,
+          "x": 505,
+          "y": 7357.4375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "zambini-restaurant-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 625,
+          "y": 997.15625
+        },
+        {
+          "src": "miracosta-streets-960.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 3069.328125
+        },
+        {
+          "src": "miracosta-lobby-960.jpg",
+          "width": 478,
+          "height": 598,
+          "x": 625,
+          "y": 5160.578125
+        },
+        {
+          "src": "miracosta-ceiling-1280.jpg",
+          "width": 718,
+          "height": 482.3125,
+          "x": 505,
+          "y": 6034.21875
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 718,
+          "height": 358,
+          "x": 505,
+          "y": 7357.4375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-mysterious-island.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 720,
+          "height": 480.65625,
+          "x": 504,
+          "y": 3786.765625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 720,
+          "height": 480.65625,
+          "x": 504,
+          "y": 3786.765625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-origins.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "origins-aquasphere.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3789.890625
+        },
+        {
+          "src": "origins-columbia-day.jpeg",
+          "width": 718,
+          "height": 358,
+          "x": 505,
+          "y": 5738.546875
+        },
+        {
+          "src": "origins-columbia-night.jpeg",
+          "width": 718,
+          "height": 478.140625,
+          "x": 505,
+          "y": 6176.125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "origins-harbor-dusk.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "origins-aquasphere.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3789.890625
+        },
+        {
+          "src": "origins-columbia-day.jpeg",
+          "width": 718,
+          "height": 358,
+          "x": 505,
+          "y": 5738.546875
+        },
+        {
+          "src": "origins-columbia-night.jpeg",
+          "width": 718,
+          "height": 478.140625,
+          "x": 505,
+          "y": 6176.125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-portdiscovery.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "aquatopia-entrance.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 513.484375
+        },
+        {
+          "src": "aquatopia-boarding.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3018.65625
+        },
+        {
+          "src": "aquatopia-pool.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 4024.625
+        },
+        {
+          "src": "aquatopia-vehicles.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 5062.140625
+        },
+        {
+          "src": "aquatopia-night.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 9735.375
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "aquatopia-entrance.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 513.484375
+        },
+        {
+          "src": "aquatopia-boarding.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 3018.65625
+        },
+        {
+          "src": "aquatopia-pool.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 4024.625
+        },
+        {
+          "src": "aquatopia-vehicles.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 5062.140625
+        },
+        {
+          "src": "aquatopia-night.jpeg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 9735.375
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-raging.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "raging-camp.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "raging-altar.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 2219.578125
+        },
+        {
+          "src": "raging-warning.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 3493.65625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "raging-camp.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "raging-altar.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 2219.578125
+        },
+        {
+          "src": "raging-warning.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 3493.65625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sea.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 668,
+          "height": 374.875,
+          "x": 530,
+          "y": 7227.28125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 668,
+          "height": 374.875,
+          "x": 530,
+          "y": 7227.28125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sindbad.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 588.890625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "arabian-coast-market-street.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 588.890625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-sm.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "sm-day.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "sm-night.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 7136.40625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "sm-day.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "sm-night.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 7136.40625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-smallworld.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day.jpeg",
+          "width": 502.55426025390625,
+          "height": 290.829345703125,
+          "x": 755.8076782226562,
+          "y": 125.94107818603516
+        },
+        {
+          "src": "smallworld-queue.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 8237.359375
+        },
+        {
+          "src": "smallworld-groot.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 11405.609375
+        },
+        {
+          "src": "smallworld-exterior-night.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 13303.390625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "smallworld-exterior-day-display-1200.jpg",
+          "width": 502.55767822265625,
+          "height": 290.96990966796875,
+          "x": 755.8059692382812,
+          "y": 125.94110107421875
+        },
+        {
+          "src": "smallworld-queue.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 8237.5
+        },
+        {
+          "src": "smallworld-groot.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 11405.75
+        },
+        {
+          "src": "smallworld-exterior-night.jpeg",
+          "width": 680,
+          "height": 382.296875,
+          "x": 570,
+          "y": 13303.53125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-soarin.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "soarin-exterior.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "soarin-interior.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 5747.453125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "soarin-exterior.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 447.890625
+        },
+        {
+          "src": "soarin-interior.jpeg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 5747.453125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-spatial-epic.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 559.640625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tds-map.jpg",
+          "width": 718,
+          "height": 403,
+          "x": 505,
+          "y": 559.640625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tdlhistory.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset.jpg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 1049.953125
+        },
+        {
+          "src": "tdl-castle-ribbon.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 3640.390625
+        },
+        {
+          "src": "tdl-rainbow-dancer.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 5293
+        },
+        {
+          "src": "tdl-ep-chipdale.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 6249.65625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tdl-entrance-sunset.jpg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 1049.953125
+        },
+        {
+          "src": "tdl-castle-ribbon.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 3640.390625
+        },
+        {
+          "src": "tdl-rainbow-dancer.jpg",
+          "width": 478,
+          "height": 638,
+          "x": 625,
+          "y": 5293
+        },
+        {
+          "src": "tdl-ep-chipdale-display-800.jpg",
+          "width": 358,
+          "height": 477.875,
+          "x": 685,
+          "y": 6249.65625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tl.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tl-space-day.jpeg",
+          "width": 628,
+          "height": 470.828125,
+          "x": 563,
+          "y": 466.734375
+        },
+        {
+          "src": "tl-space-night.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 2070.375
+        },
+        {
+          "src": "tl-space-station.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 2570.875
+        },
+        {
+          "src": "tl-buzz.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 5912.296875
+        },
+        {
+          "src": "new-space-mountain.jpg",
+          "width": 628,
+          "height": 364.53125,
+          "x": 563,
+          "y": 10036.578125
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tl-space-day.jpeg",
+          "width": 628,
+          "height": 470.828125,
+          "x": 563,
+          "y": 466.734375
+        },
+        {
+          "src": "tl-space-night.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 2070.375
+        },
+        {
+          "src": "tl-space-station.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 2570.875
+        },
+        {
+          "src": "tl-buzz.jpeg",
+          "width": 628,
+          "height": 470.5,
+          "x": 563,
+          "y": 5912.296875
+        },
+        {
+          "src": "new-space-mountain.jpg",
+          "width": 628,
+          "height": 364.53125,
+          "x": 563,
+          "y": 10036.578125
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-tot.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 661,
+          "y": 141
+        },
+        {
+          "src": "tot-exterior.jpg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 699.640625
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-logo-240.png",
+          "width": 118,
+          "height": 118,
+          "x": 661,
+          "y": 141
+        },
+        {
+          "src": "tot-exterior.jpg",
+          "width": 718,
+          "height": 402.796875,
+          "x": 505,
+          "y": 699.640625
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "bgs-worldbazaar.html",
+    "width": 1440,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  },
+  {
+    "file": "cinderella-castle.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny.jpg",
+          "width": 718,
+          "height": 538.171875,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "cinderella-tower-front.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 1479.90625
+        },
+        {
+          "src": "cinderella-castle-plaza.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 2889.59375
+        },
+        {
+          "src": "cinderella-castle-reflection.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 3929.03125
+        },
+        {
+          "src": "cinderella-castle-40th-night.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 4947.859375
+        },
+        {
+          "src": "cinderella-inside-queue.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 5987.296875
+        },
+        {
+          "src": "cinderella-hall-ceiling.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 6631.1875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "cinderella-castle-sunny.jpg",
+          "width": 718,
+          "height": 538.171875,
+          "x": 505,
+          "y": 530.390625
+        },
+        {
+          "src": "cinderella-tower-front.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 1479.90625
+        },
+        {
+          "src": "cinderella-castle-plaza.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 2889.59375
+        },
+        {
+          "src": "cinderella-castle-reflection.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 3929.03125
+        },
+        {
+          "src": "cinderella-castle-40th-night.jpg",
+          "width": 718,
+          "height": 538,
+          "x": 505,
+          "y": 4947.859375
+        },
+        {
+          "src": "cinderella-inside-queue.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 5987.296875
+        },
+        {
+          "src": "cinderella-hall-ceiling.jpg",
+          "width": 718,
+          "height": 537.71875,
+          "x": 505,
+          "y": 6631.1875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "index.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 568,
+          "height": 376.921875,
+          "x": 137,
+          "y": 292.3125
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1114.9375
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1114.9375
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1114.9375
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 1563.953125
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1563.953125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1563.953125
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1563.953125
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 1988.921875
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1988.921875
+        },
+        {
+          "src": "origins-card.png",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1988.921875
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1988.921875
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 2437.9375
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 2437.9375
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 2437.9375
+        },
+        {
+          "src": "tot-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 2437.9375
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 2886.953125
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 2886.953125
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 2886.953125
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 2886.953125
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 3335.96875
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 3335.96875
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "tot-exterior-archive.jpg",
+          "width": 568,
+          "height": 376.921875,
+          "x": 137,
+          "y": 292.3125
+        },
+        {
+          "src": "world-bazaar-seasonal-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1114.9375
+        },
+        {
+          "src": "cinderella-castle-sunny-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1114.9375
+        },
+        {
+          "src": "btm-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1114.9375
+        },
+        {
+          "src": "sm-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 1563.953125
+        },
+        {
+          "src": "haunted-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1563.953125
+        },
+        {
+          "src": "smallworld-exterior-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1563.953125
+        },
+        {
+          "src": "bb-castle-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1563.953125
+        },
+        {
+          "src": "tl-space-day-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 1988.921875
+        },
+        {
+          "src": "tdl-ep-bluefairy-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 1988.921875
+        },
+        {
+          "src": "origins-card.png",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 1988.921875
+        },
+        {
+          "src": "tds-map.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 1988.921875
+        },
+        {
+          "src": "miracosta-harbor-night-1280.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 2437.9375
+        },
+        {
+          "src": "soarin-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 2437.9375
+        },
+        {
+          "src": "aw-harbor-card-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 2437.9375
+        },
+        {
+          "src": "tot-exterior-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 2437.9375
+        },
+        {
+          "src": "aquatopia-entrance-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 2886.953125
+        },
+        {
+          "src": "indy-temple-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 2886.953125
+        },
+        {
+          "src": "raging-altar-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 720,
+          "y": 2886.953125
+        },
+        {
+          "src": "fantasy-springs-rockwork-waterfall-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 1011.5,
+          "y": 2886.953125
+        },
+        {
+          "src": "arabian-coast-market-street-archive-800.jpg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 137,
+          "y": 3335.96875
+        },
+        {
+          "src": "nemo-wireless-plate.svg",
+          "width": 291.5,
+          "height": 218.625,
+          "x": 428.5,
+          "y": 3335.96875
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "profile.html",
+    "width": 1440,
+    "before": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 166.1851806640625,
+          "height": 166.18516540527344,
+          "x": 636.9074096679688,
+          "y": 166.9074249267578
+        }
+      ],
+      "overflow": false
+    },
+    "after": {
+      "images": [
+        {
+          "src": "teru-profile-328.jpg",
+          "width": 166.1851806640625,
+          "height": 166.18516540527344,
+          "x": 636.9074096679688,
+          "y": 166.9074249267578
+        }
+      ],
+      "overflow": false
+    }
+  },
+  {
+    "file": "sites.html",
+    "width": 1440,
+    "before": {
+      "images": [],
+      "overflow": false
+    },
+    "after": {
+      "images": [],
+      "overflow": false
+    }
+  }
+]
