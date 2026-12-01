@@ -54,6 +54,14 @@
 
 ## 作業履歴
 
+### 2026-12-01（JST）— Codex-BGS-20261201 / OGP・サイト内画像の全ページ監査
+
+- 基準は main `68c2e07`。AGENTS.md、AI_GOVERNANCE.md、EDITORIAL_STANDARDS.md、本ログの運営方針・対象記事の記録、SITE_QUALITY_CHECKS、X_SHARE_COPY、11月30日の画像配信記録、PR #162の差分と公開結果を確認。着手時の未マージPRは0件。運営者の依頼は全チェック成功と自己レビューを条件に、PR作成、マージ、Pages公開後の再検査まで含む。
+- サイトマップの27正規ページとリポジトリの30 HTMLを照合。公開の31 URLで確認した指摘は構図8件、主題を区別しにくい共用2件、OGP寸法欠落6件、画像の説明不足・誤記2件。13ページを変更し、10ページに共有専用画像を追加。縦長写真の顔や横長写真の尖塔・神殿頂部、挿絵の題字をプレビュー内に保持。S.E.A.は運営者提供の既存夕景から要塞を含む画角を選び、サイト案内は二つのサイト名の文字カードに変更。紙面内の修正はS.E.A.の地図alt 1件。
+- 既存写真・クレジットを保持し、共有画像の新規JPEG／PNGは縮小・裁断・余白追加・文字組みで制作。EXIF／GPSなし。公開URL、紙面の表示文、構造化データ、日付、CSS／JS、画像配信と先読み指定は差分なし。
+- 修正前の公開版と作業版で通常／Twitterbot User-AgentのGETを照合。全31 URLと画像270→279 URLを取得・検査。読者向け27ページ×320／390／768／1440pxで、ヒーロー・記事カードと本文等の画像92要素を幅ごとにChromiumでデコード、撮影。全ページの画像URL・構図評価と修正比較は [監査記録](../.github/review/ogp-20261201/audit.md)。静的SEO 27ページ・警告0、共有リンク26件、画像配信146派生、台帳24記事、Python単体40件が成功。
+- [実装コミット](https://github.com/teruluce/disney-bgs/commit/41be2af3e5e24d1920f12c9ec3c408b2920d6b22) ／ [PR #163](https://github.com/teruluce/disney-bgs/pull/163) ／ [CI](https://github.com/teruluce/disney-bgs/pull/163/checks)。CI・マージ・デプロイと公開再検証の状態および証跡はPR末尾の確認記録に追記する。X上の実カード・キャッシュ、実機、フィールドの読み込み速度は未確認。
+
 ### 2026-11-26（JST）— Codex-BGS-20261126 / 技術的SEO監査の指摘対応
 
 - 基準は最新 main `4a2c2ec`。AGENTS.md、AI_GOVERNANCE.md、EDITORIAL_STANDARDS.md、運用文書と本ログを確認。11月24日（JST）の改稿記録に基づき、L01・L10・S02（第1期）およびL08・S11・S13（第2期）の表示日、`Article.dateModified`、sitemap `lastmod` を `2026-11-24` に同期した。[改稿第1期](https://github.com/teruluce/disney-bgs/pull/146) ／ [改稿第2期](https://github.com/teruluce/disney-bgs/pull/147)
