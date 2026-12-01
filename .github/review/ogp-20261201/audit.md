@@ -69,7 +69,7 @@
 | `fantasy-springs-rockwork-waterfall-og.jpg` | `fantasy-springs-rockwork-waterfall.jpeg` の上から235pxを起点に裁断し、1200×630に縮小。 |
 | `indy-temple-og.jpg` | `indy-temple.jpeg` の上端から裁断し、1200×600に縮小。 |
 | `nemo-wireless-og.png` | 既存の `nemo-wireless-plate.png` 全体を縮小し、紙色の余白に配置。 |
-| `sea-fortress-og.jpg` | 運営者提供の既存 `origins-harbor-dusk.jpeg` を、要塞と対岸の地形が入るよう裁断し縮小。 [提供・掲載記録](../../../docs/AI_WORK_LOG.md#2026-10-27--claudebirth-of-disneysea記事に写真を追加) |
+| `sea-fortress-og.jpg` | 運営者提供の既存 `origins-harbor-dusk.jpeg` を、要塞と対岸の地形が入るよう裁断し縮小。 [提供・掲載記録](https://github.com/teruluce/disney-bgs/blob/68c2e07f8b45e3cc6c3501afe94cf37bc27bfe29/docs/AI_WORK_LOG.md#L909-L921) |
 | `smallworld-clock-og.jpg` | `smallworld-exterior-day.jpeg` を上端から裁断し、1200×630に縮小。 |
 | `tl-space-mountain-og.jpg` | `tl-space-day.jpeg` の上から163pxを起点に、975×512に裁断。 |
 | `cinderella-castle-og.jpg` | `cinderella-castle-sunny.jpg` 全体を縮小し、紙色の余白に配置。 |
