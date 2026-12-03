@@ -1845,3 +1845,9 @@
 - 静的チェック成功（SEO 28ページ・警告0、資料25件、共有27件、レスポンシブ画像98点、Python 40件）。HTML5構文、`build_archive.py --check`、画像寸法とメタデータ、差分検査も成功。Chromiumで252件のページ／画面幅、トップ16レイアウト、読者ページ189レイアウト。新記事は1366・768・390・320pxで画像11点、索引7件、リンク遷移、320・390pxで表のフォーカスと左右矢印操作、axeのWCAG A／AA対象ルール違反0件を確認。ローカル初回表示は4条件でCLS 0、ヒーローの画像要求は各1件。資料室の `npm test` 19件、模擬実行2件とも成功。
 - [実装コミット `a45a651`](https://github.com/teruluce/disney-bgs/commit/a45a65152ac87dada494752dda3ef6da4ac1db97) · [ドラフトPR #164](https://github.com/teruluce/disney-bgs/pull/164)。[Static SEO validation](https://github.com/teruluce/disney-bgs/actions/runs/47110638156) で静的検査・Chromium・Firefox・WebKitの4件、[BGS AI pilot checks](https://github.com/teruluce/disney-bgs/actions/runs/47110638145) で資料室の1件が成功。
 - 状態はレビュー待ち。公開前に写真の権利と引用の用途、窓の表記修正案を確認し、公開日確定時に `datePublished` を記録する。実機、フィールド性能、SNS実投稿、公開ページは未検証。運営者のマージ・公開承認待ち。
+
+### 2026-12-03（JST）— Codex-BGS-20261203-2 / A World of Dreams 公開前確認
+
+- [PR #164](https://github.com/teruluce/disney-bgs/pull/164) の公開作業を運営者が承認。最新 main `d6d0ae8` とPRの差分、必読文書の版を再確認。本文の編集は承認済みの窓の一文に限定し、「建物の2階の窓には法律事務所や会計会社の名が刻まれ、この街の人々の仕事がうかがえます。」に変更。提供写真8点は運営者本人の撮影でBGS Chroniclesへの掲載許諾を確認し、既存記事の書式 `Photograph: TERU_LUCE_` を採用。既存写真3点の利用条件とクレジット、全画像ファイルを維持した。
+- 英語20語・2文をDisney Parks Blogの掲載、対応する日本語を東京ディズニーリゾート公式ブログの掲載と再照合。冒頭は、開園以降の変化を追う本編とVII章で再び論じる「完成しない」という思想の参照に必要な2文に限定。英語と既刊の公式訳を原文のまま段落で区別し、引用ブロックと発言者「Walt Disney」を本文から独立させた。巻末資料に両媒体の題名・日付と訳文の出所を明示。著作権法第32条・第48条の目的、分量、区別、出所明示を確認した。 [英語原文](https://disneyparksblog.com/dlr/new-experiences-coming-to-main-street-u-s-a-on-july-17-disneylands-70th-anniversary/) · [公式日本語訳](https://www.tokyodisneyresort.jp/tdrblog/detail/190415/) · [文化庁の引用の解説](https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/seminar/2025/pdf/94270801_01.pdf#page=36)
+- 公開予定日2026-12-03をArticleの `datePublished` に設定。原稿照合160項目、HTML5、画像21ファイルのメタデータ・寸法、台帳生成、静的SEO 28ページ・警告0、Python 40件、差分検査が成功。Chromiumの1366・768・390・320pxで11枚の表示・縦横比、7章の目次、検索と記事間ナビ・関連記事リンク、320pxの表のキーボード操作、OGP、対象axeの違反0件を確認。
