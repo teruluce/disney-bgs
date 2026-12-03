@@ -81,12 +81,12 @@ async function changedPixels(page, before, after, rect) {
           record.axe=audit;
           assert.deepEqual(audit.violations,[],`${file}: targeted accessibility rules`);
         }
-        if (file === 'bgs-sindbad.html' && [320,390].includes(width)) {
+        if (['bgs-sindbad.html', 'bgs-world-of-dreams.html'].includes(file) && [320,390].includes(width)) {
           await page.locator('.toc-link').last().focus();
           const region=page.locator('.compare-table-wrap'); let reached=false;
           for (let i=0;i<40;i++) {await page.keyboard.press('Tab');if(await region.evaluate(e=>e===document.activeElement)){reached=true;break}}
           assert.ok(reached,`${engine}: table Tab reachability`);
-          assert.ok(await region.getAttribute('aria-label'));
+          assert.ok(await region.getAttribute('aria-label') || await region.getAttribute('aria-labelledby'));
           await page.keyboard.press('ArrowRight'); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(200);
           const right=await region.evaluate(e=>e.scrollLeft);assert.ok(right>0,`${engine}: keyboard scroll right`);
           await page.keyboard.press('ArrowLeft');await page.keyboard.press('ArrowLeft');await page.waitForTimeout(200);

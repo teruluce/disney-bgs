@@ -11,6 +11,11 @@
           "tocTitle": "TDL History"
         },
         {
+          "url": "bgs-world-of-dreams.html",
+          "id": "world-of-dreams-card",
+          "tocTitle": "A World of Dreams"
+        },
+        {
           "url": "bgs-worldbazaar.html",
           "id": "worldbazaar-card",
           "tocTitle": "World Bazaar"

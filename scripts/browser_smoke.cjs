@@ -114,7 +114,7 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
       assert.equal(await page.locator('#archive-search-empty').isVisible(), true);
       await page.locator('#archive-query').fill('');
       assert.equal(await page.locator('#archive-search-empty').isVisible(), false);
-      assert.equal(await page.locator('.card:visible').count(), 10);
+      assert.equal(await page.locator('.card:visible').count(), archive.find(group => group.category === 'tdl').articles.length);
       await page.locator('[data-filter="all"]').click();
       await page.locator('#archive-query').fill('SEA');
       assert.equal(await page.locator('#sea-card').isVisible(), true, 'punctuation-insensitive English search');
