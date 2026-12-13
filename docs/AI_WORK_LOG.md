@@ -1896,3 +1896,5 @@
 
 - 公開トップと index.html の配信内容は main の 21f94ca と一致。紹介文と検索・共有・構造化データの既存説明文に「BGS Chroniclesは、」を加えた。WebSite の名前と URL は設定済み。
 - ローカルで check_site.py、build_archive.py --check が成功。Chromium の幅320・390・1280pxで紹介文が収まり、25件のカードからタワー・オブ・テラーの記事へ移動できた。
+- GitHub のリポジトリ入口には README がなかったため、資料集が扱う背景設定と公開トップへのリンクを README に追加した。
+- GitHub About は説明が空で Website が旧ホスト。運営者の判断用に PR 説明に文案を記載。Disney Discovery の公開プロフィールには「BGS Chronicles」から当サイトのプロフィールへのリンクがある。
