@@ -1891,3 +1891,10 @@
 - 公開ファイルには640px以下で日本語副題、641px以上で英語副題を表示する設定が配信されている。スマートフォン実機での表示は未確認。
 - [GitHub の公開 About 欄](https://github.com/teruluce/disney-bgs) は未更新。既存の `teruluce` 認証を使った GitHub REST API の更新は HTTP 403（`Resource not accessible by integration`）で拒否された。共有ブラウザは未ログインで、公開画面に編集ボタンは表示されなかった。運営者はログイン後、リポジトリの About 欄右上の歯車から Website と Description を更新できる。
 - [PR #168](https://github.com/teruluce/disney-bgs/pull/168) の追記対象は `docs/AI_WORK_LOG.md`。
+
+### 2026-12-13（JST）— Codex-BGS-20261213-2 / トップの紹介文に資料集名を明記
+
+- 公開トップと index.html の配信内容は main の 21f94ca と一致。紹介文と検索・共有・構造化データの既存説明文に「BGS Chroniclesは、」を加えた。WebSite の名前と URL は設定済み。
+- ローカルで check_site.py、build_archive.py --check が成功。Chromium の幅320・390・1280pxで紹介文が収まり、25件のカードからタワー・オブ・テラーの記事へ移動できた。
+- GitHub のリポジトリ入口には README がなかったため、資料集が扱う背景設定と公開トップへのリンクを README に追加した。
+- GitHub About は説明が空で Website が旧ホスト。運営者の判断用に PR 説明に文案を記載。Disney Discovery の公開プロフィールには「BGS Chronicles」から当サイトのプロフィールへのリンクがある。
