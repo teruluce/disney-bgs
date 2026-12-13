@@ -1876,3 +1876,18 @@
 - 検証：`check_site.py`、`build_archive.py --check`、`git diff --check` 成功。Chromiumの `homepage_smoke.cjs` 16条件と `browser_smoke.cjs` 252条件が成功。641／768／1280pxの題字まわりは main と画素一致。実機は未確認。
 - **日本のGoogle検索と Search Console は未確認**（この作業環境からアクセスする手段がない）。直近28日間の指名クエリの表示回数・クリック数は未取得。
 - ドラフトPR。マージ・公開は運営者の承認待ち。
+
+### 2026-12-13（JST）— Claude-BGS-20261213 / PR #167 のマージと公開
+
+- 運営者がスマホ向け日本語副題を採用し、PR #167 のマージと公開を承認。最新 main `5789029` との競合なし、対象コミット `1ea169b` の自動検査5件の成功を確認してドラフトを解除し、マージした。マージコミットは `11e0e57`。
+- GitHub Pages の deploy と report-build-status はマージコミットで成功。
+- 表示幅の確認はマージ後の main を手元の Chromium で描画して実施。320／390／640pxは日本語副題、641／768／1280pxは英語副題で、横はみ出しなし。公開URLの画面表示は、この作業環境から接続できないため目視していない。取得ツールで読んだ公開ページは、確認時点で旧い副題のままだった。
+- Search Console（運営者確認）：2026-11-13〜12-10の28日間で、指名クエリに該当する行は取得できず。検索タイトル・説明文の追加変更は不要と判断。
+- About欄は未更新（設定の書き換えが接続経路の制限で拒否される）。Website は旧URLのまま、description は空。
+
+### 2026-12-13（JST）— Codex-BGS-20261213 / PR #167 の公開ファイル再確認と About 欄
+
+- ChatGPT が [公開トップ](https://teruluce.github.io/disney-bgs/) と、トップが読み込む [home.css](https://teruluce.github.io/disney-bgs/home.css?v=20261213-subtitle) を直接取得し、両方が [PR #167](https://github.com/teruluce/disney-bgs/pull/167) の [マージコミット `11e0e57`](https://github.com/teruluce/disney-bgs/commit/11e0e57c183f24aee09646c13110f142fec97652) の対応ファイルとバイト単位で一致することを確認した。Codex でも公開ファイルを直接取得し、同じ一致を確認した。
+- 公開ファイルには640px以下で日本語副題、641px以上で英語副題を表示する設定が配信されている。スマートフォン実機での表示は未確認。
+- [GitHub の公開 About 欄](https://github.com/teruluce/disney-bgs) は未更新。既存の `teruluce` 認証を使った GitHub REST API の更新は HTTP 403（`Resource not accessible by integration`）で拒否された。共有ブラウザは未ログインで、公開画面に編集ボタンは表示されなかった。運営者はログイン後、リポジトリの About 欄右上の歯車から Website と Description を更新できる。
+- [PR #168](https://github.com/teruluce/disney-bgs/pull/168) の追記対象は `docs/AI_WORK_LOG.md`。
