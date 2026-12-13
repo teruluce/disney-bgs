@@ -164,3 +164,18 @@ body .archive-search input::placeholder { opacity: 1; }
     min-width: calc((100% - 20px) / 3);
   }
 }
+
+/* ---------- 題字下：スマホ幅だけ日本語の案内に差し替える ---------- */
+.subtitle-ja { display: none; }
+
+@media screen and (max-width: 640px) {
+  .subtitle-en { display: none; }
+  .subtitle-ja {
+    display: block;
+    font-family: var(--f-jp);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+  }
+  .subtitle-ja > span { display: inline-block; }
+}
