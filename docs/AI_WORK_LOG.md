@@ -1866,3 +1866,13 @@
 - `python scripts/check_site.py` 成功（SEO 28ページ・警告0、共有27件、台帳25記事、Python単体40件）。差分検査、メタデータと日付、旧アンカーと画像・URLの一致を個別に確認。資料室の `npm test` と生成索引への新節の収録も確認した。
 - ローカルChromiumの320・390・600・640・768・900・1280・1440pxで、章目次10件、冒頭リンク、アンカー到達とキーボードフォーカス、参考資料の開閉、画像の表示、横はみ出し、トップカードの説明と作品名・テントウムシ・改訂日など9語のサイト内検索を検証。390・1440pxの紙面は目視し、390pxでJavaScript無効時の冒頭リンクも確認。既存のブラウザー回帰検査252条件とトップ16条件が成功。スマートフォン実機、公開ページの改訂内容、検索エンジンの再取得は未確認。
 - レビュー待ち。マージ・公開・再クロール申請は運営者の承認待ち。 [実装コミット](https://github.com/teruluce/disney-bgs/commit/3e8d3abf9b439d4f7ea197da0e14d4ce3dfa3f30) · [ドラフトPR #166](https://github.com/teruluce/disney-bgs/pull/166) · [公開後の再クロール対象](https://teruluce.github.io/disney-bgs/bgs-electricalparade.html)
+
+### 2026-12-13（JST）— Claude-BGS-20261213 / About欄の確認とスマホ題字下の日本語案内
+
+- 最新 main `5789029` の `AGENTS.md`、`AI_GOVERNANCE.md`、`EDITORIAL_STANDARDS.md`、`docs/WRITING_STYLE.md`、`docs/SITE_QUALITY_CHECKS.md`、本ログを確認。着手時のオープンPRは0件。依頼で触れられた Codex の点検の記録はリポジトリ内で確認できず、依頼文の範囲で作業した。
+- **About欄は未更新。** APIで読んだ現状は description が空、Website が旧URL `https://teruluce07-cmd.github.io/disney-bgs/`。更新は接続経路の制限（HTTP 403）で拒否された。運営者がGitHubの画面で、Website を `https://teruluce.github.io/disney-bgs/`、Description を「BGS Chroniclesは、東京ディズニーリゾートのBGS（バックグラウンドストーリー）を読み解く個人の資料集です。」にする必要がある。
+- トップの640px以下で、英語副題を「東京ディズニーランドとシーの物語を読む資料集」に差し替えた（`index.html`、`home.css`。`home.css` の読み込みに版番号を追加）。641px以上は英語副題のまま。検索タイトル・説明文・導入本文・タワー・オブ・テラーの表記・表示日・サイトマップは変更なし。
+- 表示比較：Google Fonts に接続できないため、同じ書体を npm の @fontsource から読み込ませた。390×844では日本語の案内が上端から約142pxの位置に入る（導入本文は約757px）。320×568では副題が2行から1行になり、写真の上端が410pxから391pxになった。両幅で題字は1行、横はみ出しなし。[比較画像](../.github/review/mobile-subtitle-20261213/)
+- 検証：`check_site.py`、`build_archive.py --check`、`git diff --check` 成功。Chromiumの `homepage_smoke.cjs` 16条件と `browser_smoke.cjs` 252条件が成功。641／768／1280pxの題字まわりは main と画素一致。実機は未確認。
+- **日本のGoogle検索と Search Console は未確認**（この作業環境からアクセスする手段がない）。直近28日間の指名クエリの表示回数・クリック数は未取得。
+- ドラフトPR。マージ・公開は運営者の承認待ち。
