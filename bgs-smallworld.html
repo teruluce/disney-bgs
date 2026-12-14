@@ -76,6 +76,7 @@
   <link rel="stylesheet" href="mobile.css">
   <link rel="stylesheet" href="reading.css">
   <link rel="stylesheet" href="smallworld.css">
+<style>img { -webkit-user-drag: none; -webkit-touch-callout: none; }</style>
 </head>
 <body class="reading-page reading-smallworld">
 <a class="skip-link" href="#reading-start">本文へ移動</a>
@@ -353,5 +354,12 @@
   </div>
 </div>
 <script src="smallworld.js"></script>
+<script>
+  for (const type of ['contextmenu', 'dragstart']) {
+    document.addEventListener(type, event => {
+      if (event.target instanceof HTMLImageElement) event.preventDefault();
+    });
+  }
+</script>
 </body>
 </html>

@@ -768,5 +768,12 @@
   <a class="pagination-home" href="./#toc"><span class="pagination-label">ARCHIVE</span><span class="pagination-title">記事目次へ</span></a>
   <a class="pagination-next" href="bgs-worldbazaar.html"><span class="pagination-label">次の記事 →</span><span class="pagination-title">L03 · World Bazaar</span></a>
 </nav>
+<script>
+  for (const type of ['contextmenu', 'dragstart']) {
+    document.addEventListener(type, event => {
+      if (event.target instanceof HTMLImageElement) event.preventDefault();
+    });
+  }
+</script>
 </body>
 </html>
