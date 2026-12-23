@@ -46,3 +46,7 @@ Banghamは参加者の名前と自身の経験を述べ、外板、裏方の仕�
 22. [VII　米国海洋大気庁 “What is a hydrophone?”（現在の海洋観測）](https://oceanservice.noaa.gov/facts/hydrophone.html)
 23. [VIII　オリエンタルランド企業史「東京ディズニーシープロジェクト」（投資額と全長140メートル）](https://www.olc.co.jp/ja/company/history/history05.html)
 24. [VIII　Bob BanghamのLinkedIn投稿と同投稿に収録されたVal Usle氏の回想（外板・用途の移転・将来拡張）。拡張された施設名の明記はない。](https://www.linkedin.com/posts/bobbangham_as-one-of-genslers-first-themed-entertainment-activity-7371581127989510144-1K64)
+
+## 追加の現地資料
+
+運営者提供の写真9点を照合。時計の縁の三隻と広告、港務所とホテルの位置、船首の継ぎ目、通路の救命浮環、マスト越しの煙突、甲板から見える市場の看板、対岸の夜景を本文に反映。季節のツリーや「25」の装飾から初航海の日付や物語の年は推定しない。信号旗の意味や通路のぼけた札の階名も補っていない。
