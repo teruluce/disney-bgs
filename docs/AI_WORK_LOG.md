@@ -1913,3 +1913,8 @@
 - check_site.py、トップの16レイアウト、記事データのテスト19件とWorkerローカル試験2件を確認。Chromiumの320・390・768・1440pxで検索から記事への移動、写真、横幅と第VIII章への遷移を検査。
 - 同日追記。追加の現地写真9枚を資料として参照し、第I・V・VIII章と終章を加筆。写真から特定できない撮影日や信号旗の意味は補わない。初稿でChromium全体261件・読書196件とGitHubの3ブラウザー試験が合格。
 - 同日、運営者提供ZIPの12点を確認し、追加11点と既掲の広告を掲載。写真の対応と見送り理由は取材記録に追記。第I〜III章に姉妹船説、タグボートの接離岸支援、タイタニック号の第4煙突を加筆。誕生史の「飾り」も換気・厨房排気の説明に修正し、出典・リンク・日付を更新。本文12,881字、資料27件。check_site.pyと公開画像23点のメタデータを確認。
+
+### 2026-12-23（JST）— Codex-BGS-20261223 / BGS Chronicles の公開開始日
+
+- GitHub Pagesの公開記録と当時のHTMLを照合。5月25日公開のトップは前身の「teru_luce_ Links」。5月28日13:57 JSTに「BGS Chronicles」の名称を掲げたトップの公開を確認し、2026-05-28を本誌の公開開始日として採用した。[前身のビルド](https://api.github.com/repos/teruluce/disney-bgs/pages/builds/1014230870) ／ [改称のコミット](https://github.com/teruluce/disney-bgs/commit/29fd849f98491a3274be0f31d35010572dde0b50) ／ [改称時のビルド](https://api.github.com/repos/teruluce/disney-bgs/pages/builds/1018410612)
+- トップのJSON-LDで `WebSite.datePublished` に公開開始日を追加。公開用HTMLの差分はこの1行のみ。全29ページの静的SEO検査は警告0件、サイト検査と単体テスト40件、JSON-LDの値と配置の照合および差分検査は成功。本番反映と検索・AIサービス側の再取得は未確認。
