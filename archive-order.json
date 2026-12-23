@@ -26,6 +26,11 @@
           "tocTitle": "Cinderella Castle"
         },
         {
+          "url": "bgs-jungle-cruise.html",
+          "id": "jungle-cruise-card",
+          "tocTitle": "Jungle Cruise"
+        },
+        {
           "url": "bgs-btm.html",
           "id": "btm-card",
           "tocTitle": "Big Thunder Mountain"

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teruluce.github.io/disney-bgs/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-spatial-epic.html</loc>
@@ -113,6 +113,10 @@
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-ss-columbia.html</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://teruluce.github.io/disney-bgs/bgs-jungle-cruise.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
 
