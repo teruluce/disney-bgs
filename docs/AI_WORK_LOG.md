@@ -1918,3 +1918,12 @@
 
 - GitHub Pagesの公開記録と当時のHTMLを照合。5月25日公開のトップは前身の「teru_luce_ Links」。5月28日13:57 JSTに「BGS Chronicles」の名称を掲げたトップの公開を確認し、2026-05-28を本誌の公開開始日として採用した。[前身のビルド](https://api.github.com/repos/teruluce/disney-bgs/pages/builds/1014230870) ／ [改称のコミット](https://github.com/teruluce/disney-bgs/commit/29fd849f98491a3274be0f31d35010572dde0b50) ／ [改称時のビルド](https://api.github.com/repos/teruluce/disney-bgs/pages/builds/1018410612)
 - トップのJSON-LDで `WebSite.datePublished` に公開開始日を追加。公開用HTMLの差分はこの1行のみ。全29ページの静的SEO検査は警告0件、サイト検査と単体テスト40件、JSON-LDの値と配置の照合および差分検査は成功。本番反映と検索・AIサービス側の再取得は未確認。
+
+### 2026-12-24（JST）— Claude-BGS-20261224 / HTML文法の指摘3件を修正
+
+- 着手時の main は cab011f、未マージPRは0件。運営者の依頼でコード全体を点検し、HTML文法検査（html-validate）の指摘3件を修正。
+- `bgs-spatial-epic.html`：表の `caption` を `table` の先頭へ移動（表示位置はCSSの `caption-side: bottom` のまま）。
+- `index.html`・`bgs-portdiscovery.html`：アクアトピア終了スタンプに `role="img"` を追加し、日本語の `aria-label` が有効な要素にした。本文の変更はなく、更新日とサイトマップは据え置き。
+- 検証：html-validate（standard。末尾空白など様式上の一部規則は除外）の指摘0件、check_site.py 合格。該当3要素は幅390・1280pxの修正前後のスクリーンショットが一致（外部読み込みは遮断）。
+- 修正前の点検では全29ページを幅390・1280pxで開き、JavaScriptエラー、読み込み失敗、横はみ出し、ID重複、ページ内リンク切れは検出なし（`World bazaar.html` は転送のみ確認）。
+- 未確認：読み上げソフトでの実際の読み上げ、公開画面。PR作成まで。マージ・公開は運営者の承認待ち。
