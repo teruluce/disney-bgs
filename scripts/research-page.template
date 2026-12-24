@@ -48,7 +48,7 @@
       <output role="status"></output>
       $switch
     </div>
-    $body
+$body
   </main>
   <footer><a href="./#toc">記事目次へ</a><span lang="en">BGS Chronicles</span><a href="terms/">利用規約</a></footer>
 </body>

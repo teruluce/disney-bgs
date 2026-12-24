@@ -67,7 +67,9 @@ async function changedPixels(page, before, after, rect) {
         assert.ok(await page.locator('.reading-start').evaluate(e => {let r=e.getBoundingClientRect();return r.top>=-1&&r.bottom<=innerHeight+1}),`${file}: skip landing`);
         const record={file,width,height,engine};
         if (engine === 'chromium' && width === 390) {
-          for (const summary of await page.locator('details > summary').all()) {
+          // In the graph only the selected record is focusable. research_smoke selects each record.
+          const summaries = file === 'connections.html' ? 'article:visible details > summary' : 'details > summary';
+          for (const summary of await page.locator(summaries).all()) {
             const before = await summary.evaluate(e => e.parentElement.open);
             await summary.focus(); await page.keyboard.press('Enter');
             assert.notEqual(await summary.evaluate(e => e.parentElement.open),before);

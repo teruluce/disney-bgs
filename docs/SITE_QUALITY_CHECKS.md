@@ -101,3 +101,23 @@ to avoid duplicate full-size requests. `check_site.py` now checks these invarian
 Noto Serif JP requests use variable weight ranges with the same font files;
 retain page-specific typography and verify normal and fallback fonts separately.
 Measurements and scope are recorded in `docs/performance/20261130.md`.
+
+## 資料室・相関図と記事末の案内
+
+記事の追加・並べ替え、巻末資料や関連する章の変更、資料の追加後は
+`python scripts/build_archive.py` で記事と資料ページを再生成し、
+`python scripts/check_site.py` で生成漏れとリンクを確認する。
+資料ページのみなら `python scripts/build_research.py` でも更新できる。
+`archives.html` と `connections.html` は生成物。共通の骨組みは
+`scripts/research-page.template`、誌面ごとの組み立ては
+`scripts/build_research.py` にある。公開時のサーバー処理は不要。
+
+- 目録は台帳にある記事の `details.source-note#sources` からリスト項目を掲載順に取得する。記事単位の収録数であり、同じ資料を複数の記事が引用していても統合しない。資料欄がないときは出典未確認と表示する。
+- `research.json` の `records` のキーは永続リンクの一部。記事は台帳のカードID末尾の `-card` を除いたキーと章IDで参照する。たとえば `soarin#falco` は記事の表示番号が変わっても同じ章を指す。パークは複数指定でき、図中の略称は `short`、検索時の別表記は `alias` に置く。
+- 関係は `relations` に一組につき一度だけ記載する。両側から読める説明と、照合した `sources` のキーを必ず入れる。二次資料には `secondary` を指定する。全件を照合した日が `checked`。未照合の関係は追加しない。今後の年表・写真等は、この項目キーを参照する別のコレクションとして拡張できる。
+- 記事末の質問文は `reading-help.js` だけで組み立てる。記事の現在地や本文を含めない。外部のURL形式が変わった場合は、質問文のコピーを維持したままリンク先を見直す。
+
+ブラウザー試験と同じローカルサーバーで `node scripts/help_smoke.cjs` と
+`node scripts/research_smoke.cjs` を実行する。前者は外部への送信を遮断し、
+リンク先、コピー、手動選択を検査する。ChatGPTでの実際の表示は別途確認する。
+後者は相関図の移動と倍率、一覧、資料室への往復、検索、非JS時の導線を検査する。

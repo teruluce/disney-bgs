@@ -113,7 +113,7 @@ PAGINATION = re.compile(r'(<nav class="article-pagination"[^>]*>).*?(</nav>)', r
 
 
 READING_HELP = """<section class="reading-help" aria-label="記事の理解を深める" hidden>
-  <a target="_blank" rel="noopener noreferrer">ChatGPTでこの記事を読み解く<span aria-hidden="true"> ↗</span></a>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTでこの記事を読み解く<span aria-hidden="true"> ↗</span></a>
   <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
   <details>
     <summary>質問文を確認・コピー</summary>
