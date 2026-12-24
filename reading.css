@@ -95,7 +95,7 @@
   text-decoration: underline;
   cursor: pointer;
 }
-.reading-help a { font-size: .96rem; font-weight: 600; }
+.reading-help a { font-size: .96rem; font-weight: 500; }
 .reading-help p { margin: .35rem 0 0; font: inherit; color: inherit; }
 .reading-help summary::before { content: '＋'; margin-right: .4em; }
 .reading-help details[open] summary::before { content: '−'; }
