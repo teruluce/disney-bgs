@@ -87,3 +87,9 @@
 - [掲示板](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-board.webp)
 - [天幕の名札](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-boat-name.webp)
 - [お守り](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-charms.webp)
+
+## 船名とカリフォルニアでの開発（2026年12月24日確認）
+
+17. [王立中央アフリカ博物館『Kwango』](https://www.africamuseum.be/sites/default/files/media/docs/research/publications/rmca/online/monographies-provinces/kwango_2.pdf#page=12) 地図と水系の節で二河川を照合。船名は[12][14]と提供写真で判読した四例。全船共通の規則や女性のモデルは特定していない。
+18. [The Walt Disney Family Museum](https://www.waltdisney.org/blog/disney-jungle-cruise-ride) ウォルト本人の回想にある安全性・実用性と素材、Chris Mueller、Bob Mattey、同館が初期のAudio-Animatronicsと位置づけた動物たち。東京の開発逸話とは区別した。
+19. [D23, Enchanted Tiki Room](https://d23.com/a-to-z/enchanted-tiki-room/) 1963年の高度な方式と、それ以前の可動人形を区別。1955年に同一方式が完成していたとはしていない。
