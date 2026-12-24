@@ -66,15 +66,46 @@
     let list = narrow.matches;
     let current = 'sea';
 
-    let zoom = 1, x = 0, y = 0, drag, dragged = false;
+    let zoom = 1, x = 0, y = 0, drag, pinch, dragged = false, moved = false;
+    const pointers = new Map();
+    const fit = () => Math.min(1, frame.clientWidth / plot.offsetWidth);
+    const clamp = scale => Math.max(Math.min(.65, fit()), Math.min(4, scale));
 
     function move(scale, dx, dy) {
-      zoom = Math.max(.65, Math.min(4, scale));
+      zoom = clamp(scale);
       const limitX = plot.offsetWidth * zoom / 2;
       const limitY = plot.offsetHeight * zoom / 2;
       x = Math.max(-limitX, Math.min(limitX, dx));
       y = Math.max(-limitY, Math.min(limitY, dy));
       plot.style.transform = `translate(${x}px,${y}px) scale(${zoom})`;
+    }
+
+    // Narrow screens open at a readable size; wider ones show the whole chart.
+    function home() {
+      moved = false;
+      move(narrow.matches ? 1 : fit(), 0, 0);
+    }
+
+    // Zoom about the middle of the frame, so the current view does not drift.
+    function scaleBy(factor) {
+      const next = clamp(zoom * factor);
+      moved = true;
+      move(next, x * next / zoom, y * next / zoom);
+    }
+
+    function pan(dx, dy) {
+      moved = true;
+      move(zoom, dx, dy);
+    }
+
+    function fingers() {
+      const [a, b] = [...pointers.values()];
+      const bounds = frame.getBoundingClientRect();
+      return {
+        distance: Math.hypot(a.x - b.x, a.y - b.y) || 1,
+        x: (a.x + b.x) / 2 - bounds.left - bounds.width / 2,
+        y: (a.y + b.y) / 2 - bounds.top - bounds.height / 2
+      };
     }
 
     function highlight(id) {
@@ -106,7 +137,7 @@
         const bounds = frame.getBoundingClientRect();
         if (rect.left < bounds.left || rect.right > bounds.right ||
             rect.top < bounds.top || rect.bottom > bounds.bottom) {
-          move(zoom, (plot.offsetWidth / 2 - node.offsetLeft) * zoom,
+          pan((plot.offsetWidth / 2 - node.offsetLeft) * zoom,
             (plot.offsetHeight / 2 - node.offsetTop) * zoom);
         }
       });
@@ -159,14 +190,14 @@
     mode.addEventListener('click', () => { list = !list; display(); });
     narrow.addEventListener('change', () => { list = narrow.matches; display(); });
     const [minus, plus, reset] = network.querySelectorAll('button');
-    minus.onclick = () => move(zoom / 1.2, x, y);
-    plus.onclick = () => move(zoom * 1.2, x, y);
-    reset.onclick = () => move(1, 0, 0);
+    minus.onclick = () => scaleBy(1 / 1.2);
+    plus.onclick = () => scaleBy(1.2);
+    reset.onclick = home;
     const keys = {ArrowLeft:[40,0], ArrowRight:[-40,0], ArrowUp:[0,40], ArrowDown:[0,-40]};
     frame.addEventListener('keydown', event => {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
       const delta = keys[event.key];
-      if (delta) move(zoom, x+delta[0], y+delta[1]);
+      if (delta) pan(x+delta[0], y+delta[1]);
       else if (event.key === '+') plus.click();
       else if (event.key === '-') minus.click();
       else if (event.key === '0') reset.click();
@@ -174,18 +205,38 @@
       event.preventDefault();
     });
     frame.addEventListener('pointerdown', event => {
-      if (event.button || !event.isPrimary) return;
-      dragged = false;
-      drag = {id:event.pointerId, startX:event.clientX, startY:event.clientY, x, y};
+      if (event.button) return;
+      if (event.isPrimary) {
+        pointers.clear();
+        dragged = false;
+      }
+      pointers.set(event.pointerId, {x:event.clientX, y:event.clientY});
       event.target.setPointerCapture(event.pointerId);
+      if (pointers.size === 1) {
+        drag = {id:event.pointerId, startX:event.clientX, startY:event.clientY, x, y};
+      } else if (pointers.size === 2) {
+        drag = null;
+        dragged = true;
+        pinch = {...fingers(), zoom, offsetX:x, offsetY:y};
+      }
     });
     frame.addEventListener('pointermove', event => {
+      if (!pointers.has(event.pointerId)) return;
+      pointers.set(event.pointerId, {x:event.clientX, y:event.clientY});
+      if (pinch && pointers.size === 2) {
+        const now = fingers();
+        const next = clamp(pinch.zoom * now.distance / pinch.distance);
+        moved = true;
+        move(next, now.x - (pinch.x - pinch.offsetX) * next / pinch.zoom,
+          now.y - (pinch.y - pinch.offsetY) * next / pinch.zoom);
+        return;
+      }
       if (drag?.id !== event.pointerId) return;
       const dx = event.clientX - drag.startX;
       const dy = event.clientY - drag.startY;
       if (!dragged && Math.hypot(dx, dy) < 5) return;
       dragged = true;
-      move(zoom, drag.x + dx, drag.y + dy);
+      pan(drag.x + dx, drag.y + dy);
     });
     frame.addEventListener('dragstart', event => event.preventDefault());
     frame.addEventListener('click', event => {
@@ -194,7 +245,16 @@
         event.stopPropagation();
       }
     });
-    frame.addEventListener('lostpointercapture', () => { drag = null; });
+    frame.addEventListener('lostpointercapture', event => {
+      pointers.delete(event.pointerId);
+      drag = pinch = null;
+    });
+    // Runs when the chart first appears and whenever its frame changes size.
+    new ResizeObserver(() => {
+      if (!frame.clientWidth) return;
+      if (moved) move(zoom, x, y);
+      else home();
+    }).observe(frame);
     return {update: display, reveal};
   }
 
