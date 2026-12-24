@@ -37,7 +37,7 @@
 
 - [3] の献立写真で火曜日の Three-Toed Skink は三本指のトカゲ。月曜から木曜の味のたとえが金曜の鶏肉につながる。
 - [15] の末尾でワタナベが説明する「友だちであり続ける」願いは日本語で要旨を記した。台詞の逐語引用ではない。
-- 一覧・OGP は本稿用に幾何図形で描いた川とボートの挿絵。色や形は説明用の図案で、特定の船の記録ではない。外部写真の転載はない。
+- 運営者提供の東京の写真7点。2022年の水辺の動物と探険隊、2023年の船着き場、荷物、赤い天幕の船、滝とヘビ、ワニ。赤い天幕の名札は AMAZON ANNIE と判読。撮影時点の記録で、現在の運航状況は断定しない。第Ⅰ章の鉄道は A World of Dreams と同じ TERU_LUCE_ 撮影写真。一覧・OGPも青い天幕の船の写真に更新。外部資料の写真は転載していない。
 
 ## 出典一覧
 
@@ -87,3 +87,9 @@
 - [掲示板](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-board.webp)
 - [天幕の名札](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-boat-name.webp)
 - [お守り](https://maiway.jp/images/blog/tdr-guide-jungle-cruise-charms.webp)
+
+## 船名とカリフォルニアでの開発（2026年12月24日確認）
+
+17. [王立中央アフリカ博物館『Kwango』](https://www.africamuseum.be/sites/default/files/media/docs/research/publications/rmca/online/monographies-provinces/kwango_2.pdf#page=12) 地図と水系の節で二河川を照合。船名は[12][14]と提供写真で判読した四例。全船共通の規則や女性のモデルは特定していない。
+18. [The Walt Disney Family Museum](https://www.waltdisney.org/blog/disney-jungle-cruise-ride) ウォルト本人の回想にある安全性・実用性と素材、Chris Mueller、Bob Mattey、同館が初期のAudio-Animatronicsと位置づけた動物たち。東京の開発逸話とは区別した。
+19. [D23, Enchanted Tiki Room](https://d23.com/a-to-z/enchanted-tiki-room/) 1963年の高度な方式と、それ以前の可動人形を区別。1955年に同一方式が完成していたとはしていない。
