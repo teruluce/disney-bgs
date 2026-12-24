@@ -28,6 +28,7 @@ async function changedPixels(page, before, after, rect) {
   const options = { headless:true };
   if (process.env.HTTPS_PROXY) options.proxy = {server:process.env.HTTPS_PROXY,bypass:'localhost,127.0.0.1'};
   if (engine === 'chromium') Object.assign(options, {executablePath:process.env.BGS_CHROMIUM || '/usr/bin/chromium',args:['--no-sandbox']});
+  if (engine === 'webkit' && process.env.BGS_WEBKIT) options.executablePath = process.env.BGS_WEBKIT;
   let browser, context;
   if (engine === 'firefox' && process.env.BGS_FIREFOX_PROFILE) {
     context = await pw.firefox.launchPersistentContext(process.env.BGS_FIREFOX_PROFILE, {...options,reducedMotion:'reduce'});

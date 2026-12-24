@@ -1,8 +1,9 @@
 /* Approved R3 homepage. Loaded only by index.html, after the shared layers. */
 .home-jumps {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 24px;
+  gap: 0 clamp(9px, 3vw, 24px);
   margin-top: 8px;
 }
 .home-jumps a {

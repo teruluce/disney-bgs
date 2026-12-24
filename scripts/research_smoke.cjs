@@ -1,0 +1,88 @@
+/* Start the local server as for browser_smoke.cjs. No external requests required. */
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const {records, relations} = require('../research.json');
+const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
+
+(async () => {
+  const browser = await chromium.launch({executablePath:process.env.BGS_CHROMIUM || '/usr/bin/chromium'});
+  try {
+    const page = await browser.newPage({viewport:{width:1366,height:900},reducedMotion:'reduce'});
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.route('https://fonts.**/*', route => route.abort());
+    await page.goto(base + 'connections.html');
+    const selected = page.locator('article:visible');
+    const nodes = page.locator('.plot a');
+    const query = page.locator('input');
+    const list = page.locator('#directory li:visible');
+    const reset = page.locator('button[type=reset]');
+    assert.equal(await selected.getAttribute('id'), 'sea');
+    assert.equal(await list.count(), Object.keys(records).length);
+    assert.equal(await nodes.count(), await list.locator('a').evaluateAll(links =>
+      links.filter(a => a.parentElement.classList.contains('related')).length));
+    await page.getByLabel('拡大', {exact:true}).click();
+    const transform = () => page.locator('.plot').evaluate(e => e.style.transform);
+    const zoomed = await transform();
+    assert.match(zoomed,/scale\(1.2\)/);
+    const box = await page.locator('.frame').boundingBox();
+    await page.mouse.move(box.x+40,box.y+35);
+    await page.mouse.down();
+    await page.mouse.move(box.x+100,box.y+85,{steps:5});
+    await page.mouse.up();
+    assert.notEqual(await transform(), zoomed);
+    await page.getByText('位置と倍率を戻す').click();
+    await page.locator('.frame').press('ArrowLeft');
+    assert.match(await transform(), /40px/);
+    await page.locator('.frame').press('0');
+    await page.locator('.plot a[href="#falco"]').press('Enter');
+    assert.equal(await selected.getAttribute('id'), 'falco');
+    await selected.locator('summary').first().click();
+    assert.ok(await selected.locator('.source').first().isVisible());
+    await selected.locator('.cross').click();
+    await page.waitForURL('**/archives.html#entry-falco');
+    assert.ok(await page.locator('#entry-falco[open]').count());
+    await page.locator('#entry-falco .cross').click();
+    await page.waitForURL('**/connections.html#falco');
+    await query.fill('Ｈｅｎｒｙ Mystic');
+    assert.equal(await selected.getAttribute('id'), 'mystic');
+    await page.selectOption('#park','tdl');
+    assert.equal(await list.count(),0);
+    assert.equal(await selected.count(),0);
+    await reset.click();
+    await page.selectOption('#kind','船舶');
+    await page.selectOption('#park','tds');
+    assert.ok(await list.count() > 0);
+    assert.equal(await page.locator('#directory li:visible:not([data-kind="船舶"])').count(),0);
+    await reset.click();
+    await page.locator('#mode').click();
+    assert.ok(await page.locator('#network').isHidden());
+    await page.setViewportSize({width:320,height:800});
+    await page.goto(base+'connections.html');
+    assert.ok(await page.locator('#network').isHidden());
+    for (const key of Object.keys(records)) {
+      await page.locator(`#directory a[href="#${key}"]`).click();
+      assert.equal(await selected.getAttribute('id'),key);
+      assert.equal(await selected.locator('.neighbor').count(),relations.filter(e => [e.from,e.to].includes(key)).length);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
+    }
+    await page.goto(base + 'archives.html');
+    await query.fill('Laughing Place');
+    assert.ok(await page.locator('#book-sea[open]').isVisible());
+    await reset.click();
+    await page.selectOption('#kind','出典未確認');
+    assert.equal(await page.locator('.entry:visible:not([data-kind="出典未確認"])').count(),0);
+    await reset.click();
+    await page.locator('details').evaluateAll(nodes => nodes.forEach(d => d.open = true));
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
+    assert.deepEqual(errors,[]);
+    const plain = await browser.newPage({javaScriptEnabled:false,viewport:{width:390,height:844}});
+    await plain.route('https://fonts.**/*', route => route.abort());
+    await plain.goto(base+'connections.html');
+    assert.equal(await plain.locator('article:visible').count(),Object.keys(records).length);
+    await plain.goto(base+'archives.html');
+    assert.ok(await plain.locator('.book').count());
+    assert.ok(await plain.locator('form').isHidden());
+    console.log('PASS research: graph, search, filters, cross-links, mobile records, bibliography and no JS');
+  } finally { await browser.close(); }
+})();

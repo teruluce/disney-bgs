@@ -11,6 +11,8 @@ COMMANDS = (
     [sys.executable, "scripts/update_share_links.py", "--check"],
     [sys.executable, "scripts/check_archive.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],
+    [sys.executable, "scripts/build_research.py", "--check"],
+    ["node", "--check", "research.js"],
     ["node", "--check", "site.js"],
     ["node", "--check", "reading-help.js"],
 )

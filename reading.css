@@ -118,3 +118,20 @@
 }
 .reading-help :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 @media print { .reading-help { display: none; } }
+.research-links {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  font: 400 .86rem/1.6 'Noto Serif JP', serif;
+  padding: 0 .5em;
+}
+.research-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #6b1e2a;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.research-links a:focus-visible { outline: 2px solid currentColor; }
