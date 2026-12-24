@@ -195,3 +195,16 @@ a.record-link:is(:hover,:focus-visible) .record-link-title,
   .article-pagination :is(.pagination-prev,.pagination-next) { min-height:58px; }
   .article-pagination:not(:has(> a:is(.pagination-prev,.pagination-next))) > .is-empty { display:none; }
 }
+
+/* Footer policy link */
+body a.terms-link {
+  display: block;
+  width: fit-content;
+  margin: 6px auto 0;
+  padding: 10px 12px;
+  color: inherit;
+  font: .85rem/1.7 "Yu Mincho", serif;
+  letter-spacing: .08em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
