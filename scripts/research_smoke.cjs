@@ -56,6 +56,22 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
     await page.setViewportSize({width:320,height:800});
     await page.goto(base+'connections.html');
     assert.ok(await page.locator('#network').isHidden());
+    await page.locator('#mode').click();
+    const frameWidth = await page.locator('.frame').evaluate(e => e.getBoundingClientRect().width);
+    assert.ok(frameWidth <= 320, `chart frame overflows the screen: ${frameWidth}px`);
+    await page.locator('#mode').click();
+    await page.setViewportSize({width:768,height:900});
+    await page.goto(base+'connections.html');
+    await page.waitForFunction(() => document.querySelector('.plot').style.transform);
+    assert.equal(await page.evaluate(() => {
+      const f = document.querySelector('.frame').getBoundingClientRect();
+      return [...document.querySelectorAll('.plot a')].filter(a => {
+        const r = a.getBoundingClientRect();
+        return r.left < f.left || r.right > f.right || r.top < f.top || r.bottom > f.bottom;
+      }).length;
+    }), 0, 'nodes clipped on tablet');
+    await page.setViewportSize({width:320,height:800});
+    await page.goto(base+'connections.html');
     for (const key of Object.keys(records)) {
       await page.locator(`#directory a[href="#${key}"]`).click();
       assert.equal(await selected.getAttribute('id'),key);

@@ -86,7 +86,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 .connections form, .result-bar, #directory { grid-column: 1/-1; }
 .enhanced .notes { grid-row: 3; grid-column: 2; }
 .enhanced .notes article { margin: 0; }
-.enhanced #network { grid-row: 3; grid-column: 1; }
+.enhanced #network { grid-row: 3; grid-column: 1; min-width: 0; }
 .enhanced.list #directory { grid-row: 3; grid-column: 1; margin-top: 0; }
 .enhanced.list .shelves { grid-template-columns: 1fr; }
 #directory a::after { content: '→'; }
@@ -125,7 +125,9 @@ article summary { display: list-item; padding: .45rem 0; font-size: .84rem; colo
 .enhanced.connections:not(.list) #directory { order: 2; }
 .frame {
   position: relative;
+  width: 100%;
   overflow: hidden;
+  overflow: clip;
   cursor: grab;
   touch-action: none;
   aspect-ratio: 1800 / 1130;
