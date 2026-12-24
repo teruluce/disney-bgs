@@ -9,7 +9,12 @@
     "tower": {"title":"東京ディズニーリゾート「タワー・オブ・テラー」","url":"https://www.tokyodisneyresort.jp/tds/attraction/detail/243/"},
     "jungle": {"title":"東京ディズニーリゾート・ブログ「ジャングルクルーズに学ぶ！ベンチャービジネス成功の秘訣」","url":"https://www.tokyodisneyresort.jp/tdrblog/detail/120528/"},
     "history": {"title":"Attractions Magazine「The story behind S.E.A.」","url":"https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers","secondary":true},
-    "portrait": {"title":"Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」","url":"https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/","secondary":true}
+    "portrait": {"title":"Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」","url":"https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/","secondary":true},
+    "chronicles-sea": {"title":"S.E.A.","url":"https://teruluce.github.io/disney-bgs/bgs-sea.html","internal":true},
+    "chronicles-soarin": {"title":"ソアリン","url":"https://teruluce.github.io/disney-bgs/bgs-soarin.html","internal":true},
+    "chronicles-tot": {"title":"タワー・オブ・テラー","url":"https://teruluce.github.io/disney-bgs/bgs-tot.html","internal":true},
+    "chronicles-ss-columbia": {"title":"S.S.コロンビア号","url":"https://teruluce.github.io/disney-bgs/bgs-ss-columbia.html","internal":true},
+    "chronicles-jungle-cruise": {"title":"ジャングルクルーズ","url":"https://teruluce.github.io/disney-bgs/bgs-jungle-cruise.html","internal":true}
   },
   "records": {
     "sea": {
@@ -96,7 +101,20 @@
       "name":"ジャングルクルーズ","short":"ジャングルクルーズ","alias":"Jungle Cruise ワイルドライフ・エクスペディション",
       "kind":"施設","parks":["tdl"],"articles":["jungle-cruise#railway"],
       "note":"船長の案内で川を巡る東京のクルーズ。船着き場の二階には鉄道の駅があります。"
-    }
+    },
+    "aletta": {"name":"アレッタ","short":"アレッタ","kind":"動物","parks":["tds"],"articles":["soarin#falco"],"note":"カメリアの肖像画で、肩にとまっているハヤブサです。"},
+    "fly": {"name":"ドリームフライヤー","short":"ドリームフライヤー","kind":"資料・品物","parks":["tds"],"articles":["soarin#falco"],"note":"飛行の研究を続けたカメリアが完成させた乗り物です。"},
+    "portrait": {"name":"1899年の集合肖像画","short":"1899年の集合肖像画","kind":"資料・品物","parks":["hk"],"articles":["sea#installations"],"note":"ミスティック・マナーに飾られた学会員の肖像画です。"},
+    "captain": {"name":"オーシャニア船長","short":"オーシャニア船長","kind":"人物","parks":["hk"],"articles":["sea#history"],"note":"1899年の学会の肖像画に姿を残す船長です。"},
+    "idol": {"name":"シリキ・ウトゥンドゥ","short":"シリキ・ウトゥンドゥ","kind":"資料・品物","parks":["tds"],"articles":["tot#incident"],"note":"ハイタワー三世が大晦日にホテルで披露した偶像です。"},
+    "preserve": {"name":"ニューヨーク市保存協会","short":"ニューヨーク市保存協会","kind":"組織","parks":["tds"],"articles":["tot#prologue"],"note":"閉鎖されたホテルを人々に公開した団体です。"},
+    "tour": {"name":"見学ツアー","short":"見学ツアー","kind":"出来事","parks":["tds"],"articles":["tot#prologue"],"note":"保存協会の案内でホテルの中を巡ります。"},
+    "ad": {"name":"港の広告","short":"港の広告","kind":"資料・品物","parks":["tds"],"articles":["ss-columbia#company"],"note":"船会社の三隻の汽船が並び、手前にはコロンビア号が描かれています。"},
+    "press": {"name":"新聞社","short":"新聞社","kind":"組織","parks":["tds"],"articles":["tot#conflict"],"note":"エンディコット三世は海運とともに新聞事業も手がけました。"},
+    "room": {"name":"秘密の会議室","short":"秘密の会議室","kind":"施設","parks":["wdw"],"articles":["sea#installations"],"note":"食堂の隠し扉の向こうに学会員が集まった部屋があります。"},
+    "fez": {"name":"14個のフェズ帽","short":"14個のフェズ帽","kind":"資料・品物","parks":["wdw"],"articles":["sea#installations"],"note":"学会の紋章が入り、一部には会員の名札が添えられています。"},
+    "station": {"name":"二階の鉄道駅","short":"二階の鉄道駅","kind":"施設","parks":["tdl"],"articles":["jungle-cruise#railway"],"note":"船着き場の上にあるウエスタンリバー鉄道の駅です。"},
+    "port": {"name":"メディテレーニアンハーバー","short":"メディテレーニアンハーバー","kind":"施設","parks":["tds"],"articles":["sea#installations"],"note":"要塞から見渡せる港です。"}
   },
   "relations": [
     {"from":"sea","to":"fortress","label":"拠点","text":"探険家たちは港の要塞を拠点に、航海や発明の知識を交換しました。","sources":["society","challenge"]},
@@ -117,6 +135,26 @@
     {"from":"endicott","to":"steamship","label":"所有","text":"エンディコット三世はこの船会社のオーナーです。","sources":["rivals"]},
     {"from":"steamship","to":"columbia","label":"運航","text":"船会社が所有し、運航する客船の一隻がコロンビア号です。","sources":["rivals"]},
     {"from":"canteen","to":"navigation","label":"店名","text":"フロリダの食堂は、英語の店名にジャングル・ナビゲーション・カンパニーの名を掲げています。","sources":["history"]},
-    {"from":"navigation","to":"cruise","label":"観光船","text":"東京では、鉄道が貨物輸送を担うようになり、小型蒸気船を使った観光事業が始まりました。","sources":["jungle"]}
+    {"from":"navigation","to":"cruise","label":"観光船","text":"東京では、鉄道が貨物輸送を担うようになり、小型蒸気船を使った観光事業が始まりました。","sources":["jungle"]},
+    {"from":"fortress","to":"port","label":"港を望む","text":"要塞からはメディテレーニアンハーバーを見渡せます。","sources":["chronicles-sea"]},
+    {"from":"falco","to":"aletta","label":"相棒","text":"肖像画にはカメリアの肩にとまるアレッタが描かれています。","sources":["chronicles-soarin"]},
+    {"from":"falco","to":"fly","label":"完成","text":"カメリアは飛行を研究し、ドリームフライヤーを完成させました。","sources":["chronicles-soarin"]},
+    {"from":"museum","to":"fly","label":"展示","text":"博物館の奥にドリームフライヤーがあります。","sources":["chronicles-soarin"]},
+    {"from":"portrait","to":"mystic","label":"集合肖像画","text":"ミスティック卿はハイタワー三世の隣に描かれています。","sources":["chronicles-sea"]},
+    {"from":"portrait","to":"hightower","label":"集合肖像画","text":"ハイタワー三世は偶像を掲げています。","sources":["chronicles-sea"]},
+    {"from":"portrait","to":"captain","label":"集合肖像画","text":"学会員の中にオーシャニア船長がいます。","sources":["chronicles-sea"]},
+    {"from":"manor","to":"portrait","label":"展示","text":"邸宅には1899年の学会員の集合肖像画が飾られています。","sources":["chronicles-sea"]},
+    {"from":"hightower","to":"idol","label":"収集","text":"ハイタワー三世が持ち帰った偶像です。","sources":["chronicles-tot"]},
+    {"from":"idol","to":"hotel","label":"披露","text":"ホテルで大晦日に披露されました。","sources":["chronicles-tot"]},
+    {"from":"hotel","to":"preserve","label":"公開","text":"保存協会は閉鎖されたホテルの見学ツアーを開きました。","sources":["chronicles-tot"]},
+    {"from":"preserve","to":"tour","label":"主催","text":"保存協会が見学者を案内します。","sources":["chronicles-tot"]},
+    {"from":"hotel","to":"tour","label":"会場","text":"ツアーでホテルの内部を巡ります。","sources":["chronicles-tot"]},
+    {"from":"endicott","to":"press","label":"所有","text":"エンディコット三世が所有していた新聞社です。","sources":["chronicles-tot"]},
+    {"from":"steamship","to":"ad","label":"広告","text":"港の広告に船会社の汽船が三隻並びます。","sources":["chronicles-ss-columbia"]},
+    {"from":"ad","to":"columbia","label":"掲載","text":"広告の手前にコロンビア号が描かれています。","sources":["chronicles-ss-columbia"]},
+    {"from":"canteen","to":"room","label":"隠し扉","text":"食堂の隠し扉から会議室へと続きます。","sources":["chronicles-sea"]},
+    {"from":"sea","to":"room","label":"会合","text":"学会の会員がこの部屋に集まりました。","sources":["chronicles-sea"]},
+    {"from":"room","to":"fez","label":"陳列","text":"会議室の棚に紋章入りの帽子が並びます。","sources":["chronicles-sea"]},
+    {"from":"cruise","to":"station","label":"上階","text":"船着き場の二階に鉄道の駅があります。","sources":["chronicles-jungle-cruise"]}
   ]
 }

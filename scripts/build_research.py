@@ -52,7 +52,7 @@ def record_links(record, articles):
 
 def source_link(data, key):
     source = data['sources'][key]
-    label = '二次資料' if source.get('secondary') else '公式資料'
+    label = '本誌記事' if source.get('internal') else '二次資料' if source.get('secondary') else '公式資料'
     return (f'<a class="source" href="{esc(source["url"])}" rel="noreferrer">'
             f'{label} · {esc(source["title"])} ↗</a>')
 
@@ -89,7 +89,7 @@ def archives(data, articles):
                                      for node in (edge['from'], edge['to']) for park in data['records'][node]['parks']))
         sources.append(f'<li class="entry" data-kind="相関図の出典" data-park="{tags}">{source_link(data, key)}</li>')
     return f"""
-<section class="collection">{heading('人物・組織・施設・船舶・出来事', 'Index')}
+<section class="collection">{heading('人物・組織・施設・船舶・出来事・資料・動物', 'Index')}
   <div class="shelves">{''.join(items)}</div>
 </section>
 <section class="collection" id="bibliography">{heading('参考文献・出典目録', 'Bibliography')}
@@ -148,7 +148,7 @@ def pages():
         archive = page == 'archives'
         subtitle = '資料室' if archive else 'S.E.A. をめぐる相関図'
         title = subtitle + '｜BGS ' + page.title() + ' — BGS Chronicles'
-        description = ('BGS Chroniclesの資料室。記事の参考文献や出典を検索し、人物・組織・施設・船舶・出来事から物語をたどれます。'
+        description = ('BGS Chroniclesの資料室。記事の参考文献や出典を検索し、人物・組織・施設・船舶・出来事・資料・動物から物語をたどれます。'
                        if archive else '探険家・冒険家学会を中心に、人物や施設、船舶と出来事のつながりを出典と関連記事からたどる相関図です。')
         url = BASE_URL + page + '.html'
         schema = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title,

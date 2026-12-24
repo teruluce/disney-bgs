@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 
 from build_archive import ROOT, load_order
 
-KINDS = ('人物', '組織', '施設', '船舶', '出来事')
+KINDS = ('人物', '組織', '施設', '船舶', '出来事', '資料・品物', '動物')
 PARKS = {'tdl': '東京ディズニーランド', 'tds': '東京ディズニーシー',
          'hk': '香港ディズニーランド', 'wdw': 'ウォルト・ディズニー・ワールド'}
 GROUPS = {**PARKS, 'history': '世界のパーク'}
