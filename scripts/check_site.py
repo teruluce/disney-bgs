@@ -12,6 +12,7 @@ COMMANDS = (
     [sys.executable, "scripts/check_archive.py"],
     [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],
     ["node", "--check", "site.js"],
+    ["node", "--check", "reading-help.js"],
 )
 
 

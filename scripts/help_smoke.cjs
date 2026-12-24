@@ -1,0 +1,48 @@
+// Run with the same Playwright setup and local server as browser_smoke.cjs.
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
+const articles = require('../archive-order.json').groups.flatMap(g => g.articles);
+
+(async () => {
+  const browser = await chromium.launch({ executablePath: process.env.BGS_CHROMIUM || '/usr/bin/chromium' });
+  try {
+    const page = await browser.newPage({ viewport: {width:390,height:844}, reducedMotion:'reduce' });
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.route('https://**', route => {
+      if (route.request().url().startsWith('https://chatgpt.com/')) errors.push('Unexpected ChatGPT request');
+      return route.abort();
+    });
+    await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
+      configurable:true, value: { writeText: async text => { window.copied = text; } }
+    }));
+    const panel = page.locator('.reading-help');
+    for (const {url} of articles) {
+      await page.goto(base + url);
+      const link = panel.locator('a');
+      const target = new URL(await link.getAttribute('href'));
+      assert.equal(target.origin + target.pathname, 'https://chatgpt.com/');
+      assert.deepEqual([...target.searchParams.keys()], ['q']);
+      assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+      const prompt = target.searchParams.get('q');
+      const title = (await page.title()).replace(/\s*— BGS Chronicles$/, '');
+      const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+      assert.equal(canonical, 'https://teruluce.github.io/disney-bgs/' + url);
+      assert.ok(prompt.includes('記事タイトル：' + title + '\n記事URL：' + canonical + '\n'), url);
+      assert.ok(prompt.endsWith('記事を取得できない場合は、推測で補わないでください。'));
+      assert.equal(prompt.split('\n').length, 12);
+      await panel.locator('summary').press('Enter');
+      assert.equal(await panel.locator('textarea').inputValue(), prompt);
+      await panel.locator('button').press('Enter');
+      assert.equal(await page.evaluate(() => window.copied), prompt);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, url);
+    }
+    await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', {value:undefined}));
+    await panel.locator('button').press('Enter');
+    assert.ok(await panel.locator('textarea').evaluate(e =>
+      document.activeElement === e && e.selectionEnd-e.selectionStart === e.value.length));
+    assert.deepEqual(errors, []);
+    console.log(articles.length, 'article prompts and copies passed, including manual fallback');
+  } finally { await browser.close(); }
+})();
