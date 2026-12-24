@@ -1973,3 +1973,10 @@
 - 最終検査。check_site.py、build_archive.py --check、HTML文法（変更した30ページ、standard、末尾空白規則を除外）、差分検査に合格。ローカルChromiumはサイト全体288条件、トップ16条件、記事の質問文27件、図の操作・検索・全17項目の選択・JS無効時の表示に合格。読者31ページ×7幅はChromium、Firefox、WebKitで各217条件成功。Chromiumの390pxではaxeの指定規則も検査した。Firefoxは環境内の子プロセス制約により初回起動が完了せず、環境の通常権限で再実行。WebKitは不足ライブラリを作業用領域に展開して実行した。
 - [調査](https://github.com/teruluce/disney-bgs/commit/5bbad8fa672d1cf1dae10365b01dbcd23843eccb) ／ [記事支援](https://github.com/teruluce/disney-bgs/commit/0e53b60258c43355728014513b6c0ee543aece89) ／ [共通台帳](https://github.com/teruluce/disney-bgs/commit/33e394f55889c3eddfbe3345e7d25fff64079121) ／ [探索画面](https://github.com/teruluce/disney-bgs/commit/3e4bb5a351972d5eff1946649170b7fc3f266350) ／ [検証と画像](https://github.com/teruluce/disney-bgs/commit/86f4f4c10bb2f97100a20c8ab009cb7e9e8c63ab) ／ [PR #180](https://github.com/teruluce/disney-bgs/pull/180)。実装版 86f4f4c の [静的検査・3ブラウザー](https://github.com/teruluce/disney-bgs/actions/runs/51619952306) と [既存の非公開試験](https://github.com/teruluce/disney-bgs/actions/runs/51619952229) が成功。端末実機、支援技術による読み上げ、実地の表示速度、ログイン済みChatGPT、公開画面の確認は未実施。運営者レビュー待ち。マージ・本番反映は要承認。
 - Codex-BGS-20261225 追記。PR #180 でトップのフォント指定を資料室と相関図に適用。題字の太さ・字間、英文目次、欧文小見出しを揃え、日本語と記事末のリンクの太さを調整。トップ・新規2ページ・代表3記事をWebフォント有効で320、390、768、1024、1440pxで確認し、横あふれなし。check_site.py、資料探索と全27記事の質問文・コピー検査に合格。本文変更なし。
+
+## 2026-12-25　相関図のタイプライター表記と全体図
+
+- 復元地点は main 20b514c2443b78caae13d4be43a61119e3c74109。運営者がデザイン確認後にマージまで承認。公開後に重大な問題があればマージコミットを git revert -m 1 で取り消すPRを作り、Pages再配信後に確認する。
+- 本誌の題字とSpecial Elite、写真5点を使用。相関図の検索と絞り込みを外し、資料室に集約。小画面は一覧を優先し、全体図に切替可能。
+- 本誌のS.E.A.、ソアリン、タワー・オブ・テラー、S.S.コロンビア号、ジャングルクルーズを照合し、共通記録を30件、関係を39件に拡張。追加分は本誌記事を根拠として区別。既存記事本文・画像・番号は変更なし。
+- check_site.py（45テストを含む）、research_smoke.cjs、1440px・390pxでの表示を確認。ホバー、移動、拡縮、一覧、全項目選択、相互リンク、JS無効時を確認。実機と追加関係の現地再調査は未実施。CIと配信結果はPR参照。

@@ -101,65 +101,108 @@ article li p { font-size: .92rem; margin-bottom: 0; }
 article .neighbor { font-weight: 500; }
 .relation { display: inline-block; margin-left: .75em; color: var(--muted); }
 article summary { display: list-item; padding: .45rem 0; font-size: .84rem; color: var(--bordeaux); }
-.chart { position: sticky; top: 12px; border-block: 1px solid var(--ink); }
+.connections .dateline {
+  border-top: 6px double var(--ink);
+  padding-top: 10px;
+  text-align: center;
+  color: var(--muted);
+  font: .8rem var(--type);
+}
+.connections nav { flex-wrap: wrap; justify-content: center; border-top: none; }
+.connections .brand {
+  flex-basis: 100%;
+  margin: 0;
+  justify-content: center;
+  font-size: clamp(1.9rem, 8vw, 5.8rem);
+  line-height: 1.2;
+  border-bottom: 4px double var(--ink);
+}
+.connections h1, .connections h1 em { font: 400 clamp(1.7rem,3vw,2.35rem) var(--type); }
+.connections h1 { margin: 24px 0 0; }
+.connections output { font: .92rem var(--type); }
+.enhanced.connections:not(.list) main { display: flex; flex-direction: column; }
+.enhanced.connections:not(.list) .notes { order: 1; }
+.enhanced.connections:not(.list) #directory { order: 2; }
 .frame {
   position: relative;
   overflow: hidden;
   cursor: grab;
   touch-action: none;
-  background: radial-gradient(ellipse, #fffdf230 40%, #b88a4124),
-    repeating-linear-gradient(90deg,#87632312 0 1px,transparent 1px 32px),
-    repeating-linear-gradient(0deg,#87632312 0 1px,transparent 1px 32px);
+  aspect-ratio: 1800 / 1130;
+  min-height: 440px;
 }
 .frame:active { cursor: grabbing; }
-.plot, .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.plot { user-select: none; }
-.plot::before, .plot::after, .hub, .plot a { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); }
-.plot::before, .plot::after {
-  content: '';
-  width: min(61%, 364px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 1px dashed #87632370;
-  outline: 1px solid #8763234d;
-  outline-offset: 6px;
-  pointer-events: none;
+.plot {
+  position: absolute;
+  width: max(100%, 970px);
+  aspect-ratio: 1800 / 1130;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  user-select: none;
+  container-type: inline-size;
 }
-.plot::after { width: min(36%, 222px); outline-offset: -6px; }
-.plot line { stroke: #876323; stroke-width: 1.5; }
-.hub {
-  z-index: 1;
-  display: grid;
-  place-content: center;
-  width: min(28%, 150px);
-  aspect-ratio: 1;
-  padding: 8px;
-  border-radius: 50%;
-  text-align: center;
-  background: var(--bordeaux);
-  border: 4px double var(--paper);
-  outline: 1px solid var(--bordeaux);
-  font-size: clamp(.88rem,1.35vw,1.1rem);
-  line-height: 1.55;
-  color: var(--paper);
+.plot svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+.plot path { fill: none; stroke: #385269; stroke-width: 1.8; }
+.plot [data-pair~="sea"] path, .plot [data-pair~="hightower"] path { stroke: #94332b; }
+.plot .direct path { stroke: var(--bordeaux); stroke-width: 4; }
+.plot text {
+  text-anchor: middle;
+  font: 23px Yomogi, cursive;
+  fill: #26495c;
+  stroke: var(--paper);
+  stroke-width: 9;
+  paint-order: stroke;
+  opacity: 0;
 }
-.hub::before { content: '✦'; font: 1.4rem/1.4 var(--display); color: #e1c78f; }
+.plot .direct text,
+.plot:not(:has(.direct)) :is([data-pair="sea fortress"], [data-pair="sea falco"],
+  [data-pair="mystic manor"], [data-pair="canteen room"], [data-pair="falco fly"],
+  [data-pair="endicott steamship"], [data-pair="hightower disappearance"]) text { opacity: 1; }
 .plot a {
-  z-index: 1;
-  width: min(30%, 180px);
+  position: absolute;
+  transform: translate(-50%,-50%);
+  background: var(--paper);
+  color: var(--ink);
   text-decoration: none;
   text-align: center;
-  font-weight: 500;
-  line-height: 1.45;
-  padding: 10px 4px;
-  color: var(--ink);
-  background: #fbf4df;
-  border-block: 3px double #987644;
-  box-shadow: 0 3px 8px #60421512;
+  white-space: nowrap;
+  padding: .22em;
+  font: 500 1.43cqw/1.4 var(--type), 'Noto Serif JP', serif;
 }
-.plot small { display: block; margin-bottom: .3rem; font-size: .78rem; font-weight: 400; }
-.plot a:is(:hover,:focus-visible) { background: var(--bordeaux); color: var(--paper); }
-.plot a:is(:hover,:focus-visible) small { color: inherit; }
+.plot .person { font-size: 1.72cqw; border-bottom: 2px solid #94332b; }
+.plot .sea {
+  color: var(--bordeaux);
+  font-size: 3.4cqw;
+  border: 2px solid;
+  border-radius: 48% 53% 47% 55%;
+  padding: .3em .58em;
+  line-height: 1;
+}
+.plot small { display: block; font: 1.24cqw/1.35 var(--type), 'Noto Serif JP', serif; color: var(--muted); }
+.plot .photo {
+  width: 12%;
+  padding: .42cqw;
+  background: #fffaf0;
+  box-shadow: 1px 3px 6px #43281342;
+  rotate: -4deg;
+}
+.plot .photo:nth-of-type(even) { rotate: 4deg; }
+.plot .photo::before {
+  content: '';
+  position: absolute;
+  top: -.5cqw;
+  left: 30%;
+  width: 40%;
+  height: 1.25cqw;
+  background: #cfb27b77;
+  rotate: -6deg;
+}
+.plot img { display: block; width: 100%; height: auto; aspect-ratio: 200/123; object-fit: cover; filter: grayscale(1) sepia(.35); }
+.plot .photo small { margin-top: .3em; font-size: 1.08cqw; }
+.plot a:is(:hover,:focus-visible,.selected) { color: var(--bordeaux); box-shadow: 0 0 0 1px var(--bordeaux); }
+.plot .distant { opacity: .3; }
+.plot a:focus-visible { opacity: 1; }
 .controls { gap: 0; border-top: 1px solid var(--rule); }
 .controls button { min-width: 44px; border-right: 1px solid var(--rule); }
 .controls button[aria-label] { font-size: 1.3rem; }
@@ -167,7 +210,8 @@ article summary { display: list-item; padding: .45rem 0; font-size: .84rem; colo
 @media (max-width: 960px) {
   .enhanced.connections main { grid-template-columns: minmax(0,1fr); }
   .enhanced .notes { grid-column: 1; grid-row: auto; margin-top: 1.3rem; }
-  .enhanced:not(.list) #directory { grid-row: 5; }
+  .enhanced.list #directory { grid-row: 2; }
+  .enhanced.list .notes { grid-row: 3; }
   .enhanced.list .shelves { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .chart { position: static; }
   form { gap: 10px; grid-template-columns: 1fr 1fr; }
@@ -185,17 +229,8 @@ article summary { display: list-item; padding: .45rem 0; font-size: .84rem; colo
   .entry > summary, .entry > a { gap: .7em; font-size: .95rem; }
   .book summary { font-size: 1rem; }
   .book summary small { font-size: .75rem; }
-  .plot a { width: 33%; font-size: .88rem; }
-  .plot small { font-size: .73rem; }
-  .hub { width: 29%; font-size: .82rem; line-height: 1.35; padding: 4px; }
-  .hub::before { display: none; }
   .controls span { font-size: .75rem; }
   footer span { font-size: .7rem; }
-}
-@media (min-width: 961px) {
-  .enhanced.connections:not(.list) #directory { grid-column: 1; grid-row: 4; }
-  .enhanced.connections:not(.list) .notes { grid-row: 3/5; }
-  .enhanced.connections:not(.list) main { grid-template-rows: auto auto min-content auto; }
 }
 .frame { scroll-margin: 12px; }
 .result-bar button { flex: none; }

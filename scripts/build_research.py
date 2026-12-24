@@ -1,5 +1,6 @@
 """Generate searchable HTML without copying private data or requiring JS for reading."""
 import argparse
+from connection_chart import chart
 from html import escape as esc
 import json
 from pathlib import Path
@@ -10,12 +11,11 @@ from research_data import KINDS, PARKS, GROUPS, load
 
 TEMPLATE = Path(__file__).with_name('research-page.template')
 GRAPH = """
-<section id="network" hidden aria-label="選択した項目と直接のつながり">
+<section id="network" hidden aria-label="S.E.A.の相関図">
   <div class="chart">
     <div class="frame" tabindex="0" role="group" aria-label="相関図。矢印キーで移動、プラスとマイナスで拡大縮小">
       <div class="plot">
-        <svg viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true"></svg>
-        <div class="hub"></div>
+        @chart@
       </div>
     </div>
     <div class="controls">
@@ -134,7 +134,7 @@ def connections(data, articles):
   <ul>{''.join(relations)}</ul>
   <a href="#directory" class="back">項目一覧に戻る ↑</a>
 </article>""")
-    return GRAPH + f"""
+    return GRAPH.replace("@chart@", chart(data)) + f"""
 <section id="directory" tabindex="-1">{heading('項目一覧', 'Index')}
   <ul class="shelves">{''.join(directory)}</ul>
 </section>
@@ -156,7 +156,9 @@ def pages():
         kinds = KINDS + (('参考文献・出典', '出典未確認', '相関図の出典') if archive else ())
         switch = ('<a href="#bibliography">出典目録へ ↓</a>' if archive else
                   '<button type="button" id="mode" aria-controls="network directory">一覧で見る</button>')
-        yield ROOT / (page + '.html'), template.substitute(
+        html = template.substitute(
+            extra_font='' if archive else 'Yomogi&amp;family=',
+            masthead='' if archive else '<div class="dateline" lang="en">Tokyo, Japan · The BGS Archive · Est. MMXXVI</div>\n    ',
             page=page, title=title, description=description, url=url, base=BASE_URL,
             schema=json.dumps(schema, ensure_ascii=False), heading=page.title(), subtitle=subtitle,
             archives=' aria-current="page"' if archive else '',
@@ -164,6 +166,10 @@ def pages():
             placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',
             parks=options(GROUPS if archive else PARKS), kinds=options({k: k for k in kinds}),
             switch=switch, body=archives(data, articles) if archive else connections(data, articles))
+
+        if not archive:
+            html = html[:html.index('    <form')] + html[html.index('    <div class="result-bar"'):]
+        yield ROOT / (page + '.html'), html
 
 
 if __name__ == '__main__':
