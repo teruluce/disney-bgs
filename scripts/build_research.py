@@ -1,0 +1,178 @@
+"""Generate searchable HTML without copying private data or requiring JS for reading."""
+import argparse
+from html import escape as esc
+import json
+from pathlib import Path
+from string import Template
+
+from build_archive import ROOT, BASE_URL
+from research_data import KINDS, PARKS, GROUPS, load
+
+TEMPLATE = Path(__file__).with_name('research-page.template')
+GRAPH = """
+<section id="network" hidden aria-label="選択した項目と直接のつながり">
+  <div class="chart">
+    <div class="frame" tabindex="0" role="group" aria-label="相関図。矢印キーで移動、プラスとマイナスで拡大縮小">
+      <div class="plot">
+        <svg viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="hub"></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button type="button" aria-label="縮小">−</button>
+      <button type="button" aria-label="拡大">＋</button>
+      <button type="button">位置と倍率を戻す</button>
+      <span>ドラッグで移動</span>
+    </div>
+  </div>
+</section>"""
+
+
+def options(values):
+    return ''.join(f'<option value="{esc(k)}">{esc(v)}</option>' for k, v in values.items())
+
+
+def link_to_article(article, anchor=''):
+    return (f'<a class="article" href="{esc(article["url"] + anchor)}">'
+            f'<b>{article["number"]}</b> {esc(article["tocTitle"])} →</a>')
+
+
+def attributes(record):
+    return (f'data-kind="{record["kind"]}" data-park="{" ".join(record["parks"])}" '
+            f'data-alias="{esc(record.get("alias", ""))}"')
+
+
+def record_links(record, articles):
+    links = []
+    for ref in record['articles']:
+        key, anchor = ref.split('#')
+        links.append(link_to_article(articles[key], '#' + anchor))
+    return '\n'.join(links)
+
+
+def source_link(data, key):
+    source = data['sources'][key]
+    label = '二次資料' if source.get('secondary') else '公式資料'
+    return (f'<a class="source" href="{esc(source["url"])}" rel="noreferrer">'
+            f'{label} · {esc(source["title"])} ↗</a>')
+
+
+def heading(text, english):
+    return f'<h2>{text} <small lang="en">{english}</small></h2>'
+
+
+def archives(data, articles):
+    items = []
+    for key, rec in data['records'].items():
+        parks = '・'.join(PARKS[k] for k in rec['parks'])
+        items.append(f"""<details class="entry" id="entry-{key}" {attributes(rec)}>
+  <summary><span>{rec['kind']}</span>{esc(rec['name'])}</summary>
+  <div><small>{parks}</small><p>{esc(rec['note'])}</p>
+    {record_links(rec, articles)}
+    <a class="cross" href="connections.html#{key}">相関図でたどる →</a>
+  </div>
+</details>""")
+    books = []
+    for key, article in articles.items():
+        references = article['references']
+        kind = '参考文献・出典' if references else '出典未確認'
+        note = f'{len(references)}件' if references else kind
+        refs = ''.join(f'<li>{esc(item)}</li>' for item in references)
+        content = f'<ol>{refs}</ol>' if refs else '<p>記事末に参考資料の記載がありません。</p>'
+        books.append(f"""<details class="entry book" id="book-{key}" data-kind="{kind}" data-park="{article['park']}">
+  <summary><b>{article['number']}</b>{esc(article['tocTitle'])}<small>{note}</small></summary>
+  <div>{content}{link_to_article(article, '#sources' if references else '')}</div>
+</details>""")
+    sources = []
+    for key in data['sources']:
+        tags = ' '.join(dict.fromkeys(park for edge in data['relations'] if key in edge['sources']
+                                     for node in (edge['from'], edge['to']) for park in data['records'][node]['parks']))
+        sources.append(f'<li class="entry" data-kind="相関図の出典" data-park="{tags}">{source_link(data, key)}</li>')
+    return f"""
+<section class="collection">{heading('人物・組織・施設・船舶・出来事', 'Index')}
+  <div class="shelves">{''.join(items)}</div>
+</section>
+<section class="collection" id="bibliography">{heading('参考文献・出典目録', 'Bibliography')}
+  <p>記事名を開くと、巻末の参考資料を掲載順に読めます。書誌情報は各記事の表記に従い、原典の内容は未確認です。</p>
+  {''.join(books)}
+</section>
+<section class="collection">{heading('相関図の出典', 'Sources')}
+  <p>関係を調べる際に照合した資料です。確認日 <time>{data['checked']}</time></p>
+  <ul>{''.join(sources)}</ul>
+</section>"""
+
+
+def connections(data, articles):
+    records = data['records']
+    directory, notes = [], []
+    neighbors = {key: [] for key in records}
+    for edge in data['relations']:
+        a, b = edge['from'], edge['to']
+        neighbors[a].append((b, edge))
+        neighbors[b].append((a, edge))
+    for key, rec in records.items():
+        directory.append(f"""<li class="entry" {attributes(rec)} data-short="{esc(rec['short'])}">
+  <a href="#{key}"><span>{rec['kind']}</span>{esc(rec['name'])}</a>
+</li>""")
+        relations = []
+        for other, edge in neighbors[key]:
+            sources = ''.join(source_link(data, s) for s in edge['sources'])
+            relations.append(f"""<li>
+  <a class="neighbor" href="#{other}">{esc(records[other]['name'])}</a>
+  <span class="relation">{esc(edge['label'])}</span>
+  <p>{esc(edge['text'])}</p>
+  <details><summary>出典</summary>{sources}</details>
+</li>""")
+        parks = '・'.join(PARKS[k] for k in rec['parks'])
+        notes.append(f"""<article id="{key}" tabindex="-1">
+  <small>{rec['kind']}　{parks}</small>
+  <h2>{esc(rec['name'])}</h2>
+  <p>{esc(rec['note'])}</p>
+  {record_links(rec, articles)}
+  <a class="cross" href="archives.html#entry-{key}">資料室で見る →</a>
+  <h3>直接のつながり</h3>
+  <ul>{''.join(relations)}</ul>
+  <a href="#directory" class="back">項目一覧に戻る ↑</a>
+</article>""")
+    return GRAPH + f"""
+<section id="directory" tabindex="-1">{heading('項目一覧', 'Index')}
+  <ul class="shelves">{''.join(directory)}</ul>
+</section>
+<div class="notes">{''.join(notes)}</div>"""
+
+
+def pages():
+    data, articles = load()
+    template = Template(TEMPLATE.read_text(encoding='utf-8'))
+    for page in ('archives', 'connections'):
+        archive = page == 'archives'
+        subtitle = '資料室' if archive else 'S.E.A. をめぐる相関図'
+        title = subtitle + '｜BGS ' + page.title() + ' — BGS Chronicles'
+        description = ('BGS Chroniclesの資料室。記事の参考文献や出典を検索し、人物・組織・施設・船舶・出来事から物語をたどれます。'
+                       if archive else '探険家・冒険家学会を中心に、人物や施設、船舶と出来事のつながりを出典と関連記事からたどる相関図です。')
+        url = BASE_URL + page + '.html'
+        schema = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title,
+                  'description': description, 'url': url, 'inLanguage': 'ja'}
+        kinds = KINDS + (('参考文献・出典', '出典未確認', '相関図の出典') if archive else ())
+        switch = ('<a href="#bibliography">出典目録へ ↓</a>' if archive else
+                  '<button type="button" id="mode" aria-controls="network directory">一覧で見る</button>')
+        yield ROOT / (page + '.html'), template.substitute(
+            page=page, title=title, description=description, url=url, base=BASE_URL,
+            schema=json.dumps(schema, ensure_ascii=False), heading=page.title(), subtitle=subtitle,
+            archives=' aria-current="page"' if archive else '',
+            connections='' if archive else ' aria-current="page"',
+            placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',
+            parks=options(GROUPS if archive else PARKS), kinds=options({k: k for k in kinds}),
+            switch=switch, body=archives(data, articles) if archive else connections(data, articles))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    for path, html in pages():
+        if args.check:
+            if not path.exists() or html != path.read_text(encoding='utf-8'):
+                raise SystemExit(f'{path.name}: run python scripts/build_research.py')
+        else:
+            path.write_text(html, encoding='utf-8')

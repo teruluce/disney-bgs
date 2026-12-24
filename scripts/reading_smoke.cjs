@@ -28,6 +28,7 @@ async function changedPixels(page, before, after, rect) {
   const options = { headless:true };
   if (process.env.HTTPS_PROXY) options.proxy = {server:process.env.HTTPS_PROXY,bypass:'localhost,127.0.0.1'};
   if (engine === 'chromium') Object.assign(options, {executablePath:process.env.BGS_CHROMIUM || '/usr/bin/chromium',args:['--no-sandbox']});
+  if (engine === 'webkit' && process.env.BGS_WEBKIT) options.executablePath = process.env.BGS_WEBKIT;
   let browser, context;
   if (engine === 'firefox' && process.env.BGS_FIREFOX_PROFILE) {
     context = await pw.firefox.launchPersistentContext(process.env.BGS_FIREFOX_PROFILE, {...options,reducedMotion:'reduce'});
@@ -66,7 +67,9 @@ async function changedPixels(page, before, after, rect) {
         assert.ok(await page.locator('.reading-start').evaluate(e => {let r=e.getBoundingClientRect();return r.top>=-1&&r.bottom<=innerHeight+1}),`${file}: skip landing`);
         const record={file,width,height,engine};
         if (engine === 'chromium' && width === 390) {
-          for (const summary of await page.locator('details > summary').all()) {
+          // In the graph only the selected record is focusable. research_smoke selects each record.
+          const summaries = file === 'connections.html' ? 'article:visible details > summary' : 'details > summary';
+          for (const summary of await page.locator(summaries).all()) {
             const before = await summary.evaluate(e => e.parentElement.open);
             await summary.focus(); await page.keyboard.press('Enter');
             assert.notEqual(await summary.evaluate(e => e.parentElement.open),before);

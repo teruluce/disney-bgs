@@ -112,6 +112,20 @@ def render_article(source, url, number):
 PAGINATION = re.compile(r'(<nav class="article-pagination"[^>]*>).*?(</nav>)', re.S)
 
 
+READING_HELP = """<section class="reading-help" aria-label="記事の理解を深める" hidden>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTでこの記事を読み解く<span aria-hidden="true"> ↗</span></a>
+  <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
+  <details>
+    <summary>質問文を確認・コピー</summary>
+    <textarea readonly rows="6" aria-label="ChatGPTへの質問文"></textarea>
+    <button type="button">質問文をコピー</button>
+    <span role="status"></span>
+  </details>
+</section>
+<script src="reading-help.js" defer></script>
+"""
+
+
 def render_archive_article(source, group, position):
     articles = group['articles']
     url = articles[position]['url']
@@ -132,7 +146,14 @@ def render_archive_article(source, group, position):
     home = ('<a class="pagination-home" href="./#toc"><span class="pagination-label">ARCHIVE</span>'
             '<span class="pagination-title">記事目次へ</span></a>')
     navigation = '\n  ' + '\n  '.join((links[0], home, links[1])) + '\n'
-    source, count = PAGINATION.subn(lambda match: match[1] + navigation + match[2], source)
+    key = articles[position]['id'].removesuffix('-card')
+    tools = (f'<nav class="research-links" aria-label="資料を調べる">'
+             f'<a href="archives.html#book-{key}">資料室で出典を調べる</a>'
+             '<a href="connections.html">相関図</a></nav>\n' + READING_HELP)
+    source = re.sub(r'(?:<nav class="research-links"[^\n]+\n)?<section class="reading-help"[^>]*>'
+                    r'(?:(?!</section>).)*</section>\s*<script src="reading-help.js" defer></script>\n',
+                    '', source, flags=re.S)
+    source, count = PAGINATION.subn(lambda match: tools + match[1] + navigation + match[2], source)
     if count != 1:
         raise ValueError(f'{url}: expected exactly one article pagination')
     return source
@@ -157,6 +178,13 @@ def main():
             if args.check:
                 raise SystemExit(f'{page.name}: stale archive HTML; run python scripts/build_archive.py')
             page.write_text(generated, encoding='utf-8')
+    # Rebuild dependent indexes after writing the synchronized articles.
+    from build_research import pages
+    for path, html in pages():
+        if not path.exists() or path.read_text(encoding='utf-8') != html:
+            if args.check:
+                raise SystemExit(f'{path.name}: stale research index')
+            path.write_text(html, encoding='utf-8')
     print('Static archive order, display numbers and navigation verified.' if args.check else 'Static archive HTML generated.')
 
 

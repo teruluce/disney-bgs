@@ -75,3 +75,63 @@
 .reading-tomorrowland .back-btn:hover,
 .reading-tomorrowland .foot a:hover,
 .reading-tomorrowland .last-edited time { color: #285d75; }
+
+/* An optional reader tool outside the authored article and its layout. */
+.reading-help {
+  position: relative;
+  max-width: 38rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  color: #513c2a;
+  font: 400 .82rem/1.8 'Noto Serif JP', serif;
+  text-align: center;
+}
+.reading-help a, .reading-help summary, .reading-help button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #6b1e2a;
+  text-underline-offset: .3em;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.reading-help a { font-size: .96rem; font-weight: 500; }
+.reading-help p { margin: .35rem 0 0; font: inherit; color: inherit; }
+.reading-help summary::before { content: '＋'; margin-right: .4em; }
+.reading-help details[open] summary::before { content: '−'; }
+.reading-help textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: .75rem;
+  font: 1rem/1.7 'Noto Serif JP', serif;
+  color: #30251c;
+  background: #fbf5e6;
+  border: 1px solid #876943;
+  resize: vertical;
+}
+.reading-help button {
+  font: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0 1em;
+}
+.reading-help :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print { .reading-help { display: none; } }
+.research-links {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  font: 400 .86rem/1.6 'Noto Serif JP', serif;
+  padding: 0 .5em;
+}
+.research-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #6b1e2a;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.research-links a:focus-visible { outline: 2px solid currentColor; }

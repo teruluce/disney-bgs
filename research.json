@@ -1,0 +1,122 @@
+{
+  "checked": "2026-12-25",
+  "sources": {
+    "society": {"title":"Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」","url":"https://disneyparksblog.com/?p=392926"},
+    "fort": {"title":"東京ディズニーリゾート「フォートレス・エクスプロレーション」","url":"https://www.tokyodisneyresort.jp/tds/attraction/detail/244/"},
+    "challenge": {"title":"東京ディズニーリゾート「ザ・レオナルドチャレンジ」","url":"https://www.tokyodisneyresort.jp/tds/attraction/detail/245/"},
+    "flight": {"title":"東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」","url":"https://www.tokyodisneyresort.jp/tdrblog/detail/220728/"},
+    "rivals": {"title":"東京ディズニーリゾート・ブログ「ニューヨークの富を二分する2人の実業家」","url":"https://www.tokyodisneyresort.jp/tdrblog/detail/210826/"},
+    "tower": {"title":"東京ディズニーリゾート「タワー・オブ・テラー」","url":"https://www.tokyodisneyresort.jp/tds/attraction/detail/243/"},
+    "jungle": {"title":"東京ディズニーリゾート・ブログ「ジャングルクルーズに学ぶ！ベンチャービジネス成功の秘訣」","url":"https://www.tokyodisneyresort.jp/tdrblog/detail/120528/"},
+    "history": {"title":"Attractions Magazine「The story behind S.E.A.」","url":"https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers","secondary":true},
+    "portrait": {"title":"Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」","url":"https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/","secondary":true}
+  },
+  "records": {
+    "sea": {
+      "name":"S.E.A.（探険家・冒険家学会）","short":"S.E.A.","alias":"Society of Explorers and Adventurers 探検家 冒険家学会",
+      "kind":"組織","parks":["tds","hk","wdw"],"articles":["sea#philosophy"],
+      "note":"航海の記録や発明の知恵を持ち寄った学会。港の要塞から香港の邸宅まで、会員の足跡が残ります。"
+    },
+    "fortress": {
+      "name":"フォートレス・エクスプロレーション","short":"フォートレス","alias":"Fortress Explorations",
+      "kind":"施設","parks":["tds"],"articles":["sea#installations"],
+      "note":"メディテレーニアンハーバーを望む要塞。迷路のような通路の先には、帆を張る大きな船もあります。"
+    },
+    "falco": {
+      "name":"カメリア・ファルコ","short":"カメリア・ファルコ","alias":"Camellia Falco ソアリン",
+      "kind":"人物","parks":["tds"],"articles":["soarin#falco","sea#history"],
+      "note":"世界を旅して空を飛ぶ生き物を調べ、飛行にまつわる芸術と科学を研究した女性です。"
+    },
+    "mystic": {
+      "name":"ヘンリー・ミスティック卿","short":"ミスティック卿","alias":"Lord Henry Mystic",
+      "kind":"人物","parks":["hk"],"articles":["sea#members"],
+      "note":"世界各地の品々を集めた収集家。香港の邸宅には、学会の仲間と並んだ肖像画が飾られています。"
+    },
+    "hightower": {
+      "name":"ハリソン・ハイタワー三世","short":"ハイタワー三世","alias":"Harrison Hightower III タワー・オブ・テラー",
+      "kind":"人物","parks":["tds","hk"],"articles":["tot#sea","sea#history"],
+      "note":"世界各地を巡った探険家で、ニューヨークの実業家。ホテルには彼が持ち帰った品が並びます。"
+    },
+    "canteen": {
+      "name":"スキッパー・キャンティーン","short":"スキッパー食堂","alias":"Skipper Canteen フロリダ",
+      "kind":"施設","parks":["wdw"],"articles":["sea#installations"],
+      "note":"フロリダのアドベンチャーランドにあるレストラン。食堂の奥に学会ゆかりの部屋があります。"
+    },
+    "galleon": {
+      "name":"要塞のガリオン船","short":"ガリオン船","alias":"Galleon",
+      "kind":"船舶","parks":["tds"],"articles":["sea#installations"],
+      "note":"港の要塞に停泊する帆船。甲板を歩いて探険できます。"
+    },
+    "museum": {
+      "name":"ファンタスティック・フライト・ミュージアム","short":"飛行博物館","alias":"Fantastic Flight Museum ソアリン",
+      "kind":"施設","parks":["tds"],"articles":["soarin#falco","sea#installations"],
+      "note":"1815年に開館した飛行の博物館。彫刻や絵画にも、人が空に寄せた夢が残ります。"
+    },
+    "exhibition": {
+      "name":"カメリア生誕100周年記念特別展","short":"生誕100周年展","alias":"ソアリン ドリームフライヤー",
+      "kind":"出来事","parks":["tds"],"articles":["soarin#special-exhibition","sea#history"],
+      "note":"飛行の研究に生涯を捧げたカメリアの功績をたどる特別展です。"
+    },
+    "manor": {
+      "name":"ミスティック・マナー","short":"ミスティック・マナー","alias":"Mystic Manor",
+      "kind":"施設","parks":["hk"],"articles":["sea#installations"],
+      "note":"ミスティック・ポイントに建つ邸宅。収蔵品のほかに、主人の交友を物語る肖像画が残ります。"
+    },
+    "hotel": {
+      "name":"ホテル・ハイタワー","short":"ホテル・ハイタワー","alias":"Hotel Hightower タワー・オブ・テラー Tower of Terror",
+      "kind":"施設","parks":["tds"],"articles":["tot#prologue","sea#installations"],
+      "note":"アメリカンウォーターフロントにそびえるホテル。閉鎖後、ニューヨーク市保存協会が見学ツアーを開きました。"
+    },
+    "disappearance": {
+      "name":"ハイタワー三世の失踪","short":"大晦日の失踪","alias":"1899年12月31日",
+      "kind":"出来事","parks":["tds"],"articles":["tot#incident","sea#history"],
+      "note":"1899年の大晦日、年が明けるのを待つニューヨークでホテルの主人が姿を消しました。"
+    },
+    "endicott": {
+      "name":"コーネリアス・エンディコット三世","short":"エンディコット三世","alias":"Cornelius Endicott III",
+      "kind":"人物","parks":["tds"],"articles":["tot#conflict","ss-columbia#company"],
+      "note":"船会社と新聞社を所有し、ニューヨークの海運と報道に力を持った実業家です。"
+    },
+    "steamship": {
+      "name":"U.S.スチームシップカンパニー","short":"U.S.汽船会社","alias":"United States Steamship Company",
+      "kind":"組織","parks":["tds"],"articles":["ss-columbia#company"],
+      "note":"ニューヨークの港に掲げた広告に、三隻の汽船を並べた船会社です。"
+    },
+    "columbia": {
+      "name":"S.S.コロンビア号","short":"S.S.コロンビア号","alias":"SS Columbia",
+      "kind":"船舶","parks":["tds"],"articles":["ss-columbia#company","tot#conflict"],
+      "note":"ニューヨークの埠頭に停泊する豪華客船。港の広告では手前に大きく描かれています。"
+    },
+    "navigation": {
+      "name":"ジャングル・ナビゲーション・カンパニー","short":"J.N.C.","alias":"Jungle Navigation Company JNC",
+      "kind":"組織","parks":["tdl","wdw"],"articles":["jungle-cruise#railway","sea#installations"],
+      "note":"東京の船着き場とフロリダの食堂に残る社名。東京での歩みは、1927年に設立された貨物輸送の会社から始まります。"
+    },
+    "cruise": {
+      "name":"ジャングルクルーズ","short":"ジャングルクルーズ","alias":"Jungle Cruise ワイルドライフ・エクスペディション",
+      "kind":"施設","parks":["tdl"],"articles":["jungle-cruise#railway"],
+      "note":"船長の案内で川を巡る東京のクルーズ。船着き場の二階には鉄道の駅があります。"
+    }
+  },
+  "relations": [
+    {"from":"sea","to":"fortress","label":"拠点","text":"探険家たちは港の要塞を拠点に、航海や発明の知識を交換しました。","sources":["society","challenge"]},
+    {"from":"sea","to":"falco","label":"入会","text":"カメリアは、学会が初めて女性会員として迎えた人物です。","sources":["flight"]},
+    {"from":"sea","to":"mystic","label":"会員","text":"ミスティック卿は学会の一員で、学会の収蔵品には彼が寄せたギリシャの壺があります。","sources":["society","history"]},
+    {"from":"sea","to":"hightower","label":"収蔵品","text":"学会の収蔵品の中には、ハイタワー三世が持ち込んだ石棺があります。","sources":["society"]},
+    {"from":"sea","to":"canteen","label":"会議室","text":"食堂の奥の一室は学会の会議に使われました。","sources":["history"]},
+    {"from":"fortress","to":"galleon","label":"停泊","text":"ガリオン船は要塞の探険路から訪ねられます。","sources":["fort"]},
+    {"from":"falco","to":"museum","label":"館長","text":"カメリアは創設者である父から館長の職を引き継ぎました。","sources":["flight"]},
+    {"from":"falco","to":"exhibition","label":"顕彰","text":"カメリアの生誕100周年を機に、その研究を紹介する特別展が開かれました。","sources":["flight"]},
+    {"from":"museum","to":"exhibition","label":"会場","text":"博物館での特別展には、カメリアの飛行装置も展示されています。","sources":["flight"]},
+    {"from":"mystic","to":"manor","label":"邸宅","text":"ミスティック卿の邸宅に、旅先で集めた品々が並びます。","sources":["history","portrait"]},
+    {"from":"mystic","to":"hightower","label":"集合肖像画","text":"香港の邸宅に飾られた1899年の集合肖像画には、二人の姿があります。","sources":["portrait"]},
+    {"from":"hightower","to":"hotel","label":"創立","text":"ハイタワー三世がニューヨークに自らの名を冠したホテルを建てました。","sources":["tower"]},
+    {"from":"hightower","to":"disappearance","label":"失踪","text":"1899年の大晦日を最後に、ハイタワー三世の行方はわからなくなりました。","sources":["rivals"]},
+    {"from":"hotel","to":"disappearance","label":"閉鎖","text":"主人の失踪をきっかけに、ホテルは閉鎖されました。","sources":["tower"]},
+    {"from":"hightower","to":"endicott","label":"競争相手","text":"二人の実業家はニューヨークで富を競い合いました。","sources":["rivals"]},
+    {"from":"endicott","to":"steamship","label":"所有","text":"エンディコット三世はこの船会社のオーナーです。","sources":["rivals"]},
+    {"from":"steamship","to":"columbia","label":"運航","text":"船会社が所有し、運航する客船の一隻がコロンビア号です。","sources":["rivals"]},
+    {"from":"canteen","to":"navigation","label":"店名","text":"フロリダの食堂は、英語の店名にジャングル・ナビゲーション・カンパニーの名を掲げています。","sources":["history"]},
+    {"from":"navigation","to":"cruise","label":"観光船","text":"東京では、鉄道が貨物輸送を担うようになり、小型蒸気船を使った観光事業が始まりました。","sources":["jungle"]}
+  ]
+}
