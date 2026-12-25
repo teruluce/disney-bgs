@@ -2002,3 +2002,7 @@
 - teruluce/disney-bgs-connections の b88685a を参照。題字、表示切替、絞り込み、詳細欄を既存の静的構成に移植。相関図の写真・配置・出典は既存資料を維持。スマートフォンは項目選択から開始。
 - 27記事のヘッダー直後に連携UIを移動。質問文・コピー処理は変更なし。
 - check_site.py、help_smoke.cjs、research_smoke.cjs、homepage_smoke.cjs 合格。画面確認待ち。マージ・公開は保留。
+
+## 2026-12-25 — BGS Connections 階層図
+- AI StudioのHierarchyGraphに合わせ、選択と中心変更を分離。全30項目から起点を選び、直接・二次のつながりを曲線で表示。初期は1階層。既存の関係データを使用。
+- check_site.py 合格。Chromiumで320、390、768、1440pxと全起点を検査。利用者からマージまで依頼あり。

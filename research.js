@@ -61,10 +61,8 @@
     }));
     const tabs = document.querySelectorAll('[data-view]');
     const tree = document.getElementById('tree');
-    const depth = tree.querySelector('select');
     const guide = document.querySelector('dialog');
     document.getElementById('guide').onclick = () => guide.showModal();
-    depth.onchange = display;
     const notes = document.querySelector('.notes');
     const byId = new Map(entries.map(item => [item.id, item]));
     const narrow = matchMedia('(max-width: 699px)');
@@ -148,6 +146,129 @@
       });
     }
 
+    const root = tree.querySelector('select');
+    const canvas = tree.querySelector('.layers');
+    const viewport = canvas.parentElement;
+    const depthButtons = tree.querySelectorAll('[data-depth]');
+    let depth = 1;
+    let scale = 1;
+    let diagramWidth = 0;
+    for (const item of entries) {
+      root.add(new Option(item.element.dataset.short, item.id));
+    }
+
+    function centerOn(id) {
+      root.value = id;
+      view = 'tree';
+      if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+      current = id;
+      display();
+      notes.scrollTop = 0;
+      tree.scrollIntoView({block:'nearest'});
+      root.focus({preventScroll:true});
+    }
+
+    root.onchange = () => centerOn(root.value);
+    for (const button of depthButtons) {
+      button.onclick = () => {
+        depth = Number(button.dataset.depth);
+        display();
+      };
+    }
+    for (const item of entries) {
+      const button = document.createElement('button');
+      button.className = 'center-on';
+      button.textContent = '階層図の中心にする';
+      button.onclick = () => centerOn(item.id);
+      document.getElementById(item.id).querySelector('h2').after(button);
+    }
+
+    function resizeDiagram(next) {
+      if (!viewport.clientWidth) return;
+      scale = next ?? Math.max(.78, Math.min(1, viewport.clientWidth / diagramWidth));
+      canvas.style.zoom = scale;
+      viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2;
+    }
+    tree.querySelector('.smaller').onclick = () => resizeDiagram(Math.max(.3, scale / 1.2));
+    tree.querySelector('.larger').onclick = () => resizeDiagram(Math.min(2, scale * 1.2));
+    tree.querySelector('.fit').onclick = () => resizeDiagram(Math.min(1, viewport.clientWidth / diagramWidth));
+    new ResizeObserver(() => resizeDiagram()).observe(viewport);
+
+    viewport.addEventListener('pointerdown', event => {
+      if (event.pointerType !== 'mouse' || event.button !== 0 || event.target.closest('a')) return;
+      const left = viewport.scrollLeft;
+      const top = viewport.scrollTop;
+      viewport.setPointerCapture(event.pointerId);
+      viewport.onpointermove = move => {
+        viewport.scrollLeft = left + event.clientX - move.clientX;
+        viewport.scrollTop = top + event.clientY - move.clientY;
+      };
+      viewport.onlostpointercapture = () => { viewport.onpointermove = null; };
+    });
+
+    function drawTree(matches) {
+      for (const button of depthButtons) {
+        button.setAttribute('aria-pressed', Number(button.dataset.depth) === depth);
+      }
+      const layers = [[root.value]];
+      const seen = new Set(layers[0]);
+      for (let level = 1; level <= depth; level++) {
+        const row = [];
+        for (const parent of layers[level - 1]) {
+          for (const link of document.getElementById(parent).querySelectorAll('.neighbor')) {
+            const id = link.hash.slice(1);
+            if (seen.has(id)) continue;
+            seen.add(id);
+            row.push(id);
+          }
+        }
+        if (!row.length) break;
+        layers.push(row);
+      }
+      diagramWidth = Math.max(280, ...layers.map(row => row.length * 166 + 20));
+      canvas.style.width = diagramWidth + 'px';
+      canvas.style.height = layers.length * 135 + 'px';
+      const positions = new Map();
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('aria-hidden', 'true');
+      canvas.replaceChildren(svg);
+      const labels = ['中心項目', '直接の関連', '二次的な関連'];
+      layers.forEach((row, level) => {
+        const y = 70 + level * 135;
+        const label = document.createElement('div');
+        label.className = 'layer-label';
+        label.style.top = (y - 66) + 'px';
+        label.textContent = labels[level] + '（' + row.length + '）';
+        canvas.append(label);
+        row.forEach((id, index) => {
+          const step = Math.min(260, diagramWidth / row.length);
+          const x = diagramWidth / 2 + (index - (row.length - 1) / 2) * step;
+          positions.set(id, {x, y, level});
+          const item = byId.get(id);
+          const card = document.createElement('a');
+          card.href = '#' + id;
+          card.dataset.level = level;
+          card.style.left = x + 'px';
+          card.style.top = y + 'px';
+          const kind = document.createElement('small');
+          kind.textContent = item.kind;
+          card.append(kind, item.element.dataset.short);
+          card.classList.toggle('unmatched', !matches.has(id));
+          card.ondblclick = () => centerOn(id);
+          canvas.append(card);
+        });
+      });
+      for (const {pair} of edges) {
+        const [a,b] = pair.map(id => positions.get(id));
+        if (!a || !b || a.level === b.level) continue;
+        const mid = (a.y + b.y) / 2;
+        const path = document.createElementNS(svg.namespaceURI, 'path');
+        path.setAttribute('d', `M${a.x} ${a.y} C${a.x} ${mid} ${b.x} ${mid} ${b.x} ${b.y}`);
+        svg.append(path);
+      }
+      resizeDiagram();
+    }
+
     function display() {
       const active = byId.get(current);
       network.hidden = view !== 'network';
@@ -160,24 +281,15 @@
       const matches = new Set(filter().map(item => item.id));
       if (matches.size) status.textContent = matches.size + ' / ' + entries.length + ' 項目 · ' + edges.length + ' のつながり';
       if (!tree.hidden) {
-        const branch = (id, ancestors) => {
-          const row = document.createElement('li');
-          const link = byId.get(id).element.querySelector('a').cloneNode(true);
-          link.classList.toggle('unmatched', !matches.has(id));
-          row.append(link);
-          if (ancestors.length < Number(depth.value)) {
-            const children = document.createElement('ul');
-            for (const neighbor of document.getElementById(id).querySelectorAll('.neighbor')) {
-              const key = neighbor.hash.slice(1);
-              if (!ancestors.includes(key)) children.append(branch(key, [...ancestors, id]));
-            }
-            if (children.childElementCount) row.append(children);
-          }
-          return row;
-        };
-        const root = document.createElement('ul');
-        root.append(branch(current, []));
-        tree.querySelector('div').replaceChildren(root);
+        const key = [root.value, depth, ...matches].join(',');
+        if (canvas.dataset.key !== key) {
+          drawTree(matches);
+          canvas.dataset.key = key;
+        }
+        for (const card of canvas.querySelectorAll('a')) {
+          if (card.hash === '#' + current) card.setAttribute('aria-current', 'true');
+          else card.removeAttribute('aria-current');
+        }
       }
       for (const hub of document.querySelectorAll('.hubs a')) {
         if (hub.hash === '#' + current) hub.setAttribute('aria-current', 'true');
@@ -228,6 +340,7 @@
     for (const tab of tabs) {
       tab.onclick = () => {
         view = tab.dataset.view;
+        if (view === 'tree') root.value = current;
         display();
       };
     }
