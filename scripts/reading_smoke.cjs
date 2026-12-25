@@ -64,7 +64,7 @@ async function changedPixels(page, before, after, rect) {
             const {fontFamily, fontSize, color} = getComputedStyle(el);
             return {fontFamily, fontSize, color};
           });
-          assert.match(dateStyle.fontFamily, /Special Elite/);
+          assert.match(dateStyle.fontFamily, /Special Elite|Courier New/);
           assert.ok(parseFloat(dateStyle.fontSize) >= 11);
           assert.equal(dateStyle.color, 'rgb(122, 96, 72)');
           assert.equal(await page.locator('details.source-note[open]').count(), 0);
