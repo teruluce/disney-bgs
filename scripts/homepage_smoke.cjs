@@ -84,6 +84,23 @@ async function focusPixels(page) {
         await document.fonts.ready;
         await Promise.all([...document.images].map(i => i.decode()));
       });
+      const toggle = page.locator('#toc-toggle');
+      const groups = page.locator('#toc-groups');
+      assert.equal(await toggle.isVisible(), width < 768);
+      assert.equal(await groups.isVisible(), width >= 768);
+      if (width < 768) {
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
+        await toggle.press('Enter');
+        assert.equal(await groups.isVisible(), true);
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'true');
+        await toggle.press('Tab');
+        assert.equal(await groups.locator('a').first().evaluate(a => a === document.activeElement), true);
+        await toggle.press('Space');
+        assert.equal(await groups.isVisible(), false);
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
+        await toggle.click();
+        assert.equal(await groups.isVisible(), true);
+      }
       await checkArchiveOrder(page);
       assert.equal(await page.locator('.card').count(), expectedArchive.length);
       const layout = await page.evaluate(() => {

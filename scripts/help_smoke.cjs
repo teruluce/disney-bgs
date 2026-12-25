@@ -19,6 +19,7 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
     }));
     const panel = page.locator('.reading-help');
     for (const {url} of articles) {
+      await page.setViewportSize({width:390,height:844});
       await page.goto(base + url);
       assert.equal(await page.locator('header + .reading-help:visible').count(), 1, url);
       const link = panel.locator('a');
@@ -33,7 +34,20 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
       assert.ok(prompt.includes('記事タイトル：' + title + '\n記事URL：' + canonical + '\n'), url);
       assert.ok(prompt.endsWith('記事を取得できない場合は、推測で補わないでください。'));
       assert.equal(prompt.split('\n').length, 12);
-      await panel.locator('summary').press('Enter');
+      const summary = panel.locator('summary');
+      for (const width of [320,390,768,1440]) {
+        await page.setViewportSize({width,height:844});
+        assert.equal(await panel.locator('p').isVisible(), false, url);
+        assert.equal(await panel.locator('textarea').isVisible(), false, url);
+        assert.ok((await panel.boundingBox()).height <= 56, url);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, url);
+        await summary.press('Enter');
+        assert.equal(await panel.locator('p').isVisible(), true, url);
+        assert.equal(await panel.locator('textarea').isVisible(), true, url);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, url);
+        await summary.press('Enter');
+      }
+      await summary.press('Enter');
       assert.equal(await panel.locator('textarea').inputValue(), prompt);
       await panel.locator('button').press('Enter');
       assert.equal(await page.evaluate(() => window.copied), prompt);
@@ -43,6 +57,13 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
     await panel.locator('button').press('Enter');
     assert.ok(await panel.locator('textarea').evaluate(e =>
       document.activeElement === e && e.selectionEnd-e.selectionStart === e.value.length));
+    // Intercept the new tab's initial request without sending an article prompt externally.
+    await page.context().route('https://chatgpt.com/**', route => route.fulfill({body:'OK'}));
+    const link = panel.locator('a');
+    const href = await link.getAttribute('href');
+    const [popup] = await Promise.all([page.waitForEvent('popup'), link.click()]);
+    await popup.waitForURL(href);
+    await popup.close();
     assert.deepEqual(errors, []);
     console.log(articles.length, 'article prompts and copies passed, including manual fallback');
   } finally { await browser.close(); }

@@ -180,3 +180,37 @@ body .archive-search input::placeholder { opacity: 1; }
   }
   .subtitle-ja > span { display: inline-block; }
 }
+
+#toc-toggle {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+#toc-toggle::after {
+  content: '';
+  display: inline-block;
+  width: .45em;
+  height: .45em;
+  margin-inline-start: .75em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-.2em) rotate(45deg);
+}
+#toc-toggle[aria-expanded="true"]::after {
+  transform: rotate(225deg);
+}
+#toc-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.toc-head:has(#toc-toggle:not([hidden])) { padding-bottom: 0; }
+.toc-head:has(#toc-toggle[aria-expanded="false"]:not([hidden])) {
+  margin-bottom: 0;
+  border-bottom: 0;
+}

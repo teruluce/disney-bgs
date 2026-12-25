@@ -2,6 +2,31 @@
 (() => {
   'use strict';
 
+  const tocToggle = document.getElementById('toc-toggle');
+  if (tocToggle) {
+    const tocTitle = document.getElementById('toc-title');
+    const tocGroups = document.getElementById('toc-groups');
+    const narrow = window.matchMedia('(max-width: 767px)');
+    let expanded = false;
+
+    function updateContents() {
+      const collapsible = narrow.matches;
+      const focused = document.activeElement;
+      tocTitle.hidden = collapsible;
+      tocToggle.hidden = !collapsible;
+      tocToggle.setAttribute('aria-expanded', String(!collapsible || expanded));
+      if (collapsible && !expanded && tocGroups.contains(focused)) tocToggle.focus();
+      tocGroups.hidden = collapsible && !expanded;
+    }
+
+    tocToggle.addEventListener('click', () => {
+      expanded = !expanded;
+      updateContents();
+    });
+    narrow.addEventListener('change', updateContents);
+    updateContents();
+  }
+
   const buttons = [...document.querySelectorAll('.filter-btn')];
   const cards = [...document.querySelectorAll('.card[data-cat]')];
   if (buttons.length) {
