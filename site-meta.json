@@ -1,0 +1,168 @@
+{
+  "checkedDate": "2026-12-26",
+  "newWindowDays": 30,
+  "articles": [
+    {
+      "fileNo": "L01",
+      "href": "bgs-tdlhistory.html",
+      "title": "TDL History",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "L02",
+      "href": "bgs-world-of-dreams.html",
+      "title": "A World of Dreams",
+      "updated": "2026-12-03"
+    },
+    {
+      "fileNo": "L03",
+      "href": "bgs-worldbazaar.html",
+      "title": "World Bazaar",
+      "updated": "2026-11-25"
+    },
+    {
+      "fileNo": "L04",
+      "href": "cinderella-castle.html",
+      "title": "Cinderella Castle",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "L05",
+      "href": "bgs-jungle-cruise.html",
+      "title": "Jungle Cruise",
+      "updated": "2026-12-24"
+    },
+    {
+      "fileNo": "L06",
+      "href": "bgs-btm.html",
+      "title": "Big Thunder Mountain",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "L07",
+      "href": "bgs-sm.html",
+      "title": "Splash Mountain",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "L08",
+      "href": "bgs-haunted.html",
+      "title": "Haunted Mansion",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "L09",
+      "href": "bgs-smallworld.html",
+      "title": "it’s a small world",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "L10",
+      "href": "bgs-bb.html",
+      "title": "Beauty and the Beast",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "L11",
+      "href": "bgs-tl.html",
+      "title": "Tomorrowland",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "L12",
+      "href": "bgs-electricalparade.html",
+      "title": "Electrical Parade",
+      "updated": "2026-12-12"
+    },
+    {
+      "fileNo": "S01",
+      "href": "bgs-origins.html",
+      "title": "TDS History",
+      "updated": "2026-12-23"
+    },
+    {
+      "fileNo": "S02",
+      "href": "bgs-spatial-epic.html",
+      "title": "Spatial Epic",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "S03",
+      "href": "bgs-miracosta.html",
+      "title": "Hotel MiraCosta",
+      "updated": "2026-11-21"
+    },
+    {
+      "fileNo": "S04",
+      "href": "bgs-soarin.html",
+      "title": "Soaring: Fantastic Flight",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "S05",
+      "href": "bgs-americanwaterfront.html",
+      "title": "American Waterfront",
+      "updated": "2026-11-23"
+    },
+    {
+      "fileNo": "S06",
+      "href": "bgs-ss-columbia.html",
+      "title": "S.S. Columbia",
+      "updated": "2026-12-23"
+    },
+    {
+      "fileNo": "S07",
+      "href": "bgs-tot.html",
+      "title": "Tower of Terror",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "S08",
+      "href": "bgs-portdiscovery.html",
+      "title": "Port Discovery",
+      "updated": "2026-11-21"
+    },
+    {
+      "fileNo": "S09",
+      "href": "bgs-indy.html",
+      "title": "Indiana Jones Adventure",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "S10",
+      "href": "bgs-raging.html",
+      "title": "Raging Spirits",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "S11",
+      "href": "bgs-fs.html",
+      "title": "Fantasy Springs",
+      "updated": "2026-11-22"
+    },
+    {
+      "fileNo": "S12",
+      "href": "bgs-sindbad.html",
+      "title": "Sindbad’s Storybook Voyage",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "S13",
+      "href": "bgs-mysterious-island.html",
+      "title": "Mysterious Island",
+      "updated": "2026-11-21"
+    },
+    {
+      "fileNo": "S14",
+      "href": "bgs-sea.html",
+      "title": "S.E.A. Archives",
+      "updated": "2026-11-24"
+    },
+    {
+      "fileNo": "W01",
+      "href": "bgs-genesis.html",
+      "title": "A World of Stories",
+      "updated": "2026-10-28"
+    }
+  ]
+}

@@ -130,3 +130,4 @@ article summary { display: list-item; padding: .45rem 0; font-size: .84rem; colo
   footer span { font-size: .7rem; }
 }
 .result-bar button { flex: none; }
+header nav { flex-wrap: wrap; row-gap: 0; }

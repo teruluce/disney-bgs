@@ -117,6 +117,8 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
     await plain.goto(base+'archives.html');
     assert.ok(await plain.locator('.book').count());
     assert.ok(await plain.locator('form').isHidden());
+    await require('./chronology_smoke.cjs')(page, plain, base);
+    assert.deepEqual(errors, []);
     console.log('PASS research: graph, search, filters, cross-links, mobile records, bibliography and no JS');
   } finally { await browser.close(); }
 })();

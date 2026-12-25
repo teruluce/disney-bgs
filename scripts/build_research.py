@@ -1,6 +1,9 @@
 """Generate searchable HTML without copying private data or requiring JS for reading."""
 import argparse
 from connection_chart import chart
+from chronology import load_events, catalogue, chronology
+from reader_tools import WINDOW, updated
+import re
 from html import escape as esc
 import json
 from pathlib import Path
@@ -55,6 +58,7 @@ def header(page, title, subtitle):
       <button data-view="network">ネットワーク図</button>
       <button data-view="tree">階層図</button>
       <button data-view="list">資料一覧</button>
+      <a href="timeline.html">年表</a>
       <button id="guide">凡例・方針</button>
     </nav>
     <dialog aria-labelledby="guide-title">
@@ -69,6 +73,8 @@ def header(page, title, subtitle):
       <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
       <a href="archives.html" aria-current="page">資料室</a>
       <a href="connections.html">相関図</a>
+      <a href="timeline.html">年表</a>
+      <a href="changes.html">変遷の記録</a>
     </nav>
     <h1 class="reading-start" id="reading-start" tabindex="-1" lang="en">BGS <em>{title}</em></h1>
     <p class="subtitle">{subtitle}</p>
@@ -122,7 +128,7 @@ def heading(text, english):
     return f'<h2>{text} <small lang="en">{english}</small></h2>'
 
 
-def archives(data, articles):
+def archives(data, articles, events):
     items = []
     for key, rec in data['records'].items():
         parks = '・'.join(PARKS[k] for k in rec['parks'])
@@ -140,6 +146,9 @@ def archives(data, articles):
         note = f'{len(references)}件' if references else kind
         refs = ''.join(f'<li>{esc(item)}</li>' for item in references)
         content = f'<ol>{refs}</ol>' if refs else '<p>記事末に参考資料の記載がありません。</p>'
+        for event in events:
+            if event['key'] == key:
+                content += f'<a class="cross" href="timeline.html?track={event["track"]}#{event["id"]}">年表 · {event["date"]} {esc(event["title"])}</a>'
         books.append(f"""<details class="entry book" id="book-{key}" data-kind="{kind}" data-park="{article['park']}">
   <summary><b>{article['number']}</b>{esc(article['tocTitle'])}<small>{note}</small></summary>
   <div>{content}{link_to_article(article, '#sources' if references else '')}</div>
@@ -211,6 +220,32 @@ def connections(data, articles):
 def pages():
     data, articles = load()
     template = Template(TEMPLATE.read_text(encoding='utf-8'))
+    events = load_events(articles, data['records'])
+    checked = re.search(r'data-archive-date="([0-9-]+)"', (ROOT / 'index.html').read_text())[1]
+    metadata = dict(checkedDate=checked, newWindowDays=WINDOW, articles=[
+        dict(fileNo=a['number'], href=a['url'], title=a['tocTitle'], updated=updated(a['url'])) for a in articles.values()])
+    yield ROOT / 'site-meta.json', json.dumps(metadata, ensure_ascii=False, indent=2) + '\n'
+    yield ROOT / 'llms.txt', catalogue(articles) + f'\n索引生成日 {checked}\n'
+    search = Template(TEMPLATE.with_name('research-search.template').read_text(encoding='utf-8'))
+    for page, brand, subtitle, description in (
+        ('timeline', 'Timeline', '年表', '物語の歴史とパークの歴史を分けてたどる年表です。年代や場所から、出来事を描いた記事と参考文献へ。'),
+        ('changes', 'Archive of Changes', '変遷の記録', 'パークの施設や演出は、いつ、どのように変わったのでしょう。リニューアルや営業を終えた施設を振り返ります。')):
+        url = BASE_URL + page + '.html'
+        title = f'{subtitle}｜BGS {brand} — BGS Chronicles'
+        schema = {'@context':'https://schema.org', '@type':'CollectionPage', 'name':title,
+                  'description':description, 'url':url, 'inLanguage':'ja'}
+        nav = ''.join(f'<a href="{key}.html"' + (' aria-current="page"' if page == key else '') + f'>{name}</a>'
+                      for key, name in [('timeline','年表'), ('changes','変遷の記録'), ('connections','相関図'), ('archives','資料室')])
+        masthead = f"""<header><div class="bgs-masthead">
+    <p class="bgs-dateline" lang="en"><span>Tokyo, Japan · The BGS Archive</span></p>
+    <h1 class="reading-start" id="reading-start" tabindex="-1"><a class="bgs-brand" href="{page}.html" lang="en">BGS <em>{brand}</em></a></h1>
+    <p class="bgs-brand-sub">{description}</p></div>
+    <nav class="bgs-nav" aria-label="誌面の移動"><a href="./">← BGS Chronicles</a>{nav}</nav></header>"""
+        yield ROOT / (page + '.html'), template.substitute(
+            extra_font='', header=masthead, footer=FOOTERS['archives'], search='', script='timeline',
+            styles='\n  <link rel="stylesheet" href="timeline.css">', page='timeline-page',
+            title=title, description=description, url=url, base=BASE_URL,
+            schema=json.dumps(schema, ensure_ascii=False), body=chronology(page, events))
     for page in ('archives', 'connections'):
         archive = page == 'archives'
         subtitle = '資料室' if archive else 'S.E.A. をめぐる相関図'
@@ -227,9 +262,9 @@ def pages():
             styles='' if archive else '\n  <link rel="stylesheet" href="connections.css">',
             page=page, title=title, description=description, url=url, base=BASE_URL,
             schema=json.dumps(schema, ensure_ascii=False), subtitle=subtitle,
-            placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',
+            script='research', search=search.substitute(subtitle=subtitle, placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',
             parks=options(GROUPS if archive else PARKS), kinds=options({k: k for k in kinds}),
-            switch=switch, body=archives(data, articles) if archive else connections(data, articles))
+            switch=switch), body=archives(data, articles, events) if archive else connections(data, articles))
 
         yield ROOT / (page + '.html'), html
 

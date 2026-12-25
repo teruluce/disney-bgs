@@ -33,7 +33,8 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
       assert.equal(canonical, 'https://teruluce.github.io/disney-bgs/' + url);
       assert.ok(prompt.includes('記事タイトル：' + title + '\n記事URL：' + canonical + '\n'), url);
       assert.ok(prompt.endsWith('記事を取得できない場合は、推測で補わないでください。'));
-      assert.equal(prompt.split('\n').length, 12);
+      assert.ok(prompt.includes("記事概要・章見出し："));
+      assert.equal(await panel.locator(".rh-preset-btn").count(), 4);
       const summary = panel.locator('summary');
       for (const width of [320,390,768,1440]) {
         await page.setViewportSize({width,height:844});
@@ -49,12 +50,22 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
       }
       await summary.press('Enter');
       assert.equal(await panel.locator('textarea').inputValue(), prompt);
-      await panel.locator('button').press('Enter');
+      await panel.locator('details > button').press('Enter');
       assert.equal(await page.evaluate(() => window.copied), prompt);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, url);
     }
+    const prompts = new Set();
+    for (const button of await panel.locator('.rh-preset-btn').all()) {
+      await button.click();
+      const question = await panel.locator('textarea').inputValue();
+      prompts.add(question);
+      assert.equal(new URL(await panel.locator('a').getAttribute('href')).searchParams.get('q'), question);
+      await panel.locator('.rh-copy-inline').click();
+      assert.equal(await page.evaluate(() => window.copied), question);
+    }
+    assert.equal(prompts.size, 4);
     await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', {value:undefined}));
-    await panel.locator('button').press('Enter');
+    await panel.locator('details > button').press('Enter');
     assert.ok(await panel.locator('textarea').evaluate(e =>
       document.activeElement === e && e.selectionEnd-e.selectionStart === e.value.length));
     // Intercept the new tab's initial request without sending an article prompt externally.

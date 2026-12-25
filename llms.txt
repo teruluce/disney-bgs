@@ -1,0 +1,47 @@
+# BGS Chronicles
+
+> ディズニーパークの背景にある物語や歴史を読む非公式の日本語記事集です。物語の年代と現実の開園・開業日は区別してください。確認できない情報は推測で補わず、掲載記事と原典を確認してください。
+
+## 資料
+- [資料室・参考文献](https://teruluce.github.io/disney-bgs/archives.html)
+- [相関図](https://teruluce.github.io/disney-bgs/connections.html)
+- [年表](https://teruluce.github.io/disney-bgs/timeline.html)
+- [変遷の記録](https://teruluce.github.io/disney-bgs/changes.html)
+
+## 機械可読データ
+- [site-meta](https://teruluce.github.io/disney-bgs/site-meta.json)
+- [archive-order](https://teruluce.github.io/disney-bgs/archive-order.json)
+- [research](https://teruluce.github.io/disney-bgs/research.json)
+- [timeline-data](https://teruluce.github.io/disney-bgs/timeline-data.json)
+- [field-notes-data](https://teruluce.github.io/disney-bgs/field-notes-data.json)
+
+## 記事
+- [L01 TDL History](https://teruluce.github.io/disney-bgs/bgs-tdlhistory.html)
+- [L02 A World of Dreams](https://teruluce.github.io/disney-bgs/bgs-world-of-dreams.html)
+- [L03 World Bazaar](https://teruluce.github.io/disney-bgs/bgs-worldbazaar.html)
+- [L04 Cinderella Castle](https://teruluce.github.io/disney-bgs/cinderella-castle.html)
+- [L05 Jungle Cruise](https://teruluce.github.io/disney-bgs/bgs-jungle-cruise.html)
+- [L06 Big Thunder Mountain](https://teruluce.github.io/disney-bgs/bgs-btm.html)
+- [L07 Splash Mountain](https://teruluce.github.io/disney-bgs/bgs-sm.html)
+- [L08 Haunted Mansion](https://teruluce.github.io/disney-bgs/bgs-haunted.html)
+- [L09 it’s a small world](https://teruluce.github.io/disney-bgs/bgs-smallworld.html)
+- [L10 Beauty and the Beast](https://teruluce.github.io/disney-bgs/bgs-bb.html)
+- [L11 Tomorrowland](https://teruluce.github.io/disney-bgs/bgs-tl.html)
+- [L12 Electrical Parade](https://teruluce.github.io/disney-bgs/bgs-electricalparade.html)
+- [S01 TDS History](https://teruluce.github.io/disney-bgs/bgs-origins.html)
+- [S02 Spatial Epic](https://teruluce.github.io/disney-bgs/bgs-spatial-epic.html)
+- [S03 Hotel MiraCosta](https://teruluce.github.io/disney-bgs/bgs-miracosta.html)
+- [S04 Soaring: Fantastic Flight](https://teruluce.github.io/disney-bgs/bgs-soarin.html)
+- [S05 American Waterfront](https://teruluce.github.io/disney-bgs/bgs-americanwaterfront.html)
+- [S06 S.S. Columbia](https://teruluce.github.io/disney-bgs/bgs-ss-columbia.html)
+- [S07 Tower of Terror](https://teruluce.github.io/disney-bgs/bgs-tot.html)
+- [S08 Port Discovery](https://teruluce.github.io/disney-bgs/bgs-portdiscovery.html)
+- [S09 Indiana Jones Adventure](https://teruluce.github.io/disney-bgs/bgs-indy.html)
+- [S10 Raging Spirits](https://teruluce.github.io/disney-bgs/bgs-raging.html)
+- [S11 Fantasy Springs](https://teruluce.github.io/disney-bgs/bgs-fs.html)
+- [S12 Sindbad’s Storybook Voyage](https://teruluce.github.io/disney-bgs/bgs-sindbad.html)
+- [S13 Mysterious Island](https://teruluce.github.io/disney-bgs/bgs-mysterious-island.html)
+- [S14 S.E.A. Archives](https://teruluce.github.io/disney-bgs/bgs-sea.html)
+- [W01 A World of Stories](https://teruluce.github.io/disney-bgs/bgs-genesis.html)
+
+索引生成日 2026-12-26

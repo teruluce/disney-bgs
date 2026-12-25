@@ -29,6 +29,14 @@
 
   const buttons = [...document.querySelectorAll('.filter-btn')];
   const cards = [...document.querySelectorAll('.card[data-cat]')];
+  // Static cards reflect the last build. Expire badges in Japan time between builds.
+  const windowDays = Number(document.querySelector('[data-new-window]')?.dataset.newWindow);
+  const japanDay = Math.floor((Date.now() + 9 * 3600000) / 86400000);
+  for (const card of cards) {
+    const date = card.querySelector('.card-updated')?.dateTime;
+    const age = japanDay - Date.parse(date) / 86400000;
+    if (!(age >= 0 && age <= windowDays)) card.querySelector('.badge-new')?.remove();
+  }
   if (buttons.length) {
     const search = document.getElementById('archive-query');
     const status = document.getElementById('archive-search-status');

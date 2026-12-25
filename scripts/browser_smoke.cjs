@@ -77,7 +77,7 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
           assert.ok(Math.abs(layout.photo.width / layout.photo.height - 16 / 9) < .01, `portrait photo must retain its composition at ${width}`);
           assert.ok(layout.photo.bottom <= layout.intro.top && layout.intro.bottom <= layout.toc.top, `portrait introduction and contents must follow the photo at ${width}`);
         }
-        assert.equal(await page.locator('.site-share-link').count(), ['sites.html', 'archives.html', 'connections.html'].includes(file) ? 0 : 1, `${file} share count`);
+        assert.equal(await page.locator('.site-share-link').count(), ['sites.html', 'archives.html', 'connections.html', 'timeline.html', 'changes.html'].includes(file) ? 0 : 1, `${file} share count`);
         if (shareCopy[file]) {
           const share = new URL(await page.locator('.site-share-link').getAttribute('href'));
           const entry = shareCopy[file];

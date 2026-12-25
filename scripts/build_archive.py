@@ -5,6 +5,7 @@ Card prose/media remain authored in index.html. Edit the park, order and basic t
 then run python scripts/build_archive.py and commit the JSON and changed HTML.
 """
 import argparse
+from reader_tools import WINDOW, dated_card, tools as reader_tools
 from html import escape
 import json
 from pathlib import Path
@@ -36,12 +37,14 @@ def load_order(path):
 
 def render(source, groups):
     articles = [a for g in groups for a in g['articles']]
+    source = re.sub(r'data-new-window="\d+"', f'data-new-window="{WINDOW}"', source)
     matches = list(CARD.finditer(source))
     urls = [m[1] for m in matches]
     expected = [a['url'] for a in articles]
     if len(urls) != len(set(urls)) or set(urls) != set(expected):
         raise ValueError('Archive cards must occur once each and match archive-order.json')
     cards = {m[1]: m[0] for m in matches}
+    today = re.search(r'data-archive-date="([0-9-]+)"', source)[1]
     toc, ordered = [], []
     for group in groups:
         cls = 'toc-group toc-group-worldwide' if group['category'] == 'history' else 'toc-group'
@@ -64,7 +67,7 @@ def render(source, groups):
                                   lambda m: m[1] + escape(article['tocTitle'], quote=False) + m[2], card)
             if count != 1:
                 raise ValueError(f'{article["url"]}: expected one plain-text card title')
-            ordered.append(card)
+            ordered.append(dated_card(card, article, today))
             toc.append(f'        <a href="#{article["id"]}"><span class="toc-record-no">{number}</span> <span>{escape(article["tocTitle"])}</span></a>')
         toc.append('      </div>\n    </div>')
     source = source[:matches[0].start()] + '\n\n'.join(ordered) + source[matches[-1].end():]
@@ -120,8 +123,8 @@ PAGINATION = re.compile(r'(<nav class="article-pagination"[^>]*>).*?(</nav>)', r
 READING_HELP = """<section class="reading-help" aria-label="記事の理解を深める" hidden>
   <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="ChatGPTで深掘り（外部リンク、新しいタブ）">ChatGPTで深掘り<span aria-hidden="true">↗</span></a>
   <details>
-    <summary>質問文を確認・コピー</summary>
-    <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
+    <summary>用途を選ぶ・質問文を確認</summary>
+    <p>記事名・URL・概要・章見出し・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。記事や原典と照らし合わせてください。</p>
     <textarea readonly rows="6" aria-label="ChatGPTへの質問文"></textarea>
     <button type="button">質問文をコピー</button>
     <span role="status"></span>
@@ -154,12 +157,13 @@ def render_archive_article(source, group, position):
     key = articles[position]['id'].removesuffix('-card')
     tools = (f'<nav class="research-links" aria-label="資料を調べる">'
              f'<a href="archives.html#book-{key}">資料室で出典を調べる</a>'
-             '<a href="connections.html">相関図</a></nav>\n')
+             '<a href="connections.html">相関図</a><a href="timeline.html">年表</a><a href="changes.html">変遷</a></nav>\n')
     source = re.sub(r'<section class="reading-help"[^>]*>'
                     r'(?:(?!</section>).)*</section>\s*<script src="reading-help.js" defer></script>\n',
                     '', source, flags=re.S)
     source = re.sub(r'<nav class="research-links"[^\n]+\n', '', source)
-    source, count = re.subn(r'</header>\n', lambda m: m[0] + READING_HELP, source)
+    source = re.sub(r'<section class="bgs-tools-wrap".*?</section>\n<script src="article-tools.js" defer></script>\n', '', source, flags=re.S)
+    source, count = re.subn(r'</header>\n', lambda m: m[0] + READING_HELP + reader_tools(key), source)
     if count != 1:
         raise ValueError(f'{url}: expected exactly one article header')
     source, count = PAGINATION.subn(lambda match: tools + match[1] + navigation + match[2], source)
@@ -175,7 +179,12 @@ def main():
     page = ROOT / 'index.html'
     source = page.read_text(encoding='utf-8')
     groups = load_order(ROOT / 'archive-order.json')
-    outputs = [(page, source, render(source, groups))]
+    if not args.check:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        today = datetime.now(ZoneInfo('Asia/Tokyo')).date()
+        source = re.sub(r'data-archive-date="[0-9-]+"', f'data-archive-date="{today}"', source)
+    outputs = [(page, page.read_text(), render(source, groups))]
     for group in groups:
         for position, article in enumerate(group['articles']):
             page = ROOT / article['url']
