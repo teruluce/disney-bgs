@@ -1,0 +1,273 @@
+/* connections.html only. Follows the front page: masthead, ruled paper,
+   framed contents and serif type. Loaded after research.css. */
+:root {
+  --ink-2: #2e1f10;
+  --muted: #73583e;
+  --border: rgba(60,40,15,.22);
+  --border-strong: rgba(60,40,15,.45);
+  --small-caps: 'Playfair Display SC', Georgia, serif;
+}
+body.connections {
+  max-width: 1200px;
+  padding: 16px clamp(16px,4vw,44px) 40px;
+  font-weight: 300;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 28px, rgba(100,65,20,.028) 28px 29px),
+    radial-gradient(ellipse 120% 70% at 20% 15%, rgba(255,240,200,.45), transparent 55%),
+    radial-gradient(ellipse 80% 60% at 85% 90%, rgba(180,140,80,.12), transparent 60%),
+    var(--paper);
+}
+
+/* ---- masthead ---- */
+.connections .masthead { border-top: 4px double var(--ink); padding-top: 12px; text-align: center; }
+.connections .masthead p { margin: 0; }
+.connections .dateline { display: flex; align-items: center; gap: 10px; font: .66rem var(--type); letter-spacing: .08em; color: var(--muted); }
+.connections .dateline::before, .connections .dateline::after { content: ''; flex: 1; min-width: 8px; height: 1px; background: var(--border-strong); }
+.connections .masthead .kicker { margin-top: 12px; font: .66rem/1.7 var(--small-caps); letter-spacing: .3em; color: var(--bordeaux); }
+.connections .brand {
+  display: block;
+  margin: 4px 0 0;
+  font: 900 clamp(2.4rem,9vw,5.4rem)/1.05 var(--display);
+  color: var(--ink);
+  text-decoration: none;
+}
+.connections .brand em { font-style: italic; }
+.connections .masthead .brand-sub { padding: 2px 0 12px; font: .76rem/1.7 var(--small-caps); letter-spacing: .26em; color: var(--muted); border-bottom: 3px solid var(--ink); }
+.connections nav {
+  justify-content: center;
+  gap: 0 clamp(18px,5vw,40px);
+  margin-top: 3px;
+  border-block: 1px solid var(--border-strong) ;
+  border-inline: 0;
+}
+.connections nav a { font: 400 .8rem 'Noto Serif JP', serif; letter-spacing: .08em; }
+.connections nav a[aria-current] { box-shadow: inset 0 -2px var(--bordeaux); }
+.connections h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 .8em;
+  margin: 26px 0 18px;
+  font: italic 700 clamp(2rem,5vw,3rem)/1.3 var(--display);
+}
+.connections h1 small { font: 400 .84rem/1.8 'Noto Serif JP', serif; letter-spacing: .14em; color: var(--muted); }
+.connections main { border-top: 3px double var(--border-strong); }
+.connections .result-bar { min-height: 62px; }
+.connections output { font: 300 .8rem 'Noto Serif JP', serif; letter-spacing: .08em; color: var(--muted); }
+.connections #mode { padding: 0 18px; border: 1px solid var(--border-strong); font-size: .78rem; letter-spacing: .08em; text-decoration: none; color: var(--ink); }
+.connections #mode:hover { background: var(--ink); color: var(--paper); }
+
+/* ---- framed panels, like the front page contents ---- */
+.connections .chart,
+.connections .notes article,
+.connections #directory {
+  border: 1px solid var(--border-strong);
+  outline: 1px solid var(--border);
+  outline-offset: -6px;
+  background: rgba(251,245,230,.62);
+  padding: 7px;
+}
+.connections .chart-head {
+  margin: 0 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+  font: 700 .76rem var(--small-caps);
+  letter-spacing: .3em;
+}
+
+/* ---- chart ---- */
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  overflow: clip;
+  cursor: grab;
+  touch-action: none;
+  aspect-ratio: 1800 / 1130;
+  min-height: 440px;
+}
+.frame:active { cursor: grabbing; }
+.plot {
+  position: absolute;
+  width: max(100%, 970px);
+  aspect-ratio: 1800 / 1130;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  user-select: none;
+  container-type: inline-size;
+}
+.plot svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+.plot path { fill: none; stroke: rgba(46,31,16,.42); stroke-width: 1.8; }
+.plot [data-pair~="sea"] path, .plot [data-pair~="hightower"] path { stroke: rgba(107,30,42,.72); }
+.plot .direct path { stroke: var(--bordeaux); stroke-width: 4; }
+.plot text {
+  text-anchor: middle;
+  font: 400 22px 'Noto Serif JP', serif;
+  fill: var(--bordeaux);
+  stroke: var(--paper);
+  stroke-width: 9;
+  paint-order: stroke;
+  opacity: 0;
+}
+.plot .direct text,
+.plot:not(:has(.direct)) :is([data-pair="sea fortress"], [data-pair="sea falco"],
+  [data-pair="mystic manor"], [data-pair="canteen room"], [data-pair="falco fly"],
+  [data-pair="endicott steamship"], [data-pair="hightower disappearance"]) text { opacity: 1; }
+.plot a {
+  position: absolute;
+  transform: translate(-50%,-50%);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  padding: .3em .45em .2em;
+  border-bottom: 1px dotted var(--border-strong);
+  font: 500 1.38cqw/1.5 'Noto Serif JP', serif;
+}
+.plot small { display: block; font: italic 400 1.16cqw/1.5 var(--body), 'Noto Serif JP', serif; color: var(--muted); }
+.plot .person {
+  font-size: 1.58cqw;
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--bordeaux);
+  padding: .34em .7em .24em;
+}
+.plot .sea {
+  color: var(--paper);
+  background: var(--ink);
+  border: 0;
+  outline: 1px solid var(--ink);
+  outline-offset: .36cqw;
+  padding: .7cqw 1.7cqw .5cqw;
+  font: 900 3.5cqw/1.15 var(--display);
+}
+.plot .sea small { font: 400 1.08cqw/1.6 'Noto Serif JP', serif; letter-spacing: .14em; color: #e0cfb0; }
+.plot .photo {
+  width: 11.6%;
+  padding: .34cqw .34cqw .1cqw;
+  background: #fbf5e6;
+  border: 1px solid var(--ink);
+}
+.plot img { display: block; width: 100%; height: auto; aspect-ratio: 200/123; object-fit: cover; filter: grayscale(.12) sepia(.1) saturate(.9); }
+.plot .photo small { font: 400 1.04cqw/1.9 var(--small-caps); letter-spacing: .06em; color: var(--ink); }
+.plot a:is(:hover,:focus-visible,.selected) { color: var(--bordeaux); box-shadow: 0 0 0 2px var(--bordeaux); text-decoration: none; }
+.plot .sea:is(:hover,:focus-visible,.selected) { color: var(--paper); box-shadow: 0 0 0 .7cqw rgba(107,30,42,.22); }
+.plot .distant { opacity: .3; }
+.plot a:focus-visible { opacity: 1; }
+.controls { gap: 0; border-top: 1px solid var(--border-strong); }
+.controls button { min-width: 48px; padding: 0 .9em; border-right: 1px solid var(--border); font-size: .8rem; color: var(--ink); }
+.controls button[aria-label] { font-size: 1.25rem; }
+.controls button:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+.controls span { margin-left: auto; padding-right: 14px; }
+.frame { scroll-margin: 12px; }
+
+/* ---- selected record ---- */
+.connections .notes article { margin-top: 24px; padding: 24px clamp(18px,3vw,34px) 16px; container-type: inline-size; scroll-margin-top: 12px; }
+.enhanced.connections .notes article { margin: 24px 0 0; }
+.connections .record > small { display: block; font: .72rem/1.8 'Noto Serif JP', serif; letter-spacing: .08em; color: var(--bordeaux); }
+.connections .record h2 { margin: .2rem 0 .7rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border-strong); font: 500 clamp(1.35rem,2.6vw,1.7rem)/1.6 'Noto Serif JP', serif; color: var(--ink); }
+.connections .record p { font-size: .92rem; line-height: 2; }
+.connections h3 { font: 500 .88rem/1.8 'Noto Serif JP', serif; letter-spacing: .12em; border-color: var(--border-strong); }
+.connections .notes li:last-child { border-bottom: 0; }
+.connections article li p { font-size: .86rem; line-height: 1.95; color: var(--ink-2); }
+.connections .neighbor { display: inline-block; padding: 6px 0; font-size: .95rem; text-underline-offset: .3em; }
+.connections article summary { min-height: 44px; font-size: .75rem; color: var(--muted); }
+.connections .source { font-size: .8rem; }
+.connections .article, .connections .cross { font-size: .84rem; }
+.connections .back { font-size: .8rem; }
+@container (min-width: 760px) {
+  .connections .notes article > .record { float: left; width: 40%; }
+  .connections .notes article > .links { float: right; width: 54%; }
+  .connections .notes article > .back { clear: both; }
+}
+
+.connections.enhanced.list .notes article { margin-top: 0; }
+
+/* ---- index ---- */
+.connections #directory { padding: 12px clamp(14px,3vw,24px) 18px; }
+.connections #directory h2 { text-align: center; padding: 6px 0 12px; border-color: var(--border); font: 700 .86rem var(--small-caps); letter-spacing: .24em; }
+.connections #directory h2 small { font: 400 .72rem 'Noto Serif JP', serif; letter-spacing: .1em; }
+.connections .shelves { grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: 18px; }
+.connections .entry { border-bottom: 1px dotted var(--border-strong); }
+.connections .entry > a { min-height: 52px; gap: .8em; padding: .5em .4em; font-size: .9rem; line-height: 1.6; }
+.connections .entry > a span { min-width: 2.8em; font-size: .7rem; }
+.connections #directory a::after { content: none; }
+.connections .related { box-shadow: inset 2px 0 var(--bordeaux); padding-left: 0; }
+.connections #directory a[aria-current] { background: var(--ink); color: var(--paper); }
+.connections.enhanced.list .shelves { grid-template-columns: 1fr; }
+.connections.enhanced:not(.list) #directory { margin-top: 24px; }
+
+/* ---- phone starting points (shown only by the narrow layout below) ---- */
+.connections .hubs { display: none; }
+
+/* ---- footer ---- */
+.connections footer { display: block; margin-top: 44px; padding: 8px 0 14px; text-align: center; border-block: 3px double var(--border-strong); }
+.connections footer p { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; margin: 0; }
+.connections footer small { display: block; font: .66rem var(--type); }
+
+@media (max-width: 960px) {
+  .connections .shelves, .connections.enhanced.list .shelves { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+/* Phones: choose a person or place, then read it and its links top to bottom.
+   The full chart stays one tap away. */
+@media (max-width: 699px) {
+  body.connections { padding-top: 10px; font-size: 16px; }
+  .connections .dateline { font-size: .62rem; gap: 8px; }
+  .connections .masthead { padding-top: 8px; }
+  .connections .masthead .kicker, .connections .masthead .brand-sub { display: none; }
+  .connections .brand { margin: 2px 0 0; padding-bottom: 8px; border-bottom: 3px solid var(--ink); }
+  .connections nav:not(.hubs) a { font-size: .85rem; }
+  .connections h1 { margin: 12px 0; gap: 0 .6em; font-size: 1.7rem; }
+  .connections h1 small { font-size: .78rem; letter-spacing: .06em; }
+  .connections .result-bar { min-height: 60px; gap: 10px; }
+  .connections output { font-size: .8rem; letter-spacing: 0; }
+  .connections #mode { min-height: 44px; padding: 0 14px; font-size: .82rem; }
+
+  .connections.enhanced.list .hubs {
+    display: grid;
+    grid-row: 2;
+    grid-column: 1;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .connections .hubs a {
+    justify-content: center;
+    min-height: 48px;
+    border: 1px solid var(--border-strong);
+    background: rgba(251,245,230,.7);
+    color: var(--ink);
+    font-size: .88rem;
+    letter-spacing: 0;
+  }
+  .connections .hubs a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--paper); box-shadow: none; }
+  .connections.enhanced.list .notes { grid-row: 3; margin-top: 14px; }
+  .connections.enhanced.list #directory { grid-row: 4; margin-top: 24px; }
+
+  .connections .notes article,
+  .enhanced.connections .notes article { padding: 18px 16px 10px; }
+  .connections .record > small { font-size: .75rem; letter-spacing: .02em; }
+  .connections .record h2 { font-size: 1.4rem; }
+  .connections .record p { font-size: .95rem; }
+  .connections .article, .connections .cross { display: flex; border-bottom: 1px dotted var(--border-strong); margin: 0; min-height: 48px; text-decoration: none; }
+  .connections .links h3 { margin-top: 22px; }
+  .connections article li { display: flex; flex-direction: column; padding: 10px 0 4px; }
+  .connections .neighbor { display: flex; align-items: center; min-height: 48px; padding: 4px 12px; border: 1px solid var(--border-strong); background: var(--paper); text-decoration: none; font-size: .95rem; line-height: 1.6; }
+  .connections .neighbor::after { content: '→'; margin-left: auto; padding-left: 10px; }
+  .connections .relation { order: -1; margin: 0 0 4px; font-size: .75rem; color: var(--bordeaux); }
+  .connections article li p { font-size: .92rem; }
+  .connections article summary { font-size: .8rem; }
+  .connections .back { display: flex; justify-content: center; margin: 14px 0 4px; border: 1px solid var(--border-strong); }
+
+  .connections .shelves, .connections.enhanced.list .shelves { grid-template-columns: 1fr; }
+  .connections .entry > a span { font-size: .75rem; }
+  .connections .chart-head { font-size: .72rem; }
+  .connections .controls button { min-height: 48px; }
+  .connections .controls span { display: none; }
+  .connections footer p a { min-height: 48px; }
+}
