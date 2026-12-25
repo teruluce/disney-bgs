@@ -56,6 +56,11 @@ def header(page, title, subtitle):
   </header>'''
 
 
+# Starting points offered on phones, where the whole chart is too small to read.
+HUBS = (('sea', 'S.E.A.'), ('falco', 'ファルコ'), ('hightower', 'ハイタワー三世'),
+        ('mystic', 'ミスティック卿'), ('endicott', 'エンディコット三世'), ('cruise', 'ジャングルクルーズ'))
+
+
 FOOTERS = {
     'archives': '<footer><a href="./#toc">記事目次へ</a><span lang="en">BGS Chronicles</span><a href="terms/">利用規約</a></footer>',
     'connections': '''<footer>
@@ -173,9 +178,11 @@ def connections(data, articles):
   <h3>直接のつながり</h3>
   <ul>{''.join(relations)}</ul>
   </div>
-  <a href="#directory" class="back">項目一覧に戻る ↑</a>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
 </article>""")
+    hubs = ''.join(f'<a href="#{key}">{name}</a>' for key, name in HUBS)
     return GRAPH.replace("@chart@", chart(data)) + f"""
+<nav class="hubs" aria-label="主な人物と施設">{hubs}</nav>
 <section id="directory" tabindex="-1">{heading('項目一覧', 'Index')}
   <ul class="shelves">{''.join(directory)}</ul>
 </section>

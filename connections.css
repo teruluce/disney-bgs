@@ -200,6 +200,9 @@ body.connections {
 .connections.enhanced.list .shelves { grid-template-columns: 1fr; }
 .connections.enhanced:not(.list) #directory { margin-top: 24px; }
 
+/* ---- phone starting points (shown only by the narrow layout below) ---- */
+.connections .hubs { display: none; }
+
 /* ---- footer ---- */
 .connections footer { display: block; margin-top: 44px; padding: 8px 0 14px; text-align: center; border-block: 3px double var(--border-strong); }
 .connections footer p { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; margin: 0; }
@@ -208,12 +211,63 @@ body.connections {
 @media (max-width: 960px) {
   .connections .shelves, .connections.enhanced.list .shelves { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+/* Phones: choose a person or place, then read it and its links top to bottom.
+   The full chart stays one tap away. */
 @media (max-width: 699px) {
-  body.connections { padding-top: 12px; }
-  .connections .dateline { font-size: .6rem; gap: 8px; }
-  .connections .masthead .kicker { font-size: .56rem; letter-spacing: .14em; }
-  .connections .masthead .brand-sub { font-size: .55rem; letter-spacing: .12em; }
-  .connections h1 { margin: 20px 0 14px; flex-direction: column; align-items: center; }
+  body.connections { padding-top: 10px; font-size: 16px; }
+  .connections .dateline { font-size: .62rem; gap: 8px; }
+  .connections .masthead { padding-top: 8px; }
+  .connections .masthead .kicker, .connections .masthead .brand-sub { display: none; }
+  .connections .brand { margin: 2px 0 0; padding-bottom: 8px; border-bottom: 3px solid var(--ink); }
+  .connections nav:not(.hubs) a { font-size: .85rem; }
+  .connections h1 { margin: 12px 0; gap: 0 .6em; font-size: 1.7rem; }
+  .connections h1 small { font-size: .78rem; letter-spacing: .06em; }
+  .connections .result-bar { min-height: 60px; gap: 10px; }
+  .connections output { font-size: .8rem; letter-spacing: 0; }
+  .connections #mode { min-height: 44px; padding: 0 14px; font-size: .82rem; }
+
+  .connections.enhanced.list .hubs {
+    display: grid;
+    grid-row: 2;
+    grid-column: 1;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .connections .hubs a {
+    justify-content: center;
+    min-height: 48px;
+    border: 1px solid var(--border-strong);
+    background: rgba(251,245,230,.7);
+    color: var(--ink);
+    font-size: .88rem;
+    letter-spacing: 0;
+  }
+  .connections .hubs a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--paper); box-shadow: none; }
+  .connections.enhanced.list .notes { grid-row: 3; margin-top: 14px; }
+  .connections.enhanced.list #directory { grid-row: 4; margin-top: 24px; }
+
+  .connections .notes article,
+  .enhanced.connections .notes article { padding: 18px 16px 10px; }
+  .connections .record > small { font-size: .75rem; letter-spacing: .02em; }
+  .connections .record h2 { font-size: 1.4rem; }
+  .connections .record p { font-size: .95rem; }
+  .connections .article, .connections .cross { display: flex; border-bottom: 1px dotted var(--border-strong); margin: 0; min-height: 48px; text-decoration: none; }
+  .connections .links h3 { margin-top: 22px; }
+  .connections article li { display: flex; flex-direction: column; padding: 10px 0 4px; }
+  .connections .neighbor { display: flex; align-items: center; min-height: 48px; padding: 4px 12px; border: 1px solid var(--border-strong); background: var(--paper); text-decoration: none; font-size: .95rem; line-height: 1.6; }
+  .connections .neighbor::after { content: '→'; margin-left: auto; padding-left: 10px; }
+  .connections .relation { order: -1; margin: 0 0 4px; font-size: .75rem; color: var(--bordeaux); }
+  .connections article li p { font-size: .92rem; }
+  .connections article summary { font-size: .8rem; }
+  .connections .back { display: flex; justify-content: center; margin: 14px 0 4px; border: 1px solid var(--border-strong); }
+
   .connections .shelves, .connections.enhanced.list .shelves { grid-template-columns: 1fr; }
-  .connections .controls span { padding-right: 6px; font-size: .68rem; }
+  .connections .entry > a span { font-size: .75rem; }
+  .connections .chart-head { font-size: .72rem; }
+  .connections .controls button { min-height: 48px; }
+  .connections .controls span { display: none; }
+  .connections footer p a { min-height: 48px; }
 }

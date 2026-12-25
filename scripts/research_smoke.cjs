@@ -72,6 +72,13 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
     }), 0, 'nodes clipped on tablet');
     await page.setViewportSize({width:320,height:800});
     await page.goto(base+'connections.html');
+    // Phones start from a few people and places, with the record right below.
+    await page.locator('.hubs a[href="#hightower"]').click();
+    assert.equal(await selected.getAttribute('id'),'hightower');
+    assert.equal(await page.locator('.hubs a[aria-current]').getAttribute('href'),'#hightower');
+    const order = await page.evaluate(() => ['.hubs','.notes','#directory']
+      .map(s => document.querySelector(s).getBoundingClientRect().top));
+    assert.ok(order[0] < order[1] && order[1] < order[2], `phone order ${order}`);
     for (const key of Object.keys(records)) {
       await page.locator(`#directory a[href="#${key}"]`).click();
       assert.equal(await selected.getAttribute('id'),key);

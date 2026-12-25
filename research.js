@@ -146,9 +146,14 @@
     function display() {
       const active = byId.get(current);
       network.hidden = list;
-      mode.textContent = list ? '相関図で見る' : '一覧で見る';
+      mode.textContent = !list ? '一覧で見る' : narrow.matches ? '全体図を見る' : '相関図で見る';
       document.body.classList.toggle('list', list);
-      status.textContent = list ? '項目一覧' : nodes.length + '項目・' + edges.length + 'のつながり';
+      status.textContent = !list ? nodes.length + '項目・' + edges.length + 'のつながり'
+        : narrow.matches ? '人物・施設を選ぶ' : '項目一覧';
+      for (const hub of document.querySelectorAll('.hubs a')) {
+        if (hub.hash === '#' + current) hub.setAttribute('aria-current', 'true');
+        else hub.removeAttribute('aria-current');
+      }
       const note = document.getElementById(current);
       const related = new Set([...note.querySelectorAll('.neighbor')].map(a => a.hash.slice(1)));
       for (const item of entries) {
