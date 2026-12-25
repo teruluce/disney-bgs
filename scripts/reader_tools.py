@@ -29,6 +29,22 @@ def dated_card(card, article, today):
     return card.replace('<span class="card-time">', label + '<span class="card-time">')
 
 
+def revision_date(stamp):
+    months = ('JAN.', 'FEB.', 'MAR.', 'APR.', 'MAY', 'JUN.',
+              'JUL.', 'AUG.', 'SEP.', 'OCT.', 'NOV.', 'DEC.')
+    return f'{months[stamp.month - 1]} {stamp.day}, {stamp.year}'
+
+
+def revision_label(html):
+    def label(match):
+        stamp = date.fromisoformat(match[2])
+        return (f'{match[1]}<span lang="en">LAST REVISED · '
+                f'<time datetime="{match[2]}">{revision_date(stamp)}</time></span>')
+
+    return re.sub(r'(<p class="last-edited"[^>]*>).*?<time datetime="([\d-]+)">[^<]*</time>(?:</span>)?',
+                  label, html, flags=re.S)
+
+
 CITATION_DIALOG = """<dialog class="cite-dialog" aria-label="出典"><div class="cite-dialog-head"><span>出典</span><form method="dialog"><button class="cite-dialog-close">閉じる</button></form></div><div class="cite-dialog-body"></div></dialog>
 <script src="citations.js" defer></script>"""
 
@@ -47,7 +63,7 @@ def tools(key):
     for n, (anchor, text) in enumerate(note['points'], 1):
         points.append(f'<li>{escape(text)}<a class="cite-ref" id="fn-{n}" href="#ref-{n}" aria-label="出典 {n}">[{n}]</a></li>')
         official = primary_source() if key == 'tot' and anchor == 'conflict' else ''
-        notes.append(f'<li id="ref-{n}"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text.split("。")[0])}。</dd></div>'
+        notes.append(f'<li id="ref-{n}" tabindex="-1"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text.split("。")[0])}。</dd></div>'
                      f'<div><dt>掲載記事（二次資料）</dt><dd><a href="#{anchor}">BGS Chronicles · 該当章へ</a>（2026年12月26日照合）</dd></div>'
                      f'{official}</dl><div class="cite-dialog-footer"><a href="archives.html#book-{key}">資料室</a>'
                      f'<a href="#fn-{n}">要点へ戻る ↑</a></div></li>')
@@ -65,7 +81,6 @@ def tools(key):
     <div class="bgs-tool-body"><ul class="bgs-check-list">{checks}</ul>
     <div class="bgs-check-foot" hidden><span>このブラウザーに保存します。</span><button class="bgs-check-reset" type="button">チェックをすべて解除</button></div></div>
   </details>
-{CITATION_DIALOG}
 </section>
 <script src="article-tools.js" defer></script>
 """

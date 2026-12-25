@@ -5,7 +5,7 @@ Card prose/media remain authored in index.html. Edit the park, order and basic t
 then run python scripts/build_archive.py and commit the JSON and changed HTML.
 """
 import argparse
-from reader_tools import WINDOW, dated_card, tools as reader_tools
+from reader_tools import WINDOW, dated_card, revision_label, tools as reader_tools
 from html import escape
 import json
 from pathlib import Path
@@ -138,7 +138,7 @@ def render_archive_article(source, group, position):
     articles = group['articles']
     url = articles[position]['url']
     prefix = group['prefix']
-    source = render_article(source, url, f'{prefix}{position+1:02d}')
+    source = revision_label(render_article(source, url, f'{prefix}{position+1:02d}'))
     links = []
     for direction, index, label in (('prev', position-1, '← 前の記事'),
                                     ('next', position+1, '次の記事 →')):

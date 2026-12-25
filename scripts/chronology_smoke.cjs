@@ -28,9 +28,14 @@ module.exports = async function checkIndexes(page, plain, base) {
   for (const name of ['sea','tot','ss-columbia']) {
     await page.goto(base + 'bgs-' + name + '.html');
     await page.locator('.bgs-tools-wrap > details > summary').first().click();
-    await page.locator('#fn-3').click();
-    assert.ok(await page.locator('dialog.cite-dialog').isVisible());
-    await page.keyboard.press('Escape');
+    const sources = page.locator('.bgs-tool-body details');
+    assert.equal(await sources.getAttribute('open'), null);
+    await page.locator('#fn-3').focus();
+    await page.keyboard.press('Enter');
+    assert.equal(new URL(page.url()).hash, '#ref-3');
+    assert.ok(await page.locator('#ref-3').isVisible());
+    await page.locator('#ref-3 a[href="#fn-3"]').click();
+    assert.equal(new URL(page.url()).hash, '#fn-3');
     const summary = page.locator('.bgs-tools-wrap > details > summary').last();
     const check = page.locator('.bgs-check-item input').first();
     await summary.click();
@@ -47,6 +52,10 @@ module.exports = async function checkIndexes(page, plain, base) {
   await plain.goto(base + 'changes.html');
   assert.equal(await plain.locator('.chg-item:visible').count(),events.filter(e=>e.status).length);
   await plain.goto(base + 'bgs-sea.html');
-  assert.ok(await plain.locator('.bgs-tool-box').count());
+  await plain.locator('.bgs-tool-box summary').first().click();
+  await plain.locator('.bgs-tool-body details summary').click();
+  assert.ok(await plain.locator('#ref-3').isVisible());
+  await plain.locator('#ref-3 a[href="#fn-3"]').click();
+  assert.equal(new URL(plain.url()).hash, '#fn-3');
   console.log('PASS chronology: tracks, filters, references, changes, checklists, no JS');
 };
