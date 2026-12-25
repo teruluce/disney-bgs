@@ -1,0 +1,9 @@
+    <form hidden role="search" aria-label="$subtitle">
+      <label>キーワード<input type="search" placeholder="$placeholder" autocomplete="off"></label>
+      <label>パーク<select id="park"><option value="">すべてのパーク</option>$parks</select></label>
+      <label>分類<select id="kind"><option value="">すべての分類</option>$kinds</select></label>
+      <button type="reset">条件をクリア</button>
+    </form>
+    <div class="result-bar" hidden>
+      <output role="status"></output>$switch
+    </div>

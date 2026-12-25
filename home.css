@@ -214,3 +214,5 @@ body .archive-search input::placeholder { opacity: 1; }
   margin-bottom: 0;
   border-bottom: 0;
 }
+.card-updated { font: 400 .7rem/1.5 'Noto Serif JP',serif; color:#694d35; white-space:nowrap; }
+.card-meta-row { flex-wrap:wrap; row-gap:3px; }

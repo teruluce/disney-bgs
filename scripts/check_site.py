@@ -13,6 +13,9 @@ COMMANDS = (
     [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],
     [sys.executable, "scripts/build_research.py", "--check"],
     ["node", "--check", "research.js"],
+    ["node", "--check", "timeline.js"],
+    ["node", "--check", "article-tools.js"],
+    ["node", "--check", "citations.js"],
     ["node", "--check", "site.js"],
     ["node", "--check", "reading-help.js"],
 )

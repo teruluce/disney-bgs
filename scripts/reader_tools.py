@@ -1,0 +1,71 @@
+"""Static reading aids and dated homepage metadata."""
+from datetime import date
+from html import escape
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+NOTES = json.loads((ROOT / 'field-notes-data.json').read_text())
+WINDOW = 30
+
+
+def updated(url):
+    html = (ROOT / url).read_text()
+    return re.search(r'class="last-edited"[^>]*>.*?<time datetime="([\d-]+)"', html, re.S)[1]
+
+
+def recent(stamp, today):
+    return 0 <= (date.fromisoformat(today) - date.fromisoformat(stamp)).days <= WINDOW
+
+
+def dated_card(card, article, today):
+    stamp = updated(article['url'])
+    card = re.sub(r'      <span class="badge-new">New</span>\n', '', card)
+    card = re.sub(r'<time class="card-updated".*?</time>', '', card)
+    if recent(stamp, today):
+        card = card.replace('>\n', '>\n      <span class="badge-new">New</span>\n', 1)
+    label = f'<time class="card-updated" datetime="{stamp}">更新 {stamp.replace("-", ".")}</time>'
+    return card.replace('<span class="card-time">', label + '<span class="card-time">')
+
+
+CITATION_DIALOG = """<dialog class="cite-dialog" aria-label="出典"><div class="cite-dialog-head"><span>出典</span><form method="dialog"><button class="cite-dialog-close">閉じる</button></form></div><div class="cite-dialog-body"></div></dialog>
+<script src="citations.js" defer></script>"""
+
+
+def primary_source():
+    source = json.loads((ROOT / 'research.json').read_text())['sources']['tower']
+    return (f'<div><dt>一次資料 · 見学ツアーの主催者</dt><dd><a href="{source["url"]}">'
+            f'{escape(source["title"])}</a>（2026年12月26日参照）</dd></div>')
+
+
+def tools(key):
+    if key not in NOTES:
+        return ''
+    note = NOTES[key]
+    points, notes = [], []
+    for n, (anchor, text) in enumerate(note['points'], 1):
+        points.append(f'<li>{escape(text)}<a class="cite-ref" id="fn-{n}" href="#ref-{n}" aria-label="出典 {n}">[{n}]</a></li>')
+        official = primary_source() if key == 'tot' and anchor == 'conflict' else ''
+        notes.append(f'<li id="ref-{n}"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text.split("。")[0])}。</dd></div>'
+                     f'<div><dt>掲載記事（二次資料）</dt><dd><a href="#{anchor}">BGS Chronicles · 該当章へ</a>（2026年12月26日照合）</dd></div>'
+                     f'{official}</dl><div class="cite-dialog-footer"><a href="archives.html#book-{key}">資料室</a>'
+                     f'<a href="#fn-{n}">要点へ戻る ↑</a></div></li>')
+    checks = ''.join(f'<li class="bgs-check-item"><label><input type="checkbox" value="{uid}"><span>'
+                     f'<span class="bgs-check-cat">{cat}</span><span class="bgs-check-title">{title}</span>'
+                     f'<span class="bgs-check-meta">{place}</span></span></label></li>'
+                     for uid, cat, title, place in note['checks'])
+    return f"""<section class="bgs-tools-wrap" aria-label="記事の要点と現地発見">
+  <details class="bgs-tool-box"><summary>3分で読むBGS</summary>
+    <div class="bgs-tool-body"><p class="bgs-tool-era">{note['era']}</p><ul>{''.join(points)}</ul>
+    <details><summary>要点の出典</summary><ol>{''.join(notes)}</ol></details>
+    <div class="bgs-tool-links"><a href="timeline.html?track=fictional">年表</a><a href="connections.html#{note['record']}">相関図</a><a href="archives.html#book-{key}">参考文献</a></div></div>
+  </details>
+  <details class="bgs-tool-box"><summary>現地発見チェックリスト<span class="bgs-tool-badge" aria-live="polite"></span></summary>
+    <div class="bgs-tool-body"><ul class="bgs-check-list">{checks}</ul>
+    <div class="bgs-check-foot" hidden><span>このブラウザーに保存します。</span><button class="bgs-check-reset" type="button">チェックをすべて解除</button></div></div>
+  </details>
+{CITATION_DIALOG}
+</section>
+<script src="article-tools.js" defer></script>
+"""
