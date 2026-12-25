@@ -62,8 +62,16 @@
     </div>
 
 <section id="tree" hidden aria-label="階層図">
-  <label>表示する深さ<select><option value="1">1階層</option><option value="2">2階層</option></select></label>
-  <div></div>
+  <div class="tree-tools">
+    <label>中心項目<select></select></label>
+    <button data-depth="1">1階層</button><button data-depth="2">2階層</button>
+  </div>
+  <div class="tree-scroll" tabindex="0" role="region" aria-label="階層図をスクロール"><div class="layers"></div></div>
+  <div class="tree-zoom">
+    <button class="larger" aria-label="階層図を拡大">＋</button>
+    <button class="smaller" aria-label="階層図を縮小">−</button>
+    <button class="fit">全体を表示</button>
+  </div>
 </section>
 <section id="network" hidden aria-label="S.E.A.の相関図">
   <div class="chart">

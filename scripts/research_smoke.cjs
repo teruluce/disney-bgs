@@ -25,8 +25,15 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
     assert.ok(await list.count() > 0 && await list.count() < Object.keys(records).length);
     await reset.click();
     await page.locator('[data-view=tree]').click();
-    await page.locator('#tree select').selectOption('2');
-    assert.ok(await page.locator('#tree ul ul ul a').count());
+    await page.locator('#tree select').selectOption('hightower');
+    await page.locator('[data-depth="2"]').click();
+    assert.ok(await page.locator('.layers [data-level="2"]').count());
+    await page.locator('[data-depth="1"]').click();
+    assert.equal(await page.locator('.layers [data-level="2"]').count(), 0);
+    await page.locator('.layers a[href="#hotel"]').click();
+    assert.equal(await page.locator('#tree select').inputValue(), 'hightower');
+    await selected.locator('.center-on').click();
+    assert.equal(await page.locator('.layers [data-level="0"]').getAttribute('href'), '#hotel');
     await page.locator('[data-view=network]').click();
     await page.locator('.plot a[href="#hightower"]').hover();
     assert.equal(await page.locator('.plot .direct').count(),
