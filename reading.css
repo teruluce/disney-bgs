@@ -80,32 +80,29 @@
 .reading-help {
   position: relative;
   max-width: 38rem;
-  margin: 1.5rem auto;
+  margin: .35rem auto;
   padding: 0 1rem;
   color: #513c2a;
-  font: 400 .82rem/1.8 'Noto Serif JP', serif;
+  font: 400 .78rem/1.5 'Noto Serif JP', serif;
   text-align: center;
 }
 .reading-help a, .reading-help summary, .reading-help button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: #6b1e2a;
-  text-underline-offset: .3em;
-  text-decoration: underline;
+  color: inherit;
+  text-underline-offset: .25em;
   cursor: pointer;
 }
-.reading-help a {
-  padding: 0 1em;
-  border: 1px solid currentColor;
-  font-size: .88rem;
-  font-weight: 500;
-  text-decoration: none;
+.reading-help a, .reading-help summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  min-height: 26px;
 }
-.reading-help a:hover { text-decoration: underline; }
-.reading-help p { margin: .35rem 0 0; font: inherit; color: inherit; }
-.reading-help summary::before { content: '＋'; margin-right: .4em; }
-.reading-help details[open] summary::before { content: '−'; }
+.reading-help a { color: #6b1e2a; text-decoration: underline; }
+.reading-help a span { font-size: .9em; }
+.reading-help summary::-webkit-details-marker { display: none; }
+.reading-help summary::before { content: '▸' / ''; }
+.reading-help details[open] summary::before { content: '▾' / ''; }
+.reading-help p { margin: .25rem 0 .5rem; font: inherit; color: inherit; }
 .reading-help textarea {
   display: block;
   box-sizing: border-box;
@@ -118,6 +115,8 @@
   resize: vertical;
 }
 .reading-help button {
+  min-height: 44px;
+  text-decoration: underline;
   font: inherit;
   background: transparent;
   border: 0;

@@ -68,9 +68,14 @@ def render(source, groups):
             toc.append(f'        <a href="#{article["id"]}"><span class="toc-record-no">{number}</span> <span>{escape(article["tocTitle"])}</span></a>')
         toc.append('      </div>\n    </div>')
     source = source[:matches[0].start()] + '\n\n'.join(ordered) + source[matches[-1].end():]
-    start = source.index('    <div class="toc-group')
-    end = source.index('  </nav>', start)
-    source = source[:start] + '\n'.join(toc) + '\n' + source[end:]
+    toc_markup = '\n'.join(toc)
+    toc_container = re.compile(r'(<div id="toc-groups">\n).*?(^    </div>)', re.S | re.M)
+    source, count = toc_container.subn(
+        lambda m: m[1] + ''.join(f'  {line}\n' for line in toc_markup.splitlines()) + m[2],
+        source,
+    )
+    if count != 1:
+        raise ValueError('Expected one homepage contents container')
     schema = re.search(r'("itemListElement": \[\n)(.*?)(\n\s*\])', source, re.S)
     entries = json.loads('[' + schema[2] + ']')
     entry_urls = [e['url'] for e in entries]
@@ -113,10 +118,10 @@ PAGINATION = re.compile(r'(<nav class="article-pagination"[^>]*>).*?(</nav>)', r
 
 
 READING_HELP = """<section class="reading-help" aria-label="記事の理解を深める" hidden>
-  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTで記事を深掘り<span aria-hidden="true"> ↗</span></a>
-  <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="ChatGPTで深掘り（外部リンク、新しいタブ）">ChatGPTで深掘り<span aria-hidden="true">↗</span></a>
   <details>
     <summary>質問文を確認・コピー</summary>
+    <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
     <textarea readonly rows="6" aria-label="ChatGPTへの質問文"></textarea>
     <button type="button">質問文をコピー</button>
     <span role="status"></span>

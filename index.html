@@ -1257,48 +1257,53 @@
   <!-- ===== TOC / NAV ===== -->
   <nav class="toc-wrap reveal" id="toc" aria-label="クイックナビゲーション">
     <div class="toc-head">
-      <h2 class="toc-head-title">Table of Contents</h2>
+      <h2 class="toc-head-title">
+        <span id="toc-title">Table of Contents</span>
+        <button type="button" id="toc-toggle" aria-expanded="false" aria-controls="toc-groups" hidden>Table of Contents</button>
+      </h2>
     </div>
-    <div class="toc-group">
-      <span class="toc-group-label">— Tokyo Disneyland</span>
-      <div class="toc-links">
-        <a href="#tdlhistory-card"><span class="toc-record-no">L01</span> <span>TDL History</span></a>
-        <a href="#world-of-dreams-card"><span class="toc-record-no">L02</span> <span>A World of Dreams</span></a>
-        <a href="#worldbazaar-card"><span class="toc-record-no">L03</span> <span>World Bazaar</span></a>
-        <a href="#cinderella-card"><span class="toc-record-no">L04</span> <span>Cinderella Castle</span></a>
-        <a href="#jungle-cruise-card"><span class="toc-record-no">L05</span> <span>Jungle Cruise</span></a>
-        <a href="#btm-card"><span class="toc-record-no">L06</span> <span>Big Thunder Mountain</span></a>
-        <a href="#sm-card"><span class="toc-record-no">L07</span> <span>Splash Mountain</span></a>
-        <a href="#haunted-card"><span class="toc-record-no">L08</span> <span>Haunted Mansion</span></a>
-        <a href="#smallworld-card"><span class="toc-record-no">L09</span> <span>it’s a small world</span></a>
-        <a href="#bb-card"><span class="toc-record-no">L10</span> <span>Beauty and the Beast</span></a>
-        <a href="#tl-card"><span class="toc-record-no">L11</span> <span>Tomorrowland</span></a>
-        <a href="#ep-card"><span class="toc-record-no">L12</span> <span>Electrical Parade</span></a>
+    <div id="toc-groups">
+      <div class="toc-group">
+        <span class="toc-group-label">— Tokyo Disneyland</span>
+        <div class="toc-links">
+          <a href="#tdlhistory-card"><span class="toc-record-no">L01</span> <span>TDL History</span></a>
+          <a href="#world-of-dreams-card"><span class="toc-record-no">L02</span> <span>A World of Dreams</span></a>
+          <a href="#worldbazaar-card"><span class="toc-record-no">L03</span> <span>World Bazaar</span></a>
+          <a href="#cinderella-card"><span class="toc-record-no">L04</span> <span>Cinderella Castle</span></a>
+          <a href="#jungle-cruise-card"><span class="toc-record-no">L05</span> <span>Jungle Cruise</span></a>
+          <a href="#btm-card"><span class="toc-record-no">L06</span> <span>Big Thunder Mountain</span></a>
+          <a href="#sm-card"><span class="toc-record-no">L07</span> <span>Splash Mountain</span></a>
+          <a href="#haunted-card"><span class="toc-record-no">L08</span> <span>Haunted Mansion</span></a>
+          <a href="#smallworld-card"><span class="toc-record-no">L09</span> <span>it’s a small world</span></a>
+          <a href="#bb-card"><span class="toc-record-no">L10</span> <span>Beauty and the Beast</span></a>
+          <a href="#tl-card"><span class="toc-record-no">L11</span> <span>Tomorrowland</span></a>
+          <a href="#ep-card"><span class="toc-record-no">L12</span> <span>Electrical Parade</span></a>
+        </div>
       </div>
-    </div>
-    <div class="toc-group">
-      <span class="toc-group-label">— Tokyo DisneySea</span>
-      <div class="toc-links">
-        <a href="#origins-card"><span class="toc-record-no">S01</span> <span>TDS History</span></a>
-        <a href="#spatial-epic-card"><span class="toc-record-no">S02</span> <span>Spatial Epic</span></a>
-        <a href="#miracosta-card"><span class="toc-record-no">S03</span> <span>Hotel MiraCosta</span></a>
-        <a href="#soarin-card"><span class="toc-record-no">S04</span> <span>Soaring: Fantastic Flight</span></a>
-        <a href="#american-waterfront-card"><span class="toc-record-no">S05</span> <span>American Waterfront</span></a>
-        <a href="#ss-columbia-card"><span class="toc-record-no">S06</span> <span>S.S. Columbia</span></a>
-        <a href="#tot-card"><span class="toc-record-no">S07</span> <span>Tower of Terror</span></a>
-        <a href="#portdiscovery-card"><span class="toc-record-no">S08</span> <span>Port Discovery</span></a>
-        <a href="#indy-card"><span class="toc-record-no">S09</span> <span>Indiana Jones Adventure</span></a>
-        <a href="#raging-card"><span class="toc-record-no">S10</span> <span>Raging Spirits</span></a>
-        <a href="#fs-card"><span class="toc-record-no">S11</span> <span>Fantasy Springs</span></a>
-        <a href="#sindbad-card"><span class="toc-record-no">S12</span> <span>Sindbad’s Storybook Voyage</span></a>
-        <a href="#nemo-wireless-card"><span class="toc-record-no">S13</span> <span>Mysterious Island</span></a>
-        <a href="#sea-card"><span class="toc-record-no">S14</span> <span>S.E.A. Archives</span></a>
+      <div class="toc-group">
+        <span class="toc-group-label">— Tokyo DisneySea</span>
+        <div class="toc-links">
+          <a href="#origins-card"><span class="toc-record-no">S01</span> <span>TDS History</span></a>
+          <a href="#spatial-epic-card"><span class="toc-record-no">S02</span> <span>Spatial Epic</span></a>
+          <a href="#miracosta-card"><span class="toc-record-no">S03</span> <span>Hotel MiraCosta</span></a>
+          <a href="#soarin-card"><span class="toc-record-no">S04</span> <span>Soaring: Fantastic Flight</span></a>
+          <a href="#american-waterfront-card"><span class="toc-record-no">S05</span> <span>American Waterfront</span></a>
+          <a href="#ss-columbia-card"><span class="toc-record-no">S06</span> <span>S.S. Columbia</span></a>
+          <a href="#tot-card"><span class="toc-record-no">S07</span> <span>Tower of Terror</span></a>
+          <a href="#portdiscovery-card"><span class="toc-record-no">S08</span> <span>Port Discovery</span></a>
+          <a href="#indy-card"><span class="toc-record-no">S09</span> <span>Indiana Jones Adventure</span></a>
+          <a href="#raging-card"><span class="toc-record-no">S10</span> <span>Raging Spirits</span></a>
+          <a href="#fs-card"><span class="toc-record-no">S11</span> <span>Fantasy Springs</span></a>
+          <a href="#sindbad-card"><span class="toc-record-no">S12</span> <span>Sindbad’s Storybook Voyage</span></a>
+          <a href="#nemo-wireless-card"><span class="toc-record-no">S13</span> <span>Mysterious Island</span></a>
+          <a href="#sea-card"><span class="toc-record-no">S14</span> <span>S.E.A. Archives</span></a>
+        </div>
       </div>
-    </div>
-    <div class="toc-group toc-group-worldwide">
-      <span class="toc-group-label">— Worldwide / 世界のパーク</span>
-      <div class="toc-links">
-        <a href="#genesis-card"><span class="toc-record-no">W01</span> <span>A World of Stories</span></a>
+      <div class="toc-group toc-group-worldwide">
+        <span class="toc-group-label">— Worldwide / 世界のパーク</span>
+        <div class="toc-links">
+          <a href="#genesis-card"><span class="toc-record-no">W01</span> <span>A World of Stories</span></a>
+        </div>
       </div>
     </div>
   </nav>

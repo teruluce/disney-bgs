@@ -102,6 +102,8 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
       assert.equal(await page.locator('#genesis-card').isVisible(), true);
       await page.locator('[data-filter="tds"]').click();
       assert.equal(await page.locator('#genesis-card').isVisible(), false, 'worldwide article is not DisneySea');
+      const tocToggle = page.locator('#toc-toggle');
+      if (await tocToggle.isVisible()) await tocToggle.click();
       await worldLink.click();
       assert.equal(await page.locator('#genesis-card').isVisible(), true, 'toc reveals worldwide article');
       assert.equal(await page.locator('[data-filter="history"]').getAttribute('aria-pressed'), 'true');
