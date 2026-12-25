@@ -57,6 +57,18 @@ async function changedPixels(page, before, after, rect) {
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false,`${file}: overflow at ${width}`);
         assert.equal(await page.locator('.reading-start').count(),1);
         assert.ok(await page.locator('.last-edited').count() === 0 || await page.locator('.last-edited').evaluate(e => parseFloat(getComputedStyle(e).fontSize) >= 11),`${file}: metadata font at ${width}`);
+        const revision = page.locator('.last-edited:has(> span[lang="en"])');
+        if (await revision.count()) {
+          assert.match(await revision.innerText(), /^LAST REVISED · [A-Z]{3}\.? \d{1,2}, \d{4}$/);
+          const dateStyle = await revision.locator('time').evaluate(el => {
+            const {fontFamily, fontSize, color} = getComputedStyle(el);
+            return {fontFamily, fontSize, color};
+          });
+          assert.match(dateStyle.fontFamily, /Special Elite|Courier New/);
+          assert.ok(parseFloat(dateStyle.fontSize) >= 11);
+          assert.equal(dateStyle.color, 'rgb(122, 96, 72)');
+          assert.equal(await page.locator('details.source-note[open]').count(), 0);
+        }
         if (file === 'bgs-smallworld.html') assert.equal(await page.locator('.section p').first().evaluate(e => parseFloat(getComputedStyle(e).fontSize)),width <= 640 ? 16 : 17);
         // A pointer click changes the browser's sequential focus starting point.
         await page.keyboard.press('Tab');

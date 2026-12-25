@@ -38,7 +38,13 @@
 .reading-page .modal-copyright {
   font-size: max(11px, .64rem);
 }
-.reading-page .last-edited time { font-size: inherit; }
+body.reading-page p.last-edited > span[lang="en"],
+body.reading-page p.last-edited > span[lang="en"] time {
+  font-family: var(--f-type, 'Courier New', monospace);
+  font-size: max(11px, .7rem);
+  color: #7a6048;
+  letter-spacing: .08em;
+}
 .reading-page .photo-caption,
 .reading-page .compare-table .original { color: var(--reading-muted); }
 .reading-page .plate-label { font-size: 11px; color: #80601d; }
@@ -73,8 +79,7 @@
 .reading-tomorrowland .manifest-list a,
 .reading-tomorrowland .manifest-list li:hover a,
 .reading-tomorrowland .back-btn:hover,
-.reading-tomorrowland .foot a:hover,
-.reading-tomorrowland .last-edited time { color: #285d75; }
+.reading-tomorrowland .foot a:hover { color: #285d75; }
 
 /* An optional reader tool outside the authored article and its layout. */
 .reading-help {
@@ -460,7 +465,8 @@ dialog.cite-dialog::backdrop {
 .bgs-tool-body a { color:#6b1e2a; }
 
 .bgs-tools-wrap { --tl-muted:#73583e; --tl-border:rgba(60,40,15,.22); --tl-border-strong:rgba(60,40,15,.48); }
-.bgs-tools-wrap .cite-ref { vertical-align:super; font-size:.8em; padding:0 .3em; }
-.bgs-tools-wrap .cite-ref:target { outline:1px solid; }
+.bgs-tools-wrap .cite-ref { vertical-align:super; font-size:max(11px, .8em); padding:0 .3em; color:#73583e; }
+.bgs-tools-wrap :is(.cite-ref, li[id]):is(:target, :focus-visible) { outline:1px solid; outline-offset:2px; }
+.bgs-tools-wrap li[id] { scroll-margin-top: 24px; }
 .bgs-tool-body summary { color:#6b1e2a; cursor:pointer; }
 .cite-dialog a { color:#6b1e2a; text-decoration:underline; }

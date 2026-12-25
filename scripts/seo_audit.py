@@ -10,6 +10,8 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+from reader_tools import revision_date
+
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://teruluce.github.io/disney-bgs/"
 REQUIRED_META = (
@@ -197,7 +199,7 @@ def validate_article_dates(path, parser, data, lastmod, errors):
     if japanese_date:
         year, month, day = map(int, japanese_date.groups())
         label = f"{year:04d}-{month:02d}-{day:02d}"
-    if label != displayed_day.isoformat():
+    if label not in (displayed_day.isoformat(), revision_date(displayed_day)):
         errors.append(f"{path.name}: displayed edit date text does not match its datetime")
     if lastmod is None:
         errors.append(f"{path.name}: missing sitemap lastmod")
