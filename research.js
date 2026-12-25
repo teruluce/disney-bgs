@@ -1,5 +1,5 @@
 (() => {
-  const form = document.querySelector('form');
+  const form = document.querySelector('form[role=search]');
   const search = form?.querySelector('input');
   const kind = document.getElementById('kind');
   const park = document.getElementById('park');
@@ -59,16 +59,21 @@
     const edges = [...lines.querySelectorAll('g')].map(group => ({
       group, pair: group.dataset.pair.split(' ')
     }));
-    const mode = document.getElementById('mode');
+    const tabs = document.querySelectorAll('[data-view]');
+    const tree = document.getElementById('tree');
+    const depth = tree.querySelector('select');
+    const guide = document.querySelector('dialog');
+    document.getElementById('guide').onclick = () => guide.showModal();
+    depth.onchange = display;
     const notes = document.querySelector('.notes');
     const byId = new Map(entries.map(item => [item.id, item]));
     const narrow = matchMedia('(max-width: 699px)');
-    let list = narrow.matches;
+    let view = narrow.matches ? 'list' : 'network';
     let current = 'sea';
 
     let zoom = 1, x = 0, y = 0, drag, pinch, dragged = false, moved = false;
     const pointers = new Map();
-    const fit = () => Math.min(1, frame.clientWidth / plot.offsetWidth);
+    const fit = () => Math.min(1, frame.clientWidth / plot.offsetWidth, frame.clientHeight / plot.offsetHeight);
     const clamp = scale => Math.max(Math.min(.65, fit()), Math.min(4, scale));
 
     function move(scale, dx, dy) {
@@ -145,11 +150,35 @@
 
     function display() {
       const active = byId.get(current);
-      network.hidden = list;
-      mode.textContent = !list ? '一覧で見る' : narrow.matches ? '全体図を見る' : '相関図で見る';
-      document.body.classList.toggle('list', list);
-      status.textContent = !list ? nodes.length + '項目・' + edges.length + 'のつながり'
-        : narrow.matches ? '人物・施設を選ぶ' : '項目一覧';
+      network.hidden = view !== 'network';
+      tree.hidden = view !== 'tree';
+      for (const tab of tabs) {
+        if (tab.dataset.view === view) tab.setAttribute('aria-current', 'page');
+        else tab.removeAttribute('aria-current');
+      }
+      document.body.classList.toggle('list', view === 'list');
+      const matches = new Set(filter().map(item => item.id));
+      if (matches.size) status.textContent = matches.size + ' / ' + entries.length + ' 項目 · ' + edges.length + ' のつながり';
+      if (!tree.hidden) {
+        const branch = (id, ancestors) => {
+          const row = document.createElement('li');
+          const link = byId.get(id).element.querySelector('a').cloneNode(true);
+          link.classList.toggle('unmatched', !matches.has(id));
+          row.append(link);
+          if (ancestors.length < Number(depth.value)) {
+            const children = document.createElement('ul');
+            for (const neighbor of document.getElementById(id).querySelectorAll('.neighbor')) {
+              const key = neighbor.hash.slice(1);
+              if (!ancestors.includes(key)) children.append(branch(key, [...ancestors, id]));
+            }
+            if (children.childElementCount) row.append(children);
+          }
+          return row;
+        };
+        const root = document.createElement('ul');
+        root.append(branch(current, []));
+        tree.querySelector('div').replaceChildren(root);
+      }
       for (const hub of document.querySelectorAll('.hubs a')) {
         if (hub.hash === '#' + current) hub.setAttribute('aria-current', 'true');
         else hub.removeAttribute('aria-current');
@@ -164,6 +193,7 @@
         else link.removeAttribute('aria-current');
       }
       for (const node of nodes) {
+        node.classList.toggle('unmatched', !matches.has(node.hash.slice(1)));
         node.classList.toggle('selected', node.hash === '#' + current);
       }
     }
@@ -178,7 +208,10 @@
         const target = document.getElementById(current);
         highlight('');
         target.focus({preventScroll:true});
-        target.scrollIntoView({block:'start'});
+        if (matchMedia('(min-width: 1024px)').matches) {
+          notes.scrollTop = 0;
+          notes.scrollIntoView({block:'nearest'});
+        } else target.scrollIntoView({block:'start'});
       }
     }
 
@@ -192,8 +225,12 @@
       if (location.hash !== link.hash) history.pushState(null, '', link.hash);
       reveal();
     });
-    mode.addEventListener('click', () => { list = !list; display(); });
-    narrow.addEventListener('change', () => { list = narrow.matches; display(); });
+    for (const tab of tabs) {
+      tab.onclick = () => {
+        view = tab.dataset.view;
+        display();
+      };
+    }
     const [minus, plus, reset] = network.querySelectorAll('button');
     minus.onclick = () => scaleBy(1 / 1.2);
     plus.onclick = () => scaleBy(1.2);

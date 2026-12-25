@@ -11,6 +11,10 @@ from research_data import KINDS, PARKS, GROUPS, load
 
 TEMPLATE = Path(__file__).with_name('research-page.template')
 GRAPH = """
+<section id="tree" hidden aria-label="階層図">
+  <label>表示する深さ<select><option value="1">1階層</option><option value="2">2階層</option></select></label>
+  <div></div>
+</section>
 <section id="network" hidden aria-label="S.E.A.の相関図">
   <div class="chart">
     <p class="chart-head" lang="en">Relationship Chart</p>
@@ -33,17 +37,24 @@ def header(page, title, subtitle):
     if page == 'connections':
         return '''<header>
     <div class="masthead">
-      <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · Est. MMXXVI</span></p>
-      <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Archive</p>
-      <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
-      <p class="brand-sub" lang="en">An Archival Record of Theme Park History &amp; Lore</p>
+      <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · S.E.A. Special Folio</span></p>
+      <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Correlations</p>
+      <h1 class="reading-start" id="reading-start" tabindex="-1"><a href="connections.html" class="brand" lang="en">BGS <em>Connections</em></a></h1>
+      <p class="brand-sub"><span lang="en">An Archival Atlas of Lore · </span>物語をつなぐ、背景設定の相関資料集</p>
     </div>
-    <nav aria-label="誌面の移動">
-      <a href="./#article-grid">記事一覧</a>
-      <a href="archives.html">資料室</a>
-      <a href="connections.html" aria-current="page">相関図</a>
+    <nav aria-label="表示モード">
+      <a href="./">← BGS Chronicles</a>
+      <button data-view="network">ネットワーク図</button>
+      <button data-view="tree">階層図</button>
+      <button data-view="list">資料一覧</button>
+      <button id="guide">凡例・方針</button>
     </nav>
-    <h1 class="reading-start" id="reading-start" tabindex="-1"><span lang="en">Connections</span> <small>''' + subtitle + '''</small></h1>
+    <dialog aria-labelledby="guide-title">
+      <h2 id="guide-title">凡例・方針</h2>
+      <p>人物や施設を選ぶと、その項目に直接つながる資料と出典を確認できます。階層図は選んだ項目からのつながりを示し、上下関係を表すものではありません。</p>
+      <p>検索条件に合わない項目は図上で薄く表示します。資料一覧では該当する項目だけを表示します。</p>
+      <form method="dialog"><button>閉じる</button></form>
+    </dialog>
   </header>'''
     return f'''<header>
     <nav aria-label="誌面の移動">
@@ -64,7 +75,7 @@ HUBS = (('sea', 'S.E.A.'), ('falco', 'ファルコ'), ('hightower', 'ハイタ�
 FOOTERS = {
     'archives': '<footer><a href="./#toc">記事目次へ</a><span lang="en">BGS Chronicles</span><a href="terms/">利用規約</a></footer>',
     'connections': '''<footer>
-    <p><a href="./#toc">記事目次へ</a><a href="archives.html">資料室</a><a href="terms/">利用規約</a></p>
+    <p><a href="./#article-grid">記事一覧</a><a href="./#toc">記事目次へ</a><a href="archives.html">資料室</a><a href="terms/">利用規約</a></p>
     <small>&copy; 2026 TERU_LUCE_ · BGS Chronicles · All Rights Reserved</small>
   </footer>''',
 }
@@ -202,8 +213,7 @@ def pages():
         schema = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title,
                   'description': description, 'url': url, 'inLanguage': 'ja'}
         kinds = KINDS + (('参考文献・出典', '出典未確認', '相関図の出典') if archive else ())
-        switch = ('<a href="#bibliography">出典目録へ ↓</a>' if archive else
-                  '<button type="button" id="mode" aria-controls="network directory">一覧で見る</button>')
+        switch = '\n      <a href="#bibliography">出典目録へ ↓</a>' if archive else ''
         html = template.substitute(
             extra_font='', header=header(page, page.title(), subtitle), footer=FOOTERS[page],
             styles='' if archive else '\n  <link rel="stylesheet" href="connections.css">',
@@ -213,8 +223,6 @@ def pages():
             parks=options(GROUPS if archive else PARKS), kinds=options({k: k for k in kinds}),
             switch=switch, body=archives(data, articles) if archive else connections(data, articles))
 
-        if not archive:
-            html = html[:html.index('    <form')] + html[html.index('    <div class="result-bar"'):]
         yield ROOT / (page + '.html'), html
 
 

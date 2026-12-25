@@ -95,7 +95,14 @@
   text-decoration: underline;
   cursor: pointer;
 }
-.reading-help a { font-size: .96rem; font-weight: 500; }
+.reading-help a {
+  padding: 0 1em;
+  border: 1px solid currentColor;
+  font-size: .88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.reading-help a:hover { text-decoration: underline; }
 .reading-help p { margin: .35rem 0 0; font: inherit; color: inherit; }
 .reading-help summary::before { content: '＋'; margin-right: .4em; }
 .reading-help details[open] summary::before { content: '−'; }

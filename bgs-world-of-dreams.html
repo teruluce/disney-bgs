@@ -439,6 +439,17 @@
       <span>Reading · 10 min</span>
     </div>
   </header>
+<section class="reading-help" aria-label="記事の理解を深める" hidden>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTで記事を深掘り<span aria-hidden="true"> ↗</span></a>
+  <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
+  <details>
+    <summary>質問文を確認・コピー</summary>
+    <textarea readonly rows="6" aria-label="ChatGPTへの質問文"></textarea>
+    <button type="button">質問文をコピー</button>
+    <span role="status"></span>
+  </details>
+</section>
+<script src="reading-help.js" defer></script>
   <figure class="land-photo dreams-hero">
     <div class="photo-frame" style="--ar:800/600">
       <img src="dreams-castle-moat-display-800.jpg" srcset="dreams-castle-moat-display-640.jpg 640w, dreams-castle-moat-display-800.jpg 800w, dreams-castle-moat-display-1200.jpg 1200w" sizes="(max-width: 499px) calc(100vw - 42px), (max-width: 767px) calc(92vw - 2px), (max-width: 1099px) min(calc(100vw - 254px), 718px), 718px" alt="堀と芝生の向こうにそびえるシンデレラ城" width="800" height="600" decoding="async" fetchpriority="high">
@@ -765,17 +776,6 @@
   <a href="bgs-tdlhistory.html" class="record-link"><span class="record-link-title">TDL History — 浦安から始まった開園までの歩み</span></a>
 </nav>
 <nav class="research-links" aria-label="資料を調べる"><a href="archives.html#book-world-of-dreams">資料室で出典を調べる</a><a href="connections.html">相関図</a></nav>
-<section class="reading-help" aria-label="記事の理解を深める" hidden>
-  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTでこの記事を読み解く<span aria-hidden="true"> ↗</span></a>
-  <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
-  <details>
-    <summary>質問文を確認・コピー</summary>
-    <textarea readonly rows="6" aria-label="ChatGPTへの質問文"></textarea>
-    <button type="button">質問文をコピー</button>
-    <span role="status"></span>
-  </details>
-</section>
-<script src="reading-help.js" defer></script>
 <nav class="article-pagination" aria-label="記事間ナビゲーション">
   <a class="pagination-prev" href="bgs-tdlhistory.html"><span class="pagination-label">← 前の記事</span><span class="pagination-title">L01 · TDL History</span></a>
   <a class="pagination-home" href="./#toc"><span class="pagination-label">ARCHIVE</span><span class="pagination-title">記事目次へ</span></a>

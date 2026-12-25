@@ -113,7 +113,7 @@ PAGINATION = re.compile(r'(<nav class="article-pagination"[^>]*>).*?(</nav>)', r
 
 
 READING_HELP = """<section class="reading-help" aria-label="記事の理解を深める" hidden>
-  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTでこの記事を読み解く<span aria-hidden="true"> ↗</span></a>
+  <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPTで記事を深掘り<span aria-hidden="true"> ↗</span></a>
   <p>記事名・URL・質問文を外部のChatGPTに渡します。<br>AIの回答はBGS Chroniclesの見解ではありません。</p>
   <details>
     <summary>質問文を確認・コピー</summary>
@@ -149,10 +149,14 @@ def render_archive_article(source, group, position):
     key = articles[position]['id'].removesuffix('-card')
     tools = (f'<nav class="research-links" aria-label="資料を調べる">'
              f'<a href="archives.html#book-{key}">資料室で出典を調べる</a>'
-             '<a href="connections.html">相関図</a></nav>\n' + READING_HELP)
-    source = re.sub(r'(?:<nav class="research-links"[^\n]+\n)?<section class="reading-help"[^>]*>'
+             '<a href="connections.html">相関図</a></nav>\n')
+    source = re.sub(r'<section class="reading-help"[^>]*>'
                     r'(?:(?!</section>).)*</section>\s*<script src="reading-help.js" defer></script>\n',
                     '', source, flags=re.S)
+    source = re.sub(r'<nav class="research-links"[^\n]+\n', '', source)
+    source, count = re.subn(r'</header>\n', lambda m: m[0] + READING_HELP, source)
+    if count != 1:
+        raise ValueError(f'{url}: expected exactly one article header')
     source, count = PAGINATION.subn(lambda match: tools + match[1] + navigation + match[2], source)
     if count != 1:
         raise ValueError(f'{url}: expected exactly one article pagination')
