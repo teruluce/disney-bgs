@@ -148,7 +148,7 @@
       network.hidden = list;
       mode.textContent = list ? '相関図で見る' : '一覧で見る';
       document.body.classList.toggle('list', list);
-      status.textContent = list ? '項目一覧' : nodes.length + ' records / ' + edges.length + ' connections';
+      status.textContent = list ? '項目一覧' : nodes.length + '項目・' + edges.length + 'のつながり';
       const note = document.getElementById(current);
       const related = new Set([...note.querySelectorAll('.neighbor')].map(a => a.hash.slice(1)));
       for (const item of entries) {

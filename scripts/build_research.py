@@ -13,6 +13,7 @@ TEMPLATE = Path(__file__).with_name('research-page.template')
 GRAPH = """
 <section id="network" hidden aria-label="S.E.A.の相関図">
   <div class="chart">
+    <p class="chart-head" lang="en">Relationship Chart</p>
     <div class="frame" tabindex="0" role="group" aria-label="相関図。矢印キーで移動、プラスとマイナスで拡大縮小">
       <div class="plot">
         @chart@
@@ -26,6 +27,42 @@ GRAPH = """
     </div>
   </div>
 </section>"""
+
+
+def header(page, title, subtitle):
+    if page == 'connections':
+        return '''<header>
+    <div class="masthead">
+      <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · Est. MMXXVI</span></p>
+      <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Archive</p>
+      <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
+      <p class="brand-sub" lang="en">An Archival Record of Theme Park History &amp; Lore</p>
+    </div>
+    <nav aria-label="誌面の移動">
+      <a href="./#article-grid">記事一覧</a>
+      <a href="archives.html">資料室</a>
+      <a href="connections.html" aria-current="page">相関図</a>
+    </nav>
+    <h1 class="reading-start" id="reading-start" tabindex="-1"><span lang="en">Connections</span> <small>''' + subtitle + '''</small></h1>
+  </header>'''
+    return f'''<header>
+    <nav aria-label="誌面の移動">
+      <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
+      <a href="archives.html" aria-current="page">資料室</a>
+      <a href="connections.html">相関図</a>
+    </nav>
+    <h1 class="reading-start" id="reading-start" tabindex="-1" lang="en">BGS <em>{title}</em></h1>
+    <p class="subtitle">{subtitle}</p>
+  </header>'''
+
+
+FOOTERS = {
+    'archives': '<footer><a href="./#toc">記事目次へ</a><span lang="en">BGS Chronicles</span><a href="terms/">利用規約</a></footer>',
+    'connections': '''<footer>
+    <p><a href="./#toc">記事目次へ</a><a href="archives.html">資料室</a><a href="terms/">利用規約</a></p>
+    <small>&copy; 2026 TERU_LUCE_ · BGS Chronicles · All Rights Reserved</small>
+  </footer>''',
+}
 
 
 def options(values):
@@ -125,13 +162,17 @@ def connections(data, articles):
 </li>""")
         parks = '・'.join(PARKS[k] for k in rec['parks'])
         notes.append(f"""<article id="{key}" tabindex="-1">
+  <div class="record">
   <small>{rec['kind']}　{parks}</small>
   <h2>{esc(rec['name'])}</h2>
   <p>{esc(rec['note'])}</p>
   {record_links(rec, articles)}
   <a class="cross" href="archives.html#entry-{key}">資料室で見る →</a>
+  </div>
+  <div class="links">
   <h3>直接のつながり</h3>
   <ul>{''.join(relations)}</ul>
+  </div>
   <a href="#directory" class="back">項目一覧に戻る ↑</a>
 </article>""")
     return GRAPH.replace("@chart@", chart(data)) + f"""
@@ -157,12 +198,10 @@ def pages():
         switch = ('<a href="#bibliography">出典目録へ ↓</a>' if archive else
                   '<button type="button" id="mode" aria-controls="network directory">一覧で見る</button>')
         html = template.substitute(
-            extra_font='' if archive else 'Yomogi&amp;family=',
-            masthead='' if archive else '<div class="dateline" lang="en">Tokyo, Japan · The BGS Archive · Est. MMXXVI</div>\n    ',
+            extra_font='', header=header(page, page.title(), subtitle), footer=FOOTERS[page],
+            styles='' if archive else '\n  <link rel="stylesheet" href="connections.css">',
             page=page, title=title, description=description, url=url, base=BASE_URL,
-            schema=json.dumps(schema, ensure_ascii=False), heading=page.title(), subtitle=subtitle,
-            archives=' aria-current="page"' if archive else '',
-            connections='' if archive else ' aria-current="page"',
+            schema=json.dumps(schema, ensure_ascii=False), subtitle=subtitle,
             placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',
             parks=options(GROUPS if archive else PARKS), kinds=options({k: k for k in kinds}),
             switch=switch, body=archives(data, articles) if archive else connections(data, articles))
