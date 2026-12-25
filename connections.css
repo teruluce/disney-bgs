@@ -8,55 +8,57 @@
   --small-caps: 'Playfair Display SC', Georgia, serif;
 }
 body.connections {
-  max-width: 1200px;
-  padding: 16px clamp(16px,4vw,44px) 40px;
-  font-weight: 300;
-  background:
-    repeating-linear-gradient(0deg, transparent 0 28px, rgba(100,65,20,.028) 28px 29px),
-    radial-gradient(ellipse 120% 70% at 20% 15%, rgba(255,240,200,.45), transparent 55%),
-    radial-gradient(ellipse 80% 60% at 85% 90%, rgba(180,140,80,.12), transparent 60%),
-    var(--paper);
+  max-width: 1664px;
+  padding: 8px clamp(12px,2vw,32px) 24px;
+  background: var(--paper);
 }
-
-/* ---- masthead ---- */
-.connections .masthead { border-top: 4px double var(--ink); padding-top: 12px; text-align: center; }
-.connections .masthead p { margin: 0; }
-.connections .dateline { display: flex; align-items: center; gap: 10px; font: .66rem var(--type); letter-spacing: .08em; color: var(--muted); }
-.connections .dateline::before, .connections .dateline::after { content: ''; flex: 1; min-width: 8px; height: 1px; background: var(--border-strong); }
-.connections .masthead .kicker { margin-top: 12px; font: .66rem/1.7 var(--small-caps); letter-spacing: .3em; color: var(--bordeaux); }
-.connections .brand {
-  display: block;
-  margin: 4px 0 0;
-  font: 900 clamp(2.4rem,9vw,5.4rem)/1.05 var(--display);
-  color: var(--ink);
-  text-decoration: none;
+.masthead { border-top: 4px double var(--ink); padding-top: 8px; text-align: center; }
+.masthead p, .connections h1 { margin: 0; }
+.dateline { display: flex; align-items: center; gap: 10px; font: .66rem var(--type); letter-spacing: .08em; color: var(--muted); }
+.dateline::before, .dateline::after { content: ''; flex: 1; height: 1px; background: var(--border-strong); }
+.masthead .kicker { margin-top: 6px; font: .62rem/1.7 var(--small-caps); letter-spacing: .3em; color: var(--bordeaux); }
+.brand { display: block; font: 900 clamp(1.85rem,4.5vw,2.75rem)/1.1 var(--display); color: var(--ink); text-decoration: none; }
+.brand em { color: var(--bordeaux); }
+.brand-sub { padding: 4px 0 8px; font-size: .72rem; color: var(--muted); border-bottom: 4px double var(--ink); }
+.brand-sub span { font-family: var(--small-caps); letter-spacing: .18em; }
+header nav { justify-content: center; gap: clamp(4px,1.5vw,24px); border: 0; font-size: .8rem; }
+header nav a { font: .72rem var(--type); color: var(--muted); }
+header nav button { color: var(--ink); padding: 0 .25em; }
+header nav button[aria-current] { color: var(--bordeaux); box-shadow: inset 0 -2px; font-weight: 600; }
+body:not(.enhanced) header button { display: none; }
+dialog { max-width: min(90vw,32rem); background: #faf4e6; color: var(--ink); border: 1px solid; }
+dialog form { display: block; text-align: right; }
+.connections main { border-top: 1px solid var(--border-strong); }
+.connections main form { padding: 6px 12px 10px; background: #ede0c4; }
+.connections main label { min-width: 0; font-size: .75rem; }
+.connections main :is(input,select) { background: #faf4e6; font-size: .86rem; margin-top: 0; }
+.connections .result-bar { min-height: 36px; }
+.connections output { font-size: .78rem; }
+#tree { grid-area: 3 / 1; padding: 1rem; background: #faf4e6; }
+#tree select { max-width: 10rem; }
+#tree ul { list-style: none; padding-left: 0; }
+#tree ul ul { margin-left: 1em; padding-left: 1em; border-left: 1px solid var(--border-strong); }
+#tree a { display: inline-block; border: 1px solid var(--border-strong); padding: .45em; margin: .3em 0; text-decoration: none; font-size: .88rem; }
+#tree span { margin-right: .6em; color: var(--muted); }
+#tree div > ul > li > a { background: var(--paper); border-color: var(--bordeaux); }
+.unmatched:not(:focus,:hover) { opacity: .35; }
+@media (min-width: 1024px) {
+  .enhanced.connections:not(.list) main, .enhanced.connections.list main {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) clamp(320px,28vw,420px);
+    gap: 0;
+  }
+  .enhanced.connections .notes { grid-area: 3 / 2; max-height: max(540px,63vh); overflow: auto; }
+  .enhanced.connections .notes article { margin: 0; padding: 18px 20px; }
+  .enhanced.connections:not(.list) #directory { grid-area: 4 / 1 / auto / -1; }
+  .enhanced.connections.list #directory, #tree { max-height: max(540px,63vh); overflow: auto; }
+  .frame { height: max(450px,calc(63vh - 90px)); }
 }
-.connections .brand em { font-style: italic; }
-.connections .masthead .brand-sub { padding: 2px 0 12px; font: .76rem/1.7 var(--small-caps); letter-spacing: .26em; color: var(--muted); border-bottom: 3px solid var(--ink); }
-.connections nav {
-  justify-content: center;
-  gap: 0 clamp(18px,5vw,40px);
-  margin-top: 3px;
-  border-block: 1px solid var(--border-strong) ;
-  border-inline: 0;
+@media (max-width: 1023px) {
+  .enhanced.connections.list main { display: flex; flex-direction: column; }
+  .enhanced.connections.list #directory { order: 2; }
+  .enhanced.connections.list .notes { order: 1; }
 }
-.connections nav a { font: 400 .8rem 'Noto Serif JP', serif; letter-spacing: .08em; }
-.connections nav a[aria-current] { box-shadow: inset 0 -2px var(--bordeaux); }
-.connections h1 {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: center;
-  gap: 0 .8em;
-  margin: 26px 0 18px;
-  font: italic 700 clamp(2rem,5vw,3rem)/1.3 var(--display);
-}
-.connections h1 small { font: 400 .84rem/1.8 'Noto Serif JP', serif; letter-spacing: .14em; color: var(--muted); }
-.connections main { border-top: 3px double var(--border-strong); }
-.connections .result-bar { min-height: 62px; }
-.connections output { font: 300 .8rem 'Noto Serif JP', serif; letter-spacing: .08em; color: var(--muted); }
-.connections #mode { padding: 0 18px; border: 1px solid var(--border-strong); font-size: .78rem; letter-spacing: .08em; text-decoration: none; color: var(--ink); }
-.connections #mode:hover { background: var(--ink); color: var(--paper); }
 
 /* ---- framed panels, like the front page contents ---- */
 .connections .chart,
@@ -166,7 +168,7 @@ body.connections {
 
 /* ---- selected record ---- */
 .connections .notes article { margin-top: 24px; padding: 24px clamp(18px,3vw,34px) 16px; container-type: inline-size; scroll-margin-top: 12px; }
-.enhanced.connections .notes article { margin: 24px 0 0; }
+@media (max-width: 1023px) { .enhanced.connections .notes article { margin: 16px 0 0; } }
 .connections .record > small { display: block; font: .72rem/1.8 'Noto Serif JP', serif; letter-spacing: .08em; color: var(--bordeaux); }
 .connections .record h2 { margin: .2rem 0 .7rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border-strong); font: 500 clamp(1.35rem,2.6vw,1.7rem)/1.6 'Noto Serif JP', serif; color: var(--ink); }
 .connections .record p { font-size: .92rem; line-height: 2; }
@@ -214,17 +216,13 @@ body.connections {
 /* Phones: choose a person or place, then read it and its links top to bottom.
    The full chart stays one tap away. */
 @media (max-width: 699px) {
-  body.connections { padding-top: 10px; font-size: 16px; }
-  .connections .dateline { font-size: .62rem; gap: 8px; }
-  .connections .masthead { padding-top: 8px; }
-  .connections .masthead .kicker, .connections .masthead .brand-sub { display: none; }
-  .connections .brand { margin: 2px 0 0; padding-bottom: 8px; border-bottom: 3px solid var(--ink); }
-  .connections nav:not(.hubs) a { font-size: .85rem; }
-  .connections h1 { margin: 12px 0; gap: 0 .6em; font-size: 1.7rem; }
-  .connections h1 small { font-size: .78rem; letter-spacing: .06em; }
-  .connections .result-bar { min-height: 60px; gap: 10px; }
-  .connections output { font-size: .8rem; letter-spacing: 0; }
-  .connections #mode { min-height: 44px; padding: 0 14px; font-size: .82rem; }
+  .dateline { font-size: .58rem; letter-spacing: 0; }
+  .kicker, .brand-sub span, header nav a { display: none; }
+  header nav { justify-content: space-between; gap: 0; font-size: clamp(.68rem,3vw,.8rem); }
+  .connections main form { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 4px 8px; }
+  .connections main form label:first-child { grid-column: 1/-1; }
+  .connections main form button { grid-column: 1/-1; justify-content: center; }
+  .connections main input { font-size: 1rem; }
 
   .connections.enhanced.list .hubs {
     display: grid;

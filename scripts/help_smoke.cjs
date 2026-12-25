@@ -20,6 +20,7 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
     const panel = page.locator('.reading-help');
     for (const {url} of articles) {
       await page.goto(base + url);
+      assert.equal(await page.locator('header + .reading-help:visible').count(), 1, url);
       const link = panel.locator('a');
       const target = new URL(await link.getAttribute('href'));
       assert.equal(target.origin + target.pathname, 'https://chatgpt.com/');

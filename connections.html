@@ -31,24 +31,40 @@
   <a class="skip-link" href="#reading-start">本文へ移動</a>
   <header>
     <div class="masthead">
-      <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · Est. MMXXVI</span></p>
-      <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Archive</p>
-      <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
-      <p class="brand-sub" lang="en">An Archival Record of Theme Park History &amp; Lore</p>
+      <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · S.E.A. Special Folio</span></p>
+      <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Correlations</p>
+      <h1 class="reading-start" id="reading-start" tabindex="-1"><a href="connections.html" class="brand" lang="en">BGS <em>Connections</em></a></h1>
+      <p class="brand-sub"><span lang="en">An Archival Atlas of Lore · </span>物語をつなぐ、背景設定の相関資料集</p>
     </div>
-    <nav aria-label="誌面の移動">
-      <a href="./#article-grid">記事一覧</a>
-      <a href="archives.html">資料室</a>
-      <a href="connections.html" aria-current="page">相関図</a>
+    <nav aria-label="表示モード">
+      <a href="./">← BGS Chronicles</a>
+      <button data-view="network">ネットワーク図</button>
+      <button data-view="tree">階層図</button>
+      <button data-view="list">資料一覧</button>
+      <button id="guide">凡例・方針</button>
     </nav>
-    <h1 class="reading-start" id="reading-start" tabindex="-1"><span lang="en">Connections</span> <small>S.E.A. をめぐる相関図</small></h1>
+    <dialog aria-labelledby="guide-title">
+      <h2 id="guide-title">凡例・方針</h2>
+      <p>人物や施設を選ぶと、その項目に直接つながる資料と出典を確認できます。階層図は選んだ項目からのつながりを示し、上下関係を表すものではありません。</p>
+      <p>検索条件に合わない項目は図上で薄く表示します。資料一覧では該当する項目だけを表示します。</p>
+      <form method="dialog"><button>閉じる</button></form>
+    </dialog>
   </header>
   <main>
+    <form hidden role="search" aria-label="S.E.A. をめぐる相関図">
+      <label>キーワード<input type="search" placeholder="人名・施設名・別名" autocomplete="off"></label>
+      <label>パーク<select id="park"><option value="">すべてのパーク</option><option value="tdl">東京ディズニーランド</option><option value="tds">東京ディズニーシー</option><option value="hk">香港ディズニーランド</option><option value="wdw">ウォルト・ディズニー・ワールド</option></select></label>
+      <label>分類<select id="kind"><option value="">すべての分類</option><option value="人物">人物</option><option value="組織">組織</option><option value="施設">施設</option><option value="船舶">船舶</option><option value="出来事">出来事</option><option value="資料・品物">資料・品物</option><option value="動物">動物</option></select></label>
+      <button type="reset">条件をクリア</button>
+    </form>
     <div class="result-bar" hidden>
       <output role="status"></output>
-      <button type="button" id="mode" aria-controls="network directory">一覧で見る</button>
     </div>
 
+<section id="tree" hidden aria-label="階層図">
+  <label>表示する深さ<select><option value="1">1階層</option><option value="2">2階層</option></select></label>
+  <div></div>
+</section>
 <section id="network" hidden aria-label="S.E.A.の相関図">
   <div class="chart">
     <p class="chart-head" lang="en">Relationship Chart</p>
@@ -1136,7 +1152,7 @@
 </article></div>
   </main>
   <footer>
-    <p><a href="./#toc">記事目次へ</a><a href="archives.html">資料室</a><a href="terms/">利用規約</a></p>
+    <p><a href="./#article-grid">記事一覧</a><a href="./#toc">記事目次へ</a><a href="archives.html">資料室</a><a href="terms/">利用規約</a></p>
     <small>&copy; 2026 TERU_LUCE_ · BGS Chronicles · All Rights Reserved</small>
   </footer>
 </body>

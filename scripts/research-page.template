@@ -37,8 +37,7 @@
       <button type="reset">条件をクリア</button>
     </form>
     <div class="result-bar" hidden>
-      <output role="status"></output>
-      $switch
+      <output role="status"></output>$switch
     </div>
 $body
   </main>
