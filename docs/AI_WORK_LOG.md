@@ -2021,3 +2021,6 @@
 - field-notes-data.json の記事キー・章ID・観察項目IDを使って3記事から段階展開。既存記事の本文・写真・番号・URLは維持。ChatGPTへの送信対象は公開記事名・正規URL・概要・章見出し・質問文。チェック状態はブラウザー内だけで管理する。
 - 更新時は記事の最終編集日を確認し、python scripts/build_archive.py で記事、資料、site-meta.json、llms.txt、トップを同期する。New は日本時間の生成日時点で編集後0〜30日、JS有効時は閲覧日にも期限を確認する。JS無効時は次回生成まで静的表示が残る。
 - python scripts/check_site.py と既存のブラウザー検査に生成一致・出典往復・絞り込み・チェックリスト等の検査を追加。公開前の確認はPR参照。マージ・公開は運営者判断。
+
+- 公開記録。運営者承認後、EDITORIAL_STANDARDS.md に折りたたみ式「3分で読むBGS」の例外を追記。実装版のCI全5件の成功と、文書追記後の差分・ローカルサイト検査の成功を確認し、PR #189を main にマージ（9fea1ce）。
+- GitHub Pages は 9fea1ce を配信。[公開ジョブ](https://github.com/teruluce/disney-bgs/actions/runs/51810949164)。公開URLで年表3系統と絞り込み、変遷の記録、出典、3記事の読書補助とチェック保存・解除、JavaScript無効時の閲覧を確認。ChatGPTの出典確認プリセットの質問文、トップ27件の更新日、llms.txt と site-meta.json の配信を確認。
