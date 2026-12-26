@@ -35,6 +35,10 @@ module.exports = async function checkIndexes(page, plain, base) {
     await page.locator('#chg-2026-aquatopia a[href^="timeline"]').click();
     assert.ok(await page.locator('#chg-2026-aquatopia').isVisible());
   }
+  await page.goto(base + 'timeline.html?track=facilities&q=unmatched#fic-1538');
+  assert.ok(await page.locator('#fic-1538').isVisible());
+  assert.equal(new URL(page.url()).hash, '#fic-1538');
+  assert.equal(await page.locator('input[type=search]').inputValue(), '');
   await page.setViewportSize({width:320,height:844});
   for (const name of ['sea','tot','ss-columbia']) {
     await page.goto(base + 'bgs-' + name + '.html');
@@ -54,6 +58,7 @@ module.exports = async function checkIndexes(page, plain, base) {
     await page.locator('#ref-3 a[href="#fn-3"]').click();
     assert.equal(new URL(page.url()).hash, '#fn-3');
     const summary = page.locator('.bgs-tools-wrap > details > summary').last();
+    assert.match(await summary.innerText(), /Field Note/);
     const check = page.locator('.bgs-check-item input').first();
     await summary.click();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
@@ -80,5 +85,11 @@ module.exports = async function checkIndexes(page, plain, base) {
   assert.ok(await plain.locator('#ref-3').isVisible());
   await plain.locator('#ref-3 a[href="#fn-3"]').click();
   assert.equal(new URL(plain.url()).hash, '#fn-3');
+  await plain.goto(base + 'bgs-bb.html');
+  assert.ok(await plain.getByText('読了目安 · 4分', {exact:true}).isVisible());
+  const overview = plain.locator('.article-overview');
+  assert.equal(await overview.locator('p').isVisible(), false);
+  await overview.locator('summary').click();
+  assert.ok(await overview.locator('p').isVisible());
   console.log('PASS chronology: tracks, filters, references, changes, checklists, no JS');
 };

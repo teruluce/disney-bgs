@@ -48,10 +48,14 @@
       return [card, normalize(terms.join(' '))];
     }));
     function updateCards() {
-      const query = normalize(search?.value.trim() || '');
+      const input = search?.value.trim() || '';
+      const query = normalize(input);
+      const words = input.split(/\s+/).map(normalize).filter(Boolean);
       let shown = 0;
       cards.forEach(card => {
-        const match = (activeCategory === 'all' || card.dataset.cat === activeCategory) && cardTerms.get(card).includes(query);
+        const terms = cardTerms.get(card);
+        const match = (activeCategory === 'all' || card.dataset.cat === activeCategory) &&
+          (terms.includes(query) || words.every(word => terms.includes(word)));
         card.style.display = match ? '' : 'none';
         if (match) shown++;
       });

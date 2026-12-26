@@ -6,7 +6,7 @@ import re
 
 from build_archive import ROOT, BASE_URL
 from research_data import PARKS
-from reader_tools import CITATION_SCRIPT, primary_source
+from reader_tools import CITATION_CHECKED, CITATION_SCRIPT, primary_source
 
 TRACKS = {'fictional': '物語内の歴史', 'tdr': '東京ディズニーリゾートの歴史', 'facilities': '施設の開発・変遷'}
 PLACES = {**PARKS, 'dlr': 'カリフォルニア ディズニーランド'}
@@ -86,7 +86,7 @@ def chronology(page, events):
 <div><dt>対応する記述</dt><dd>{e['date']}　{escape(e['title'])}</dd></div>
 <div><dt>掲載記事（二次資料）</dt><dd>BGS Chronicles · <a href="{e['href']}">{e['source']}</a></dd></div>
 {primary_source() if e['record'] == 'tour' else ''}
-<div><dt>記事との照合日</dt><dd>2026年12月26日</dd></div></dl>
+<div><dt>記事との照合日</dt><dd>{CITATION_CHECKED}</dd></div></dl>
 <div class="cite-dialog-footer"><a href="archives.html#book-{e['key']}">記事の参考文献・出典目録</a>
 <a href="#fn-{uid}">本文へ戻る ↑</a></div></li>''')
         if changes:

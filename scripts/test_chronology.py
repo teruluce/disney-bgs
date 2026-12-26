@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 
 from build_archive import ROOT, BASE_URL, CARD
@@ -33,6 +34,12 @@ class IndexTests(unittest.TestCase):
                 for prefix in ('', 'ref-', 'fn-'):
                     self.assertEqual(html.count(f'id="{prefix}{e["id"]}"'), int(included))
                 if included:
+                    uid = e['id']
+                    footnote = re.search(rf'id="fn-{uid}" class="cite-ref" href="#ref-{uid}" aria-label="出典 (\d+)">\[(\d+)\]', html)
+                    self.assertIsNotNone(footnote, uid)
+                    self.assertEqual(footnote[1], footnote[2])
+                    self.assertIn(f'id="ref-{uid}" tabindex="-1" value="{footnote[1]}"', html)
+                    self.assertIn(f'href="#fn-{uid}"', html)
                     self.assertIn(f'href="{e["href"]}"', html)
                     self.assertIn(f'href="archives.html#book-{e["key"]}"', html)
         for track in TRACKS:

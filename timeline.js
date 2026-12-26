@@ -62,6 +62,16 @@
   const target = document.getElementById(location.hash.slice(1).replace(/^(ref|fn)-/, ''));
   const requested = target?.closest('[data-ledger]')?.dataset.ledger || url.searchParams.get('track');
   selectTrack(ledgers.find(el => el.dataset.ledger === requested)?.dataset.ledger || ledgers[0].dataset.ledger, true);
+  // A direct record link takes priority if the URL filters would hide it.
+  if (target?.matches('.tl-item,.chg-item') && target.hidden) {
+    const fragment = location.hash;
+    selectTrack(current);
+    history.replaceState(null, '', location.pathname + location.search + fragment);
+    const destination = document.getElementById(fragment.slice(1));
+    const sources = destination?.closest('.citation-sources');
+    if (sources) sources.open = true;
+    destination?.scrollIntoView();
+  }
   for (const button of buttons) button.onclick = () => selectTrack(button.dataset.track);
   for (const el of all('.tl-filters,.track-switch')) el.hidden = false;
   one('.tl-filters').oninput = () => filter();

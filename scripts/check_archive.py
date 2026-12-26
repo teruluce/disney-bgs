@@ -9,7 +9,7 @@ from seo_audit import PageParser
 ROOT = Path(__file__).resolve().parents[1]
 CARD_MINUTES = re.compile(r'<span class="card-time">\s*([1-9]\d*)\s+min\s*</span>', re.I)
 FILE_STRIP = re.compile(r'<div\b[^>]*\sclass="file-strip"[^>]*>(.*?)</div>', re.S)
-ARTICLE_MINUTES = re.compile(r'<span>\s*Reading\s*·\s*([1-9]\d*)\s+min\s*</span>', re.I)
+ARTICLE_MINUTES = re.compile(r'<span(?: lang="ja")?>\s*(?:Reading|読了目安)\s*·\s*([1-9]\d*)\s*(?:min|分)\s*</span>', re.I)
 
 
 def check_article_title(source, article):
