@@ -6,7 +6,7 @@ then run python scripts/build_archive.py and commit the JSON and changed HTML.
 """
 import argparse
 from reader_tools import WINDOW, dated_card, revision_label, tools as reader_tools, updated
-from html import escape
+from html import escape, unescape
 import json
 from pathlib import Path
 import re
@@ -164,6 +164,18 @@ READING_HELP = """<section class="reading-help" aria-label="記事の理解を�
 """
 
 
+ARTICLE_SOURCES = re.compile(r'<details class="source-note" id="sources">.*?</details>', re.S)
+OVERVIEW = re.compile(r'<details class="article-overview">[^\n]+</details>\n')
+TIMELINE = json.loads((ROOT / 'timeline-data.json').read_text())
+
+
+def format_sources(match):
+    note = match[0]
+    count = len(re.findall(r'<li\b', note))
+    return re.sub(r'<summary>参考資料(?:（\d+件）)?</summary>',
+                  f'<summary>参考資料（{count}件）</summary>', note, count=1)
+
+
 def render_archive_article(source, group, position):
     articles = group['articles']
     url = articles[position]['url']
@@ -185,15 +197,36 @@ def render_archive_article(source, group, position):
             '<span class="pagination-title">記事目次へ</span></a>')
     navigation = '\n  ' + '\n  '.join((links[0], home, links[1])) + '\n'
     key = articles[position]['id'].removesuffix('-card')
-    tools = (f'<nav class="research-links" aria-label="資料を調べる">'
-             f'<a href="archives.html#book-{key}">資料室で出典を調べる</a>'
-             '<a href="connections.html">相関図</a><a href="timeline.html">年表</a><a href="changes.html">変遷</a></nav>\n')
+    source = re.sub(r'<span>Reading · (\d+) min</span>',
+                    r'<span lang="ja">読了目安 · \1分</span>', source, count=1)
+    source = ARTICLE_SOURCES.sub(format_sources, source)
+    related = re.search(r'<nav class="related-records"(?: id="related-records")? aria-label=', source)
+    if related:
+        source = source[:related.start()] + '<nav class="related-records" id="related-records" aria-label=' + source[related.end():]
+    event = next((item for item in TIMELINE if item['chapter'].split('#')[0] == key), None)
+    timeline = (f'timeline.html?track={event["track"]}#{event["id"]}' if event else 'timeline.html')
+    tools = '<nav class="research-links" aria-label="資料を調べる">'
+    if related:
+        tools += '<a href="#related-records">関連記事</a>'
+    if ARTICLE_SOURCES.search(source):
+        tools += f'<a href="archives.html#book-{key}">資料室で出典を調べる</a>'
+    else:
+        tools += f'<a href="archives.html#book-{key}">資料室の書誌</a>'
+    tools += (f'<a href="{timeline}">{"年表の関連記録" if event else "年表"}</a>'
+              '<a href="connections.html">相関図</a><a href="changes.html">変遷の記録</a></nav>\n')
+    aid = reader_tools(key)
+    overview = ''
+    if not aid:
+        description = re.search(r'<meta name="description" content="([^"]+)"', source)[1]
+        overview = ('<details class="article-overview"><summary>記事の概要</summary>'
+                    f'<p>{escape(unescape(description), quote=False)}</p></details>\n')
+    source = OVERVIEW.sub('', source)
     source = re.sub(r'<section class="reading-help"[^>]*>'
                     r'(?:(?!</section>).)*</section>\s*<script src="reading-help.js" defer></script>\n',
                     '', source, flags=re.S)
     source = re.sub(r'<nav class="research-links"[^\n]+\n', '', source)
     source = re.sub(r'<section class="bgs-tools-wrap".*?</section>\n<script src="article-tools.js" defer></script>\n', '', source, flags=re.S)
-    source, count = re.subn(r'</header>\n', lambda m: m[0] + READING_HELP + reader_tools(key), source)
+    source, count = re.subn(r'</header>\n', lambda m: m[0] + READING_HELP + overview + aid, source)
     if count != 1:
         raise ValueError(f'{url}: expected exactly one article header')
     source, count = PAGINATION.subn(lambda match: tools + match[1] + navigation + match[2], source)

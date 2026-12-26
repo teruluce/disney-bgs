@@ -82,7 +82,7 @@ body.reading-page p.last-edited > span[lang="en"] time {
 .reading-tomorrowland .foot a:hover { color: #285d75; }
 
 /* An optional reader tool outside the authored article and its layout. */
-.reading-help {
+.reading-help, .article-overview {
   position: relative;
   max-width: 38rem;
   margin: .35rem auto;
@@ -128,7 +128,23 @@ body.reading-page p.last-edited > span[lang="en"] time {
   padding: 0 1em;
 }
 .reading-help :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-@media print { .reading-help { display: none; } }
+.article-overview summary {
+  display: list-item;
+  width: fit-content;
+  margin-inline: auto;
+  min-height: 44px;
+  line-height: 44px;
+  color: #6b1e2a;
+  cursor: pointer;
+}
+.article-overview summary:focus-visible { outline: 2px solid currentColor; }
+.article-overview p { margin: 0 0 .65rem; text-align: start; font: inherit; color: inherit; }
+.field-note-label {
+  font-family: var(--f-type, 'Courier New', monospace);
+  color: #73583e;
+  margin-inline-end: .4em;
+}
+@media print { .reading-help, .article-overview { display: none; } }
 .research-links {
   position: relative;
   display: flex;
@@ -478,4 +494,5 @@ dialog.cite-dialog::backdrop {
   outline-offset: 2px;
 }
 .citation-sources li[id] { scroll-margin-top: 24px; }
+.citation-sources ol > li::marker { content: "[" counter(list-item) "]"; }
 .cite-dialog a { color:#6b1e2a; text-decoration:underline; }
