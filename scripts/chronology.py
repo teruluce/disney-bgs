@@ -6,7 +6,7 @@ import re
 
 from build_archive import ROOT, BASE_URL
 from research_data import PARKS
-from reader_tools import CITATION_DIALOG, primary_source
+from reader_tools import CITATION_SCRIPT, primary_source
 
 TRACKS = {'fictional': '物語内の歴史', 'tdr': '東京ディズニーリゾートの歴史', 'facilities': '施設の開発・変遷'}
 PLACES = {**PARKS, 'dlr': 'カリフォルニア ディズニーランド'}
@@ -82,7 +82,7 @@ def chronology(page, events):
             uid = e['id']
             number = len(notes) + 1
             rows.append((e['era'], entry(e, number, changes)))
-            notes.append(f'''<li id="ref-{uid}" value="{number}"><dl class="cite-dl">
+            notes.append(f'''<li id="ref-{uid}" tabindex="-1" value="{number}"><dl class="cite-dl">
 <div><dt>対応する記述</dt><dd>{e['date']}　{escape(e['title'])}</dd></div>
 <div><dt>掲載記事（二次資料）</dt><dd>BGS Chronicles · <a href="{e['href']}">{e['source']}</a></dd></div>
 {primary_source() if e['record'] == 'tour' else ''}
@@ -104,8 +104,8 @@ def chronology(page, events):
 <div class="tl-filter-actions"><output role="status"></output><button class="tl-reset-btn">条件をクリア</button></div></section>
 <ul class="era-jumps" aria-label="時代へ移動"></ul>
 {''.join(ledgers)}
-<section class="references"><h2>参考文献・出典</h2><ol class="ref-ledger">{''.join(notes)}</ol></section>
-{CITATION_DIALOG}</div>'''
+<details class="references citation-sources"><summary>参考文献・出典</summary><ol class="ref-ledger">{''.join(notes)}</ol></details>
+{CITATION_SCRIPT}</div>'''
 
 
 def catalogue(articles):

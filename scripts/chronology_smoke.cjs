@@ -1,6 +1,18 @@
 const assert = require('node:assert/strict');
 const events = require('../timeline-data.json');
 
+async function checkCitation(page, link) {
+  const sources = page.locator('.citation-sources');
+  assert.equal(await sources.getAttribute('open'), null);
+  const target = await link.getAttribute('href');
+  const origin = await link.getAttribute('id');
+  await link.press('Enter');
+  assert.equal(new URL(page.url()).hash, target);
+  assert.ok(await page.locator(target).isVisible());
+  await page.locator(target + ' a[href="#' + origin + '"]').click();
+  assert.equal(new URL(page.url()).hash, '#' + origin);
+}
+
 module.exports = async function checkIndexes(page, plain, base) {
   for (const width of [320, 390, 768, 1366]) {
     await page.setViewportSize({width,height:844});
@@ -14,11 +26,10 @@ module.exports = async function checkIndexes(page, plain, base) {
     }
     await page.fill('input[type=search]', 'ザンベジ');
     assert.equal(await page.locator('.tl-item:visible').count(), 1);
-    await page.locator('.cite-ref:visible').click();
-    assert.ok(await page.locator('dialog').isVisible());
-    await page.keyboard.press('Escape');
+    await checkCitation(page, page.locator('.cite-ref:visible'));
     await page.goto(base + 'changes.html?status=scheduled');
     assert.equal(await page.locator('.chg-item:visible').count(),events.filter(e=>e.status==='scheduled').length);
+    await checkCitation(page, page.locator('.chg-item:visible .cite-ref').first());
     await page.locator('.tl-reset-btn').click();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
     await page.locator('#chg-2026-aquatopia a[href^="timeline"]').click();
@@ -29,6 +40,12 @@ module.exports = async function checkIndexes(page, plain, base) {
     await page.goto(base + 'bgs-' + name + '.html');
     await page.locator('.bgs-tools-wrap > details > summary').first().click();
     const sources = page.locator('.bgs-tool-body details');
+    for (let n = 1; n <= 3; n++) {
+      const point = await page.locator('#fn-' + n).evaluate(el => el.parentElement.firstChild.textContent);
+      assert.equal(await page.locator('#ref-' + n + ' dd').first().textContent(), point);
+    }
+    if (name === 'tot') assert.equal(await sources.locator('#ref-3 a[href="#prologue"]').count(), 1);
+    if (name === 'ss-columbia') assert.equal(await sources.locator('#ref-3 a[href="#liners"]').count(), 1);
     assert.equal(await sources.getAttribute('open'), null);
     await page.locator('#fn-3').focus();
     await page.keyboard.press('Enter');
@@ -49,8 +66,14 @@ module.exports = async function checkIndexes(page, plain, base) {
   }
   await plain.goto(base + 'timeline.html');
   assert.equal(await plain.locator('.tl-item:visible').count(),events.length);
+  assert.equal(await plain.locator('.ref-ledger').isVisible(), false);
+  await plain.locator('.citation-sources > summary').click();
+  assert.equal(await plain.locator('.ref-ledger > li:visible').count(), events.length);
   await plain.goto(base + 'changes.html');
   assert.equal(await plain.locator('.chg-item:visible').count(),events.filter(e=>e.status).length);
+  assert.equal(await plain.locator('.ref-ledger').isVisible(), false);
+  await plain.locator('.citation-sources > summary').click();
+  assert.equal(await plain.locator('.ref-ledger > li:visible').count(), events.filter(e=>e.status).length);
   await plain.goto(base + 'bgs-sea.html');
   await plain.locator('.bgs-tool-box summary').first().click();
   await plain.locator('.bgs-tool-body details summary').click();
