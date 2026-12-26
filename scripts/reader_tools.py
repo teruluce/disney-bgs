@@ -45,8 +45,7 @@ def revision_label(html):
                   label, html, flags=re.S)
 
 
-CITATION_DIALOG = """<dialog class="cite-dialog" aria-label="出典"><div class="cite-dialog-head"><span>出典</span><form method="dialog"><button class="cite-dialog-close">閉じる</button></form></div><div class="cite-dialog-body"></div></dialog>
-<script src="citations.js" defer></script>"""
+CITATION_SCRIPT = '<script src="citations.js" defer></script>'
 
 
 def primary_source():
@@ -63,8 +62,15 @@ def tools(key):
     for n, (anchor, text) in enumerate(note['points'], 1):
         points.append(f'<li>{escape(text)}<a class="cite-ref" id="fn-{n}" href="#ref-{n}" aria-label="出典 {n}">[{n}]</a></li>')
         official = primary_source() if key == 'tot' and anchor == 'conflict' else ''
-        notes.append(f'<li id="ref-{n}" tabindex="-1"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text.split("。")[0])}。</dd></div>'
-                     f'<div><dt>掲載記事（二次資料）</dt><dd><a href="#{anchor}">BGS Chronicles · 該当章へ</a>（2026年12月26日照合）</dd></div>'
+        article_links = f'<a href="#{anchor}">BGS Chronicles · 該当章へ</a>'
+        if key == 'tot' and anchor == 'conflict':
+            article_links = ('<a href="#prologue">1912年の見学開始</a>・'
+                             '<a href="#conflict">見学用エレベーターと公園のベンチ</a>')
+        if key == 'ss-columbia' and anchor == 'design':
+            article_links = ('<a href="#design">船名と金色の線</a>・'
+                             '<a href="#liners">三本の煙突</a>')
+        notes.append(f'<li id="ref-{n}" tabindex="-1"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text)}</dd></div>'
+                     f'<div><dt>掲載記事（二次資料）</dt><dd>{article_links}（2026年12月26日照合）</dd></div>'
                      f'{official}</dl><div class="cite-dialog-footer"><a href="archives.html#book-{key}">資料室</a>'
                      f'<a href="#fn-{n}">要点へ戻る ↑</a></div></li>')
     checks = ''.join(f'<li class="bgs-check-item"><label><input type="checkbox" value="{uid}"><span>'
@@ -74,13 +80,14 @@ def tools(key):
     return f"""<section class="bgs-tools-wrap" aria-label="記事の要点と現地発見">
   <details class="bgs-tool-box"><summary>3分で読むBGS</summary>
     <div class="bgs-tool-body"><p class="bgs-tool-era">{note['era']}</p><ul>{''.join(points)}</ul>
-    <details><summary>要点の出典</summary><ol>{''.join(notes)}</ol></details>
+    <details class="citation-sources"><summary>要点の出典</summary><ol>{''.join(notes)}</ol></details>
     <div class="bgs-tool-links"><a href="timeline.html?track=fictional">年表</a><a href="connections.html#{note['record']}">相関図</a><a href="archives.html#book-{key}">参考文献</a></div></div>
   </details>
   <details class="bgs-tool-box"><summary>現地発見チェックリスト<span class="bgs-tool-badge" aria-live="polite"></span></summary>
     <div class="bgs-tool-body"><ul class="bgs-check-list">{checks}</ul>
     <div class="bgs-check-foot" hidden><span>このブラウザーに保存します。</span><button class="bgs-check-reset" type="button">チェックをすべて解除</button></div></div>
   </details>
+{CITATION_SCRIPT}
 </section>
 <script src="article-tools.js" defer></script>
 """

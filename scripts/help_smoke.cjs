@@ -34,6 +34,11 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
       assert.ok(prompt.includes('記事タイトル：' + title + '\n記事URL：' + canonical + '\n'), url);
       assert.ok(prompt.endsWith('記事を取得できない場合は、推測で補わないでください。'));
       assert.ok(prompt.includes("記事概要・章見出し："));
+      const expectedChapters = await page.locator('main h2:not(.record-label)').allTextContents();
+      assert.ok(expectedChapters.length, url);
+      const headingLine = prompt.split('記事概要・章見出し：\n')[1].split('\n')[1];
+      assert.equal(headingLine, expectedChapters.map(s => s.replace(/\s+/g, ' ').trim()).join(' ／ '), url);
+      if (url === 'bgs-ss-columbia.html') assert.equal(expectedChapters.length, 9);
       assert.equal(await panel.locator(".rh-preset-btn").count(), 4);
       const summary = panel.locator('summary');
       for (const width of [320,390,768,1440]) {

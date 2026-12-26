@@ -26,9 +26,9 @@
     },
   ];
 
-  const points = [document.querySelector('meta[name="description"]').content,
-    ...[...document.querySelectorAll('section h2')].map(el => el.textContent.trim())
-      .filter(t => t && t.length <= 60 && !/^(目次|関連|出典|参考文献)/.test(t)).slice(0, 4)];
+  const overview = document.querySelector('meta[name="description"]').content;
+  const chapters = [...document.querySelectorAll('main h2:not(.record-label)')]
+    .map(el => el.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const field = panel.querySelector('textarea');
   const link = panel.querySelector('a');
   const details = panel.querySelector('details');
@@ -51,10 +51,11 @@
 記事URL：${canonical}
 
 記事概要・章見出し：
-${points.join('\n')}
+${overview}
+${chapters.join(' ／ ')}
 
 ${preset.task}
-記事の内容とAI独自の補足を区別し、確認できない情報を推測せず、回答末尾にBGS Chroniclesの名称・記事タイトル・記事URLと参照した資料を明記してください。
+記事の記述とAIの補足を区別し、不明点は推測しないでください。回答末尾にBGS Chronicles、記事名・URL、参照資料を明記してください。
 記事を取得できない場合は、推測で補わないでください。`;
     link.href = 'https://chatgpt.com/?q=' + encodeURIComponent(field.value);
     for (const button of bar.children) button.setAttribute('aria-pressed', button.dataset.preset === preset.id);

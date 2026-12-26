@@ -1,4 +1,4 @@
-// Filter the published HTML. The same bibliography works without dialog support.
+// Filter the published HTML. The bibliography stays available without JavaScript.
 (() => {
   const all = selector => [...document.querySelectorAll(selector)];
   const one = selector => document.querySelector(selector);

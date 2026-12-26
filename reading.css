@@ -467,6 +467,15 @@ dialog.cite-dialog::backdrop {
 .bgs-tools-wrap { --tl-muted:#73583e; --tl-border:rgba(60,40,15,.22); --tl-border-strong:rgba(60,40,15,.48); }
 .bgs-tools-wrap .cite-ref { vertical-align:super; font-size:max(11px, .8em); padding:0 .3em; color:#73583e; }
 .bgs-tools-wrap :is(.cite-ref, li[id]):is(:target, :focus-visible) { outline:1px solid; outline-offset:2px; }
-.bgs-tools-wrap li[id] { scroll-margin-top: 24px; }
-.bgs-tool-body summary { color:#6b1e2a; cursor:pointer; }
+.citation-sources > summary {
+  color: #6b1e2a;
+  cursor: pointer;
+  min-height: 44px;
+  line-height: 44px;
+}
+.citation-sources > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.citation-sources li[id] { scroll-margin-top: 24px; }
 .cite-dialog a { color:#6b1e2a; text-decoration:underline; }
