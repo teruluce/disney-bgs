@@ -1,0 +1,510 @@
+/* BGS Chronicles — newspaper index layout */
+
+/* Shared subtle footer links (desktop + mobile) */
+html.home-index .intro-short,
+html.home-index .footer-profile {
+  display: none;
+}
+
+/* Subtle "Revised" tag styling */
+html.home-index .card-updated {
+  font-family: var(--f-type);
+  font-size: 0.64rem;
+  letter-spacing: 0.03em;
+  color: #694d35;
+}
+html.home-index .badge-new {
+  top: 7px;
+  right: 9px;
+  background: transparent;
+  color: var(--bordeaux);
+  border: 1px solid rgba(107, 30, 42, 0.45);
+  font-family: var(--f-type);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 1px 5px;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+/* Recently revised (max 3 quiet editorial text links) */
+html.home-index .recent-revisions {
+  margin: 12px 0 0;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border);
+  background: rgba(245, 237, 216, 0.42);
+}
+html.home-index .recent-revisions-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 10px;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--f-type);
+  font-size: 0.69rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+}
+html.home-index .recent-revisions-details summary::-webkit-details-marker {
+  display: none;
+}
+html.home-index .recent-revisions-details summary:focus-visible {
+  outline: 2px solid var(--bordeaux);
+  outline-offset: -2px;
+}
+html.home-index .recent-revisions-kicker {
+  color: var(--bordeaux);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+html.home-index .recent-revisions-summary-meta {
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+html.home-index .recent-revisions-chevron::after {
+  content: '';
+  display: inline-block;
+  width: 0.42em;
+  height: 0.42em;
+  border: solid var(--bordeaux);
+  border-width: 0 1.25px 1.25px 0;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+html.home-index .recent-revisions-details[open] .recent-revisions-chevron::after {
+  transform: translateY(0.1em) rotate(225deg);
+}
+html.home-index .recent-revisions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 10px 6px;
+}
+html.home-index .recent-revisions-list li + li {
+  border-top: 1px dotted var(--border);
+}
+html.home-index .recent-revisions-list a {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+  min-height: 44px;
+  padding: 7px 0;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--f-body);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+html.home-index .recent-revisions-list a:hover,
+html.home-index .recent-revisions-list a:focus-visible {
+  color: var(--bordeaux);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+html.home-index .recent-revisions-list a:focus-visible {
+  outline: 2px solid var(--bordeaux);
+  outline-offset: -2px;
+}
+html.home-index .recent-revisions-no {
+  font-family: var(--f-type);
+  font-size: 0.68rem;
+  color: var(--bordeaux);
+  letter-spacing: 0.04em;
+}
+html.home-index .recent-revisions-date {
+  font-family: var(--f-type);
+  font-size: 0.68rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+html.home-index .recent-revisions-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--f-display);
+  font-weight: 700;
+}
+
+/* L01 sunset photo focal point */
+html.home-index #tdlhistory-card .card-img img {
+  object-position: center 54%;
+}
+
+/* ==========================================================================
+   MOBILE & COMPACT VIEWPORTS (<= 767px)
+   Compact cover, navigation and search.
+   ========================================================================== */
+@media (max-width: 767px) {
+  html.home-index .content-box {
+    padding-top: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  html.home-index .masthead {
+    padding-top: 8px;
+    padding-bottom: 4px;
+  }
+  html.home-index .masthead-top-rule {
+    margin-bottom: 5px;
+    padding: 3px 0;
+  }
+  html.home-index .masthead-dateline {
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+  }
+  html.home-index .masthead-kicker {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  html.home-index .masthead-title {
+    font-size: clamp(2rem, 9.8vw, 2.5rem);
+    line-height: 0.94;
+    margin-bottom: 2px;
+  }
+  html.home-index .masthead-subtitle {
+    margin-top: 4px;
+  }
+  html.home-index .subtitle-ja {
+    font-size: 11.5px;
+    line-height: 1.4;
+  }
+  html.home-index .masthead-bottom-rules {
+    margin-top: 7px;
+    gap: 2px;
+  }
+  html.home-index .masthead-bottom-rules span:first-child {
+    height: 2px;
+  }
+  html.home-index .masthead .profile-link {
+    display: none;
+  }
+  html.home-index .footer-profile {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 6px;
+    color: var(--bordeaux);
+    font-family: var(--f-sc);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  html.home-index .home-jumps {
+    margin-top: 2px;
+    gap: 0 11px;
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+  html.home-index .home-jumps a {
+    min-height: 44px;
+    font-size: 11.5px;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+
+  html.home-index .hero-section {
+    margin-top: 6px;
+  }
+  html.home-index .hero-section-label {
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+    padding-left: 6px;
+    border-left-width: 2px;
+  }
+  html.home-index .hero-photo-frame {
+    aspect-ratio: 16 / 5.4;
+    max-height: 112px;
+    box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--border-strong);
+  }
+  html.home-index .hero-photo-frame img {
+    object-position: center 42%;
+  }
+  html.home-index .hero-caption-block {
+    padding: 4px 2px 5px;
+    gap: 2px 8px;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  html.home-index .hero-caption-text {
+    font-size: 0.6rem;
+    line-height: 1.3;
+    white-space: normal;
+    min-width: 0;
+  }
+  html.home-index .hero-photo-credit {
+    display: none;
+  }
+
+  html.home-index .front-page > .rule-deco,
+  html.home-index .front-page > .double-rule,
+  html.home-index .front-page + .rule-deco,
+  html.home-index .recent-revisions + .rule-deco {
+    display: none;
+  }
+  html.home-index .intro-col {
+    padding: 7px 0 6px;
+    max-width: none;
+  }
+  html.home-index .intro-drop-cap-line {
+    display: none;
+  }
+  html.home-index .intro-body {
+    font-size: 12px;
+    line-height: 1.62;
+    text-wrap: normal;
+  }
+  html.home-index .intro-body .ph,
+  html.home-index .intro-body .sbr,
+  html.home-index .intro-body br {
+    display: none;
+  }
+  html.home-index .intro-body .intro-short {
+    display: inline;
+  }
+  html.home-index .intro-body .intro-short br {
+    display: inline;
+  }
+
+  html.home-index .toc-wrap {
+    padding: 0 10px;
+    margin-top: 2px;
+    background: rgba(245, 237, 216, 0.55);
+  }
+  html.home-index #toc-toggle {
+    min-height: 44px;
+    font-size: 0.72rem;
+    letter-spacing: 0.24em;
+  }
+  html.home-index .toc-head {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  html.home-index .toc-wrap:has(#toc-toggle[aria-expanded="true"]) {
+    padding-bottom: 12px;
+  }
+  html.home-index .toc-wrap:has(#toc-toggle[aria-expanded="true"]) .toc-head {
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  html.home-index .controls-bar {
+    margin-top: 8px;
+    margin-bottom: 7px;
+    padding-bottom: 4px;
+    border-bottom-width: 2px;
+    border-bottom-style: double;
+  }
+  html.home-index .controls-heading {
+    font-size: 1.15rem;
+    line-height: 1.2;
+  }
+  html.home-index .filter-row {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 5px;
+    flex-wrap: nowrap;
+    margin-bottom: 7px;
+  }
+  html.home-index .filter-btn {
+    padding: 0 6px;
+    min-height: 44px;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    text-align: center;
+  }
+  html.home-index.js .archive-search {
+    margin: 0 0 3px;
+    gap: 0;
+  }
+  html.home-index .archive-search label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  html.home-index .archive-search input {
+    flex: 1 1 100%;
+    min-height: 44px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--border);
+  }
+  html.home-index .archive-search-status {
+    margin: 0 0 6px;
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  html.home-index .recent-revisions {
+    margin-top: 6px;
+  }
+}
+
+/* ==========================================================================
+   Newspaper Index Horizontal Rows on mobile (< 600px)
+   Left: clean framed photo thumbnail. Right: meta + title + 2-line summary.
+   ========================================================================== */
+@media (max-width: 599px) {
+  html.home-index .card {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: stretch;
+  }
+  html.home-index .card-img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    min-height: 102px;
+    border-right: 1px solid var(--border);
+  }
+  html.home-index .card-img::before {
+    inset: 3px;
+    border-color: rgba(245, 237, 216, 0.28);
+  }
+  html.home-index .card-img::after {
+    background: none;
+  }
+
+  /* Keep non-photo emblem/typography cards crisp inside narrow left column */
+  html.home-index .sea-crest-box {
+    padding: 8px 6px;
+    margin: 6px;
+  }
+  html.home-index .sea-letters {
+    font-size: 1.05rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 3px;
+  }
+  html.home-index .sea-motto {
+    font-size: 0.44rem;
+    line-height: 1.35;
+    letter-spacing: 0.04em;
+  }
+  html.home-index .stories-typography {
+    padding: 8px 6px;
+  }
+  html.home-index .stories-typography .stories-kicker {
+    font-size: 0.46rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 5px;
+  }
+  html.home-index .stories-typography .stories-title {
+    font-size: 0.92rem;
+    line-height: 1.1;
+  }
+  html.home-index .stories-typography .stories-number {
+    font-size: 0.46rem;
+    margin-top: 6px;
+    padding-top: 5px;
+  }
+
+  /* Keep quiet "Revised" tag in right column top-right, never over thumbnail */
+  html.home-index .badge-new {
+    top: 7px;
+    right: 8px;
+    padding: 1px 5px;
+    font-size: 0.56rem;
+    background: var(--paper);
+  }
+  html.home-index .card:has(.badge-new) .card-meta-row {
+    padding-right: 60px;
+  }
+
+  html.home-index .card-body {
+    min-width: 0;
+    padding: 8px 10px 9px;
+    justify-content: center;
+  }
+  html.home-index .card-meta-row {
+    margin-bottom: 3px;
+    row-gap: 1px;
+    column-gap: 6px;
+    justify-content: flex-start;
+  }
+  html.home-index .card-cat {
+    font-size: 10px;
+    line-height: 1.25;
+    letter-spacing: 0.03em;
+  }
+  html.home-index .card-updated {
+    font-size: 10px;
+    line-height: 1.25;
+  }
+  html.home-index .card-time {
+    display: none;
+  }
+  html.home-index .card-title {
+    font-size: 0.96rem;
+    line-height: 1.22;
+    margin-bottom: 4px;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  html.home-index .card-desc {
+    font-size: 11.5px;
+    line-height: 1.48;
+    margin-bottom: 0;
+    -webkit-line-clamp: 2;
+    flex: 0 0 auto;
+  }
+  html.home-index .card-cta {
+    display: none;
+  }
+}
+
+/* Ultra-narrow screens (<= 359px, e.g. 320px) */
+@media (max-width: 359px) {
+  html.home-index .site-wrap {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+  html.home-index .content-box {
+    padding-left: 9px;
+    padding-right: 9px;
+  }
+  html.home-index .home-jumps {
+    gap: 0 7px;
+  }
+  html.home-index .home-jumps a {
+    font-size: 10.5px;
+  }
+  html.home-index .filter-row {
+    gap: 3px;
+  }
+  html.home-index .filter-btn {
+    padding: 0 4px;
+    font-size: 10px;
+    letter-spacing: 0.01em;
+  }
+  html.home-index .card {
+    grid-template-columns: 94px minmax(0, 1fr);
+  }
+  html.home-index .card-body {
+    padding: 7px 8px;
+  }
+  html.home-index .card-title {
+    font-size: 0.9rem;
+  }
+  html.home-index .card-desc {
+    font-size: 11px;
+  }
+}
