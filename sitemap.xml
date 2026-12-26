@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teruluce.github.io/disney-bgs/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-spatial-epic.html</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-tot.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-sindbad.html</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-genesis.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-sm.html</loc>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-tl.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-smallworld.html</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-tdlhistory.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://teruluce.github.io/disney-bgs/bgs-world-of-dreams.html</loc>
@@ -133,6 +133,9 @@
   <url>
     <loc>https://teruluce.github.io/disney-bgs/changes.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://teruluce.github.io/disney-bgs/terms/</loc>
   </url>
 </urlset>
 

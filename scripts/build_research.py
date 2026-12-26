@@ -44,9 +44,16 @@ GRAPH = """
 </section>"""
 
 
+def research_nav(page):
+    links = (('connections', '相関図'), ('timeline', '年表'),
+             ('archives', '資料室'), ('changes', '変遷の記録'))
+    return ''.join(f'<a href="{key}.html"' + (' aria-current="page"' if page == key else '') + f'>{name}</a>'
+                   for key, name in links)
+
+
 def header(page, title, subtitle):
     if page == 'connections':
-        return '''<header>
+        return f'''<header>
     <div class="masthead">
       <p class="dateline" lang="en"><span>Tokyo, Japan · The BGS Archive · S.E.A. Special Folio</span></p>
       <p class="kicker" lang="en">Tokyo Disney Resort — Background Story Correlations</p>
@@ -58,7 +65,7 @@ def header(page, title, subtitle):
       <button data-view="network">ネットワーク図</button>
       <button data-view="tree">階層図</button>
       <button data-view="list">資料一覧</button>
-      <a href="timeline.html">年表</a>
+      {research_nav(page)}
       <button id="guide">凡例・方針</button>
     </nav>
     <dialog aria-labelledby="guide-title">
@@ -71,10 +78,7 @@ def header(page, title, subtitle):
     return f'''<header>
     <nav aria-label="誌面の移動">
       <a href="./" class="brand" lang="en">BGS <em>Chronicles</em></a>
-      <a href="archives.html" aria-current="page">資料室</a>
-      <a href="connections.html">相関図</a>
-      <a href="timeline.html">年表</a>
-      <a href="changes.html">変遷の記録</a>
+      {research_nav(page)}
     </nav>
     <h1 class="reading-start" id="reading-start" tabindex="-1" lang="en">BGS <em>{title}</em></h1>
     <p class="subtitle">{subtitle}</p>
@@ -235,13 +239,11 @@ def pages():
         title = f'{subtitle}｜BGS {brand} — BGS Chronicles'
         schema = {'@context':'https://schema.org', '@type':'CollectionPage', 'name':title,
                   'description':description, 'url':url, 'inLanguage':'ja'}
-        nav = ''.join(f'<a href="{key}.html"' + (' aria-current="page"' if page == key else '') + f'>{name}</a>'
-                      for key, name in [('timeline','年表'), ('changes','変遷の記録'), ('connections','相関図'), ('archives','資料室')])
         masthead = f"""<header><div class="bgs-masthead">
     <p class="bgs-dateline" lang="en"><span>Tokyo, Japan · The BGS Archive</span></p>
     <h1 class="reading-start" id="reading-start" tabindex="-1"><a class="bgs-brand" href="{page}.html" lang="en">BGS <em>{brand}</em></a></h1>
     <p class="bgs-brand-sub">{description}</p></div>
-    <nav class="bgs-nav" aria-label="誌面の移動"><a href="./">← BGS Chronicles</a>{nav}</nav></header>"""
+    <nav class="bgs-nav" aria-label="誌面の移動"><a href="./">← BGS Chronicles</a>{research_nav(page)}</nav></header>"""
         yield ROOT / (page + '.html'), template.substitute(
             extra_font='', header=masthead, footer=FOOTERS['archives'], search='', script='timeline',
             styles='\n  <link rel="stylesheet" href="timeline.css">' + index_style, page='timeline-page',

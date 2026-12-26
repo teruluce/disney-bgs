@@ -28,7 +28,6 @@ SHARE_IMAGES = (("property", "og:image"), ("name", "twitter:image"))
 # These dates predate publishing dateModified consistently. A later edit
 # must synchronize all three fields and remove the corresponding entry.
 LEGACY_ARTICLE_DATES = {
-    "bgs-genesis.html": date(2026, 10, 28),
     "bgs-origins.html": date(2026, 11, 21),
     "bgs-portdiscovery.html": date(2026, 11, 21),
 }
@@ -254,7 +253,7 @@ def validate_home_schema(path, parser, data, errors):
 def main():
     errors = []
     warnings = []
-    pages = sorted(ROOT.glob("*.html"))
+    pages = sorted([*ROOT.glob("*.html"), *ROOT.glob("terms/index.html")])
     checked = 0
     cache = {path.resolve(): inspect_page(path) for path in pages}
     editorial_pages = set()
@@ -270,10 +269,11 @@ def main():
             continue
         checked += 1
         editorial_pages.add(path.resolve())
-        label = path.name
+        label = path.relative_to(ROOT).as_posix()
         title = "".join(parser.title).strip()
         description = parser.meta.get(("name", "description"), "")
-        expected = BASE_URL if path.name == "index.html" else BASE_URL + path.name
+        canonical_path = label.removesuffix("index.html") if path.name == "index.html" else label
+        expected = BASE_URL + canonical_path
 
         if not title:
             errors.append(f"{label}: missing <title>")
@@ -329,7 +329,8 @@ def main():
                 if parsed.path == prefix or parsed.path == prefix + "/":
                     target = ROOT / "index.html"
                 elif parsed.path.startswith(prefix + "/"):
-                    target = ROOT / parsed.path[len(prefix) + 1:]
+                    relative = parsed.path[len(prefix) + 1:]
+                    target = ROOT / (relative + "index.html" if relative.endswith("/") else relative)
                 else:
                     errors.append(f"sitemap.xml: URL is outside the site path: {url}")
                     continue
