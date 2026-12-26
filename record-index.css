@@ -1,0 +1,554 @@
+/* BGS Chronicles — newspaper index layout for archives, connections, timeline and changes */
+
+/* --------------------------------------------------------------------------
+   1. Archives (archives.html) — Bring Masthead & Double-Rule Index into alignment
+   -------------------------------------------------------------------------- */
+body.archives {
+  background: var(--paper);
+}
+body.archives header {
+  display: flex;
+  flex-direction: column;
+  border-top: 0;
+  padding-top: 0;
+  text-align: center;
+}
+body.archives header h1 {
+  order: 1;
+  border-top: 4px double var(--ink);
+  margin: 0;
+  padding: 0.22em 0 0.05em;
+  font: 900 clamp(1.9rem, 5vw, 2.9rem)/1.08 var(--display);
+  letter-spacing: -0.01em;
+}
+body.archives header .subtitle {
+  order: 2;
+  margin: 0.15em 0 0;
+  padding-bottom: 10px;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  border-bottom: 4px double var(--ink);
+}
+body.archives header .subtitle::before,
+body.archives header .subtitle::after {
+  width: 2.5rem;
+}
+body.archives header nav {
+  order: 3;
+  justify-content: center;
+  gap: 2px clamp(8px, 2vw, 22px);
+  padding: 2px 0;
+  border-top: 0;
+  border-bottom: 4px double var(--ink);
+  font-size: 0.82rem;
+}
+body.archives header nav .brand {
+  margin-right: 0;
+  font: 900 1.05rem var(--display);
+  color: var(--ink);
+}
+body.archives main {
+  border-top: 0;
+  padding-top: 10px;
+}
+
+/* Typewriter / mono tags across Index & Bibliography on Archives */
+body.archives .entry > summary span,
+body.archives .entry > a span,
+body.archives .book summary b {
+  font-family: var(--type);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--bordeaux);
+  min-width: 4.8em;
+}
+body.archives .book summary b {
+  min-width: 2.8em;
+  margin-right: 0.4em;
+  font-weight: 400;
+}
+body.archives .book summary small {
+  font-family: var(--type);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+}
+
+/* --------------------------------------------------------------------------
+   2. Shared Newspaper Ledger Polish (Archives / Connections / Timeline / Changes)
+   -------------------------------------------------------------------------- */
+body:is(.archives, .connections, .timeline-page) h2,
+body:is(.archives, .connections, .timeline-page) .collection h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 0.35rem;
+}
+body:is(.archives, .connections, .timeline-page) h2 small {
+  font-family: var(--type);
+  font-style: normal;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bordeaux);
+}
+
+/* Subtle monospace date / file-no alignment in Timeline & Changes */
+body.timeline-page .tl-date,
+body.timeline-page .chg-date {
+  font-family: var(--type);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+
+/* --------------------------------------------------------------------------
+   3. Mobile & Compact Viewports (<= 767px) — Newspaper Index Density
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  body:is(.archives, .connections, .timeline-page) {
+    padding: 8px 12px 28px;
+  }
+
+  /* ---- Compact Masthead ---- */
+  body.archives header h1,
+  body.connections header .brand,
+  body.timeline-page .bgs-brand {
+    font-size: clamp(1.75rem, 8.6vw, 2.35rem);
+    line-height: 1.02;
+  }
+  body.timeline-page .bgs-dateline,
+  body.connections .dateline {
+    font-size: 0.6rem;
+    letter-spacing: 0.05em;
+  }
+  body.connections .masthead .kicker {
+    display: block;
+    margin-top: 3px;
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  body.connections .brand-sub,
+  body.timeline-page .bgs-brand-sub,
+  body.archives header .subtitle {
+    padding: 3px 0 6px;
+    font-size: 0.72rem;
+    line-height: 1.45;
+  }
+  body.connections .brand-sub span {
+    display: none;
+  }
+
+  /* ---- Single-row Navigation (Archives / Timeline / Changes) ---- */
+  body:is(.archives, .timeline-page) header nav,
+  body.timeline-page .bgs-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 0 9px;
+    padding: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  body:is(.archives, .timeline-page) header nav::-webkit-scrollbar {
+    display: none;
+  }
+  body:is(.archives, .timeline-page) header nav a,
+  body.timeline-page .bgs-nav a {
+    min-height: 38px;
+    padding: 0 2px;
+    font-size: 11.5px;
+    white-space: nowrap;
+    flex: 0 0 auto;
+  }
+  body.archives header nav .brand {
+    font-size: 0.9rem;
+  }
+
+  /* ---- Connections Navigation: Restore Home/Timeline links + 3-col View Tabs ---- */
+  body.connections header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0;
+    padding-top: 2px;
+  }
+  body.connections header nav a,
+  body.connections header nav #guide {
+    display: inline-flex;
+    order: 1;
+    min-height: 38px;
+    padding: 0 10px;
+    font-family: var(--type);
+    font-size: 11.5px;
+    color: var(--bordeaux);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  body.connections header nav button[data-view] {
+    order: 2;
+    flex: 1 1 33.333%;
+    justify-content: center;
+    min-height: 40px;
+    margin-top: 2px;
+    padding: 4px 4px;
+    font-size: 12px;
+    border: 1px solid rgba(60, 40, 15, 0.45);
+    background: rgba(237, 224, 196, 0.45);
+    color: var(--ink);
+  }
+  body.connections header nav button[data-view] + button[data-view] {
+    border-left: 0;
+  }
+  body.connections header nav button[data-view][aria-current] {
+    background: var(--bordeaux);
+    color: var(--paper);
+    border-color: var(--bordeaux);
+    box-shadow: none;
+    font-weight: 600;
+  }
+
+  /* ---- Compact Search & Filter Bar (Archives & Connections) ---- */
+  body:is(.archives, .connections) main form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 0 9px;
+  }
+  body.connections main form {
+    padding: 8px 8px 9px;
+  }
+  body:is(.archives, .connections) main form label {
+    font-size: 0;
+    min-width: 0;
+  }
+  body:is(.archives, .connections) main form label:first-child {
+    grid-column: 1 / -1;
+  }
+  body:is(.archives, .connections) main form :is(input, select) {
+    height: 38px;
+    margin-top: 0;
+    padding: 0 8px;
+    font-size: 13px;
+    background: #faf4e6;
+    border: 1px solid rgba(60, 40, 15, 0.45);
+  }
+  body:is(.archives, .connections) main form select {
+    padding: 0 2px 0 6px;
+    font-size: 12.5px;
+  }
+  body:is(.archives, .connections) main form button[type="reset"] {
+    grid-column: auto;
+    min-height: 38px;
+    padding: 0 7px;
+    font-size: 11px;
+    white-space: nowrap;
+    border: 1px solid rgba(60, 40, 15, 0.35);
+    text-decoration: none;
+    background: rgba(251, 245, 230, 0.7);
+  }
+  body:is(.archives, .connections) .result-bar {
+    min-height: 34px;
+    font-size: 11.5px;
+    gap: 8px;
+  }
+  body:is(.archives, .connections) .result-bar a,
+  body:is(.archives, .connections) .result-bar output {
+    min-height: 34px;
+    font-size: 11.5px;
+  }
+
+  /* ---- Compact Newspaper Index Rows (Archives & Connections Directory) ---- */
+  body.archives .collection + .collection {
+    margin-top: 1.35rem;
+  }
+  body:is(.archives, .connections) .collection h2,
+  body.connections #directory h2 {
+    font-size: 1rem;
+    padding: 4px 0 6px;
+  }
+  body.archives .collection > p {
+    margin: 6px 0 8px;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+  body.archives .entry > summary,
+  body.archives .entry > a,
+  body.connections .entry > a {
+    min-height: 44px;
+    padding: 6px 4px;
+    gap: 8px;
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+  body.archives .entry > summary span,
+  body.archives .entry > a span,
+  body.connections .entry > a span {
+    min-width: 4.4em;
+    font-size: 10.5px;
+    font-family: var(--type);
+  }
+  body.archives .book summary {
+    font-size: 0.9rem;
+  }
+  body.archives .book summary b {
+    min-width: 2.5em;
+    font-size: 11px;
+  }
+  body.archives .book summary small {
+    font-size: 10.5px;
+  }
+  body.archives .entry[open] > div {
+    padding: 4px 6px 10px;
+    font-size: 13px;
+    line-height: 1.75;
+  }
+  body.archives .entry .article,
+  body.archives .entry .cross {
+    min-height: 38px;
+    font-size: 12.5px;
+    margin-right: 10px;
+  }
+
+  /* ---- Connections Mobile Polish (Compact Hubs + Ledger Detail Card) ---- */
+  body.connections.enhanced.list .hubs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    margin-bottom: 6px;
+  }
+  body.connections .hubs a {
+    min-height: 36px;
+    padding: 4px 6px;
+    font-size: 12px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  body.connections.enhanced.list .notes {
+    margin-top: 8px;
+  }
+  body.connections .notes article,
+  body.connections.enhanced .notes article {
+    padding: 12px 12px 8px;
+  }
+  body.connections .record h2 {
+    font-size: 1.18rem;
+    margin: 4px 0 6px;
+    padding-bottom: 5px;
+  }
+  body.connections .record p {
+    font-size: 13px;
+    line-height: 1.68;
+  }
+  body.connections .center-on {
+    min-height: 38px;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  body.connections .article,
+  body.connections .cross {
+    min-height: 40px;
+    font-size: 12.5px;
+  }
+  body.connections .links h3 {
+    margin-top: 14px;
+    font-size: 0.85rem;
+  }
+  body.connections article li {
+    padding: 8px 0 4px;
+  }
+  body.connections .neighbor {
+    min-height: 40px;
+    padding: 4px 10px;
+    font-size: 13.5px;
+  }
+  body.connections article li p {
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+  body.connections .back {
+    min-height: 40px;
+    margin: 10px 0 2px;
+    font-size: 12.5px;
+  }
+  body.connections.enhanced.list #directory {
+    margin-top: 14px;
+  }
+
+  /* ---- Timeline & Changes Compact Header, 3-Col Track Tabs & Ledger Rows ---- */
+  body.timeline-page .tl-main {
+    padding-top: 8px;
+  }
+  body.timeline-page .track-switch-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 4px;
+  }
+  body.timeline-page .track-switch-3 button {
+    min-height: 44px;
+    padding: 5px 4px;
+    font-size: 11.5px;
+    line-height: 1.2;
+  }
+  body.timeline-page .track-switch-3 button + button {
+    border-top: 0;
+    border-left: 1px solid var(--tl-border-strong);
+  }
+  body.timeline-page .track-switch-3 button small {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  body.timeline-page .track-banner {
+    margin-top: 6px;
+    padding: 4px 9px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+  body.timeline-page .tl-filters {
+    margin-top: 6px;
+    padding: 8px 9px;
+  }
+  body.timeline-page .tl-search-row input,
+  body.timeline-page .tl-filter-toggle {
+    height: 38px;
+    min-height: 38px;
+    font-size: 13px;
+  }
+  body.timeline-page .tl-filter-actions {
+    margin-top: 4px;
+    font-size: 11.5px;
+  }
+  body.timeline-page .tl-reset-btn {
+    min-height: 32px;
+    font-size: 11.5px;
+  }
+  body.timeline-page .era-jumps {
+    margin: 7px 0 2px;
+    gap: 4px;
+  }
+  body.timeline-page .era-jumps a {
+    min-height: 32px;
+    padding: 0 8px;
+    font-size: 11.5px;
+  }
+  body.timeline-page .era-section {
+    margin-top: 14px;
+  }
+  body.timeline-page .era-head {
+    padding-bottom: 4px;
+  }
+  body.timeline-page .era-head h3 {
+    font-size: 0.98rem;
+  }
+  body.timeline-page .tl-list {
+    padding-left: 18px;
+  }
+  body.timeline-page .tl-list::before {
+    left: 4px;
+  }
+  body.timeline-page .tl-item {
+    padding: 10px 0 9px;
+  }
+  body.timeline-page .tl-item::before {
+    left: -17px;
+    top: 17px;
+    width: 6px;
+    height: 6px;
+  }
+  body.timeline-page .tl-meta {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+  body.timeline-page .tl-date {
+    font-size: 12px;
+  }
+  body.timeline-page .tl-info-label {
+    font-size: 11px;
+  }
+  body.timeline-page .tl-title {
+    margin-top: 2px;
+    font-size: 0.94rem;
+    line-height: 1.38;
+  }
+  body.timeline-page .tl-place {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+  body.timeline-page .tl-summary {
+    margin-top: 4px;
+    font-size: 12.5px;
+    line-height: 1.6;
+  }
+  body.timeline-page .tl-links {
+    margin-top: 3px;
+    gap: 0 12px;
+  }
+  body.timeline-page .tl-links a {
+    min-height: 36px;
+    font-size: 11.5px;
+  }
+
+  /* ---- Changes.html Photo Items: Newspaper Index Horizontal Row ---- */
+  body.timeline-page .chg-item {
+    padding: 11px 0;
+    gap: 8px;
+  }
+  body.timeline-page .chg-item.has-photo {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+  }
+  body.timeline-page .chg-photo {
+    padding: 2px;
+  }
+  body.timeline-page .chg-photo img {
+    aspect-ratio: 1 / 1;
+  }
+  body.timeline-page .chg-meta {
+    gap: 4px 8px;
+    margin-bottom: 3px;
+    font-size: 11px;
+  }
+  body.timeline-page .chg-status {
+    padding: 0 5px;
+    font-size: 10.5px;
+  }
+  body.timeline-page .chg-date {
+    font-size: 11.5px;
+  }
+  body.timeline-page .chg-cat {
+    font-size: 11px;
+  }
+  body.timeline-page .chg-title {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+}
+
+/* Ultra-narrow screens (<= 359px, e.g. 320px): prevent overflow cleanly */
+@media (max-width: 359px) {
+  body:is(.archives, .timeline-page) header nav,
+  body.timeline-page .bgs-nav {
+    gap: 0 6px;
+  }
+  body:is(.archives, .timeline-page) header nav a,
+  body.timeline-page .bgs-nav a {
+    font-size: 10.5px;
+  }
+  body.timeline-page .track-switch-3 button {
+    font-size: 10.5px;
+    padding: 4px 2px;
+  }
+  body.timeline-page .track-switch-3 button small {
+    font-size: 8px;
+  }
+  body.timeline-page .chg-item.has-photo {
+    grid-template-columns: 88px minmax(0, 1fr);
+  }
+}

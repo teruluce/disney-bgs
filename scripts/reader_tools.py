@@ -19,13 +19,12 @@ def recent(stamp, today):
     return 0 <= (date.fromisoformat(today) - date.fromisoformat(stamp)).days <= WINDOW
 
 
-def dated_card(card, article, today):
-    stamp = updated(article['url'])
-    card = re.sub(r'      <span class="badge-new">New</span>\n', '', card)
+def dated_card(card, stamp, today):
+    card = re.sub(r'      <span class="badge-new"[^>]*>[^<]*</span>\n', '', card)
     card = re.sub(r'<time class="card-updated".*?</time>', '', card)
     if recent(stamp, today):
-        card = card.replace('>\n', '>\n      <span class="badge-new">New</span>\n', 1)
-    label = f'<time class="card-updated" datetime="{stamp}">更新 {stamp.replace("-", ".")}</time>'
+        card = card.replace('>\n', '>\n      <span class="badge-new" lang="en">Revised</span>\n', 1)
+    label = f'<time class="card-updated" datetime="{stamp}" lang="en">Revised {stamp.replace("-", ".")}</time>'
     return card.replace('<span class="card-time">', label + '<span class="card-time">')
 
 

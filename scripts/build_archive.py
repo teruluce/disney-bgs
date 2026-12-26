@@ -5,7 +5,7 @@ Card prose/media remain authored in index.html. Edit the park, order and basic t
 then run python scripts/build_archive.py and commit the JSON and changed HTML.
 """
 import argparse
-from reader_tools import WINDOW, dated_card, revision_label, tools as reader_tools
+from reader_tools import WINDOW, dated_card, revision_label, tools as reader_tools, updated
 from html import escape
 import json
 from pathlib import Path
@@ -35,6 +35,30 @@ def load_order(path):
     return groups
 
 
+def recent_revisions(records):
+    # Match the index order for records revised on the same day.
+    latest = sorted(records, key=lambda record: (-int(record[0].replace('-', '')), record[1]))[:3]
+    entries = []
+    for stamp, number, article in latest:
+        entries.append(
+            f'      <li><a href="{escape(article["url"])}"><span class="recent-revisions-no">{number}</span>'
+            f'<time class="recent-revisions-date" datetime="{stamp}">{stamp.replace("-", ".")}</time>'
+            f'<span class="recent-revisions-title">{escape(article["tocTitle"])}</span></a></li>')
+    date_label = latest[0][0].replace('-', '.')
+    return '\n'.join([
+        '<section class="recent-revisions" aria-label="最近改訂された記録">',
+        '    <details class="recent-revisions-details">',
+        '      <summary><span class="recent-revisions-kicker" lang="en">Revised</span>'
+        f'<span class="recent-revisions-summary-meta">最近の改訂 {len(latest)}件（最新 {date_label}）</span>'
+        '<span class="recent-revisions-chevron" aria-hidden="true"></span></summary>',
+        '      <ul class="recent-revisions-list">',
+        *entries,
+        '      </ul>',
+        '    </details>',
+        '  </section>',
+    ])
+
+
 def render(source, groups):
     articles = [a for g in groups for a in g['articles']]
     source = re.sub(r'data-new-window="\d+"', f'data-new-window="{WINDOW}"', source)
@@ -45,7 +69,7 @@ def render(source, groups):
         raise ValueError('Archive cards must occur once each and match archive-order.json')
     cards = {m[1]: m[0] for m in matches}
     today = re.search(r'data-archive-date="([0-9-]+)"', source)[1]
-    toc, ordered = [], []
+    toc, ordered, revisions = [], [], []
     for group in groups:
         cls = 'toc-group toc-group-worldwide' if group['category'] == 'history' else 'toc-group'
         toc.append(f'    <div class="{cls}">\n      <span class="toc-group-label">— {escape(group["label"])}</span>\n      <div class="toc-links">')
@@ -67,10 +91,16 @@ def render(source, groups):
                                   lambda m: m[1] + escape(article['tocTitle'], quote=False) + m[2], card)
             if count != 1:
                 raise ValueError(f'{article["url"]}: expected one plain-text card title')
-            ordered.append(dated_card(card, article, today))
+            stamp = updated(article['url'])
+            revisions.append((stamp, number, article))
+            ordered.append(dated_card(card, stamp, today))
             toc.append(f'        <a href="#{article["id"]}"><span class="toc-record-no">{number}</span> <span>{escape(article["tocTitle"])}</span></a>')
         toc.append('      </div>\n    </div>')
     source = source[:matches[0].start()] + '\n\n'.join(ordered) + source[matches[-1].end():]
+    source, count = re.subn(r'<section class="recent-revisions"[^>]*>.*?</section>',
+                            lambda _: recent_revisions(revisions), source, flags=re.S)
+    if count != 1:
+        raise ValueError('Expected one recent revisions section')
     toc_markup = '\n'.join(toc)
     toc_container = re.compile(r'(<div id="toc-groups">\n).*?(^    </div>)', re.S | re.M)
     source, count = toc_container.subn(

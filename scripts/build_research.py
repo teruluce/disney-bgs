@@ -227,6 +227,7 @@ def pages():
     yield ROOT / 'site-meta.json', json.dumps(metadata, ensure_ascii=False, indent=2) + '\n'
     yield ROOT / 'llms.txt', catalogue(articles) + f'\n索引生成日 {checked}\n'
     search = Template(TEMPLATE.with_name('research-search.template').read_text(encoding='utf-8'))
+    index_style = '\n  <link rel="stylesheet" href="record-index.css">'
     for page, brand, subtitle, description in (
         ('timeline', 'Timeline', '年表', '物語の歴史とパークの歴史を分けてたどる年表です。年代や場所から、出来事を描いた記事と参考文献へ。'),
         ('changes', 'Archive of Changes', '変遷の記録', 'パークの施設や演出は、いつ、どのように変わったのでしょう。リニューアルや営業を終えた施設を振り返ります。')):
@@ -243,7 +244,7 @@ def pages():
     <nav class="bgs-nav" aria-label="誌面の移動"><a href="./">← BGS Chronicles</a>{nav}</nav></header>"""
         yield ROOT / (page + '.html'), template.substitute(
             extra_font='', header=masthead, footer=FOOTERS['archives'], search='', script='timeline',
-            styles='\n  <link rel="stylesheet" href="timeline.css">', page='timeline-page',
+            styles='\n  <link rel="stylesheet" href="timeline.css">' + index_style, page='timeline-page',
             title=title, description=description, url=url, base=BASE_URL,
             schema=json.dumps(schema, ensure_ascii=False), body=chronology(page, events))
     for page in ('archives', 'connections'):
@@ -259,7 +260,7 @@ def pages():
         switch = '\n      <a href="#bibliography">出典目録へ ↓</a>' if archive else ''
         html = template.substitute(
             extra_font='', header=header(page, page.title(), subtitle), footer=FOOTERS[page],
-            styles='' if archive else '\n  <link rel="stylesheet" href="connections.css">',
+            styles=('' if archive else '\n  <link rel="stylesheet" href="connections.css">') + index_style,
             page=page, title=title, description=description, url=url, base=BASE_URL,
             schema=json.dumps(schema, ensure_ascii=False), subtitle=subtitle,
             script='research', search=search.substitute(subtitle=subtitle, placeholder='人名・記事名・資料名' if archive else '人名・施設名・別名',

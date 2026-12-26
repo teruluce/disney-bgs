@@ -116,7 +116,10 @@ async function focusPixels(page) {
       assert.equal(layout.overflow, false, `horizontal overflow at ${width}×${height}`);
       assert.equal(layout.dateClipped, false, `dateline clipping at ${width}×${height}`);
       assert.ok(layout.links.every(l => l.h >= 44 && l.overlap === 0));
-      assert.equal(layout.limit, width >= 768 ? '4' : '3');
+      assert.equal(layout.limit, width >= 768 ? '4' : width >= 600 ? '3' : '2');
+      if (width < 768) {
+        assert.ok(Math.abs(layout.photo.x + layout.photo.w / 2 - width / 2) <= 1, 'mobile lead photo must be centered');
+      }
       if (width === 390) assert.ok(layout.photo.bottom <= height, 'mobile photograph must fit the first view');
       measured.set(`${width}x${height}`, layout);
       if ([390,768,1366].includes(width) && [844,1024,768].includes(height)) {
@@ -177,6 +180,10 @@ async function focusPixels(page) {
     await nojs.route('https://fonts.**/*',route=>route.abort());
     await nojs.goto(base);
     await checkArchiveOrder(nojs);
+    const revisions = nojs.locator('.recent-revisions-details');
+    assert.equal(await revisions.getAttribute('open'), null);
+    await revisions.locator('summary').click();
+    assert.equal(await revisions.locator('a:visible').count(), 3);
     await nojs.locator('#toc a[href="#miracosta-card"]').click();
     assert.equal(new URL(nojs.url()).hash,'#miracosta-card');
     assert.equal(await nojs.locator('.card:visible').count(),expectedArchive.length);
