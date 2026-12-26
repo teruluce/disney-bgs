@@ -117,6 +117,9 @@ async function focusPixels(page) {
       assert.equal(layout.dateClipped, false, `dateline clipping at ${width}×${height}`);
       assert.ok(layout.links.every(l => l.h >= 44 && l.overlap === 0));
       assert.equal(layout.limit, width >= 768 ? '4' : width >= 600 ? '3' : '2');
+      if (width < 768) {
+        assert.ok(Math.abs(layout.photo.x + layout.photo.w / 2 - width / 2) <= 1, 'mobile lead photo must be centered');
+      }
       if (width === 390) assert.ok(layout.photo.bottom <= height, 'mobile photograph must fit the first view');
       measured.set(`${width}x${height}`, layout);
       if ([390,768,1366].includes(width) && [844,1024,768].includes(height)) {

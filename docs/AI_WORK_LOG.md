@@ -2043,3 +2043,4 @@
 - 本番 main `4b3fb8d`（PR #192）を基準に、試作 [5854fef](https://github.com/teruluce/disney-bgs-lab/commit/5854fefbfe347edf4a88e662298fb127d2cd557e) と HANDOVER_CODEX.md を照合。B案のトップと資料室・相関図・年表・変遷のCSSを再利用。A案・比較UI・試作依存関係は取り込まず、最近の改訂3件とRevised表示は既存生成処理に組み込んだ。
 - トップのL01は承認済みの既存夕景写真を使用。記事HTML・写真ファイル・URL・FILE NO.・更新日データ・30日判定・出典とChatGPT連携コードは既存のまま。トップの操作領域は既存の44px基準を維持。
 - 静的検査（48件）、生成一致、390/1440pxの画面確認、5ページの320～1440pxの6幅、画像、横はみ出し、JavaScriptなしの改訂欄、検索・絞り込み・資料導線・出典リンク、27記事の質問文とコピーを確認。実機は未確認。[PRとCI](https://github.com/teruluce/disney-bgs/pulls?q=head%3Acodex%2Fintegrate-newspaper-index)。マージ・公開は最終承認待ち。
+- 追加指示により、モバイルのトップ写真枠を左右中央に配置。画像のトリミングとPC配置は維持。既存ホーム検査にモバイルでのセンタリング確認を追加。
