@@ -6,7 +6,8 @@
 
 1. [AI_GOVERNANCE.md](AI_GOVERNANCE.md) — てる AI運営憲章
 2. [EDITORIAL_STANDARDS.md](EDITORIAL_STANDARDS.md) — BGS Chroniclesの編集基準とAI連携ガイド
-3. [docs/AI_WORK_LOG.md](docs/AI_WORK_LOG.md) — 冒頭の運営方針、対象ページに関する記録、直近の引き継ぎ
+3. [docs/AI_HANDOFF.md](docs/AI_HANDOFF.md) — 共通引き継ぎ手順
+4. [docs/AI_WORK_LOG.md](docs/AI_WORK_LOG.md) — 冒頭の運営方針、対象ページに関する記録、直近の引き継ぎ（過去の記録は現行規約ではない）
 
 作業を別のAIに引き継ぐときは、引き継ぎ文にこの必読項目を含めること。必要な文書を取得できない場合は、不足している文書を明示し、該当する編集は着手前に保留する。
 
@@ -29,8 +30,9 @@ ChatGPT、Claude、Codexを含むすべてのAIは、記事の新規追加、ト
 - AIの回答を検証済み事実として扱わず、できなかった作業は正直に報告する。
 - サイト固有の編集方針があれば、憲章と矛盾しない範囲で従う。
 
-## AI間の連携
-ChatGPT: 企画・編集・仕様策定。
-Claude: 重要な変更の独立レビュー。
-Codex: 実装・テスト・PR作成。
-AI同士の自動同期は前提としない。仕様はIssue/PR等で共有する。
+## AI間の連携とBGS固有のルート
+- 通常はChatGPTで企画・仕様を確定し、デザインや大きなUI変更は必要時にAI Studioのミラー `teruluce/disney-bgs-lab` で試作する。ChatGPTで試作を確認し、Codexが本番の最新mainに対して必要部分だけ実装・実証検証・PR作成を行う。
+- 誤字・小修正などはCodexへ直接依頼し、試作や独立レビューを省略できる。重大な変更はClaude等の独立検査を原則とし、記事の出典・根拠が論点ならGemini等の検査も選べる。
+- Sakana AIは外部調査・競合分析・戦略評価を担当し、コード試作はミラーに限定した試験段階とする。本番への書き込み権限を付与しない。
+- 引き継ぎは [docs/AI_HANDOFF.md](docs/AI_HANDOFF.md) に統一。過去ログにあるChatGPT・Claude中心の役割説明は当時の記録であり、現行の役割・承認・検査基準は憲章と本書を優先する。既存のPRを再利用し、同じファイルへの並行変更を避ける。
+- 本番マージ、公開は運営者の明示承認が必要。AI同士の自動同期や外部サービスへの自動送信は前提としない。
