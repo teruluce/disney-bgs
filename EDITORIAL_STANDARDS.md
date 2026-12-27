@@ -1,6 +1,6 @@
 # BGS Chronicles — Editorial & Collaboration Guide
 
-Updated: 2026-11-24
+Updated: 2026-12-27
 
 ## Product identity
 
@@ -66,18 +66,14 @@ Shared styles live in `archive.css` (linked before `mobile.css`). Rolled out on 
 
 - Preserve existing page structure and the established newspaper design unless a change is explicitly intended.
 - Before publishing article photographs, confirm the credit and choose crops that keep relevant signs legible and identifiable bystanders out of the foreground. Remove EXIF and GPS from every published variant, including card and social preview images.
-- Prefer focused, reviewable changes. For larger refactors, create a branch and pull request rather than making a broad unreviewed edit directly on `main`.
+- Prefer focused, reviewable changes. Use a work branch and pull request; do not edit production `main` directly.
 - Check desktop and mobile layouts, article navigation, canonical/OGP metadata, and JavaScript interactions after relevant changes.
 - Do not claim a visual/live deployment check unless it was actually performed. Distinguish source-level verification from browser-level verification in internal reports.
-- Keep this repository as the shared source of truth. Record substantive editorial/design decisions here so both AI assistants can follow the same standards.
+- Keep this repository as the shared source of truth. Record substantive editorial/design decisions here so every assigned AI can follow the same standards.
 
-## Division of work: ChatGPT + Claude
+## AI collaboration and division of work
 
-- Identify each working session explicitly in logs, commits, and PR descriptions; do not use the generic name "ChatGPT" to infer ownership of another session's task. The additional Codex session uses `Codex-BGS-20261027`.
-- There are no fixed roles. Either assistant may edit, research, review, test, merge, and verify the published site, whichever is available and able to finish the work. What matters is avoiding duplicate work and finishing reliably.
-- Before starting, read `docs/AI_WORK_LOG.md` and compare it with the actual state of GitHub (main, branches, PRs). If the log and GitHub disagree, GitHub wins and the log is corrected.
-- Do not overwrite the other assistant's unmerged work. Check existing branches and PRs for the same files before editing, and record what you did, what you verified, and what remains in the work log when you finish.
-- Shared workflow: agree on the intended outcome, make changes in a branch, review the diff, have the other assistant inspect it where useful, merge only after review, and verify the deployed result when possible.
-- Both assistants should read this guide before significant editorial or visual changes. Avoid parallel edits to the same files without coordinating, to reduce conflicts.
-- The user's final direction takes priority over either assistant's stylistic preference.
-
+- Follow [AI_GOVERNANCE.md](AI_GOVERNANCE.md), [AGENTS.md](AGENTS.md) and the shared [AI handoff procedure](docs/AI_HANDOFF.md) for the current roles, risk-based reviews and approval boundaries.
+- ChatGPT plans and defines the scope; AI Studio prototypes where useful; Codex integrates and tests the production changes. Claude or another qualified independent reviewer checks important changes when available. Sakana AI conducts external research and evaluation; do not mistake its assessments for verified source evidence.
+- Use a unique session identifier, confirm the current main/branch and related PRs, avoid concurrent edits to the same files, and record changes and checks in the PR. Preserve the work log's historical entries; the current rules supersede old role descriptions.
+- Preserve approved article text, source requirements and visual identity. The user's final direction takes priority within the governance charter.
