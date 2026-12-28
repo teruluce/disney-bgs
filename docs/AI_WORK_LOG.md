@@ -2051,3 +2051,10 @@
 - 参考資料22件分の欄に点数を表示。資料ごとの記述・分類・リンクは維持。要点・年表・変遷の出典は参照番号と照合日の表示を揃えた。番号・相互リンクの整合と既存資料の連番を確認。
 - 記録のある記事から関連年表の項目へ直接リンク。既存の関連記事欄と資料室への導線を明確にした。年表リンクと条件が衝突した場合は対象記録を表示。トップ検索で空白区切りの複数語に対応。
 - 静的検査48件と生成一致、本文・メタデータなどの差分照合を実施。外部出典の再調査と未確認記事への出典追加は保留。[PRと検証・公開状況](https://github.com/teruluce/disney-bgs/pulls?q=head%3Acodex%2Freader-quality)。
+
+### 2026-12-28 — Claude：Haunted Mansion 外観写真の切り直しと水平補正
+
+- **原因：** CSSではなく、2026-10-15のトリミング済みファイル（`haunted-exterior*.jpg`）で看板の「NIGHTMARE」と門が欠けていた。
+- **対応：** 原本（`23caabe^` の `haunted-exterior.jpg`、1350×1800）を36度回して水平にし、1024×576で切り出した `haunted-exterior-gate*.jpg` を追加。記事の写真とトップのカードを差し替え（カードは中央基準）。顔の分かる来園者は範囲外。本文・SEO・OGP画像・既存画像ファイルは未変更。
+- **検証（実装者の自己検査）：** `check_site.py`・`check_display_images.py` 通過。ローカルのChromiumで390／834／1440pxの前後を目視。Webフォントは取得できず、実機・公開サイト・Safariは未確認。
+- **残り（未対応の候補）：** 原本と比べて欠けが目立つもの：`btm-exterior`（山頂）、`raging-warning`（下の注意書き）、`smallworld-exterior-day`（時計塔の上部）、`bb-dance`（足元と舞台）、`cinderella-castle-reflection`（水面の映り込み）。OGPは旧画像のまま。
