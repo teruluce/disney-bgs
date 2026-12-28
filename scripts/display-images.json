@@ -129,6 +129,16 @@
     "width": 800,
     "quality": 88
   },
+  "haunted-exterior-gate-display-640.jpg": {
+    "source": "haunted-exterior-gate.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "haunted-exterior-gate-display-800.jpg": {
+    "source": "haunted-exterior-gate.jpg",
+    "width": 800,
+    "quality": 88
+  },
   "haunted-exterior-display-640.jpg": {
     "source": "haunted-exterior.jpg",
     "width": 640,
