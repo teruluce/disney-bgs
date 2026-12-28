@@ -2058,3 +2058,9 @@
 - **対応：** 原本（`23caabe^` の `haunted-exterior.jpg`、1350×1800）を36度回して水平にし、1024×576で切り出した `haunted-exterior-gate*.jpg` を追加。記事の写真とトップのカードを差し替え（カードは中央基準）。顔の分かる来園者は範囲外。本文・SEO・OGP画像・既存画像ファイルは未変更。
 - **検証（実装者の自己検査）：** `check_site.py`・`check_display_images.py` 通過。ローカルのChromiumで390／834／1440pxの前後を目視。Webフォントは取得できず、実機・公開サイト・Safariは未確認。
 - **残り（未対応の候補）：** 原本と比べて欠けが目立つもの：`btm-exterior`（山頂）、`raging-warning`（下の注意書き）、`smallworld-exterior-day`（時計塔の上部）、`bb-dance`（足元と舞台）、`cinderella-castle-reflection`（水面の映り込み）。OGPは旧画像のまま。
+
+### 2026-12-28 — Claude：欠けのあった写真5枚の差し替えとOGP更新
+
+- **対応：** `btm-exterior`、`raging-warning`、`smallworld-exterior-day`、`bb-dance`、`cinderella-castle-reflection` の記事内写真を、原本（`23caabe^`）からの縦構図 `*-full.jpg` に差し替え（スモールワールドのみ下端100pxを除外）。枠の幅は最大520px（スモールワールドは表紙枠のまま）。Haunted Mansion のOGP／Twitter／JSON-LD画像を水平版に変更。
+- **未変更：** 本文、既存画像ファイル、トップのカード、`bgs-world-of-dreams.html` の岩山写真、5記事のOGP画像。
+- **検証（自己検査）：** `check_site.py`・`check_display_images.py` 通過。Chromiumで390／834／1440pxを計測し、390・1440pxを目視。実機・公開サイトは未確認。

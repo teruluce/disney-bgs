@@ -738,5 +738,80 @@
     "source": "fantasy-springs-rockwork-waterfall.jpeg",
     "width": 1000,
     "quality": 88
+  },
+  "btm-exterior-full-display-640.jpg": {
+    "source": "btm-exterior-full.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "btm-exterior-full-display-800.jpg": {
+    "source": "btm-exterior-full.jpg",
+    "width": 800,
+    "quality": 88
+  },
+  "btm-exterior-full-display-1200.jpg": {
+    "source": "btm-exterior-full.jpg",
+    "width": 1200,
+    "quality": 88
+  },
+  "raging-warning-full-display-640.jpg": {
+    "source": "raging-warning-full.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "raging-warning-full-display-800.jpg": {
+    "source": "raging-warning-full.jpg",
+    "width": 800,
+    "quality": 88
+  },
+  "raging-warning-full-display-1200.jpg": {
+    "source": "raging-warning-full.jpg",
+    "width": 1200,
+    "quality": 88
+  },
+  "smallworld-exterior-day-full-display-640.jpg": {
+    "source": "smallworld-exterior-day-full.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "smallworld-exterior-day-full-display-800.jpg": {
+    "source": "smallworld-exterior-day-full.jpg",
+    "width": 800,
+    "quality": 88
+  },
+  "smallworld-exterior-day-full-display-1200.jpg": {
+    "source": "smallworld-exterior-day-full.jpg",
+    "width": 1200,
+    "quality": 88
+  },
+  "bb-dance-full-display-640.jpg": {
+    "source": "bb-dance-full.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "bb-dance-full-display-800.jpg": {
+    "source": "bb-dance-full.jpg",
+    "width": 800,
+    "quality": 88
+  },
+  "bb-dance-full-display-1200.jpg": {
+    "source": "bb-dance-full.jpg",
+    "width": 1200,
+    "quality": 88
+  },
+  "cinderella-castle-reflection-full-display-640.jpg": {
+    "source": "cinderella-castle-reflection-full.jpg",
+    "width": 640,
+    "quality": 88
+  },
+  "cinderella-castle-reflection-full-display-800.jpg": {
+    "source": "cinderella-castle-reflection-full.jpg",
+    "width": 800,
+    "quality": 88
+  },
+  "cinderella-castle-reflection-full-display-1200.jpg": {
+    "source": "cinderella-castle-reflection-full.jpg",
+    "width": 1200,
+    "quality": 88
   }
 }
