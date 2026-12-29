@@ -6,10 +6,9 @@ import re
 
 from build_archive import ROOT, BASE_URL
 from research_data import PARKS
-from reader_tools import CITATION_CHECKED, CITATION_SCRIPT, primary_source
+from reader_tools import CITATION_SCRIPT, article_checked, citations, primary_source
 
 TRACKS = {'fictional': '物語内の歴史', 'tdr': '東京ディズニーリゾートの歴史', 'facilities': '施設の開発・変遷'}
-PLACES = {**PARKS, 'dlr': 'カリフォルニア ディズニーランド'}
 STATUS = {'scheduled': '予定', 'updated': '変更済み', 'closed': '終了済み'}
 
 
@@ -20,7 +19,7 @@ def load_events(articles, records):
         key, anchor = e['chapter'].split('#')
         uid = e['id']
         if (uid in seen or not re.fullmatch('[a-z0-9-]+', uid) or e.get('isSample')
-                or anchor not in articles[key]['anchors'] or e['track'] not in TRACKS
+                or e['park'] not in PARKS or anchor not in articles[key]['anchors'] or e['track'] not in TRACKS
                 or e['record'] and e['record'] not in records
                 or 'status' in e and (e['status'] not in STATUS or e['track'] != 'facilities')
                 or e.get('photo') and not (ROOT / e['photo']).is_file()):
@@ -30,7 +29,7 @@ def load_events(articles, records):
         e['era'] = f'{(year-1)//100+1}世紀' if year < 1950 else f'{year//10*10}年代'
         e['type'] = '物語の歴史' if e['track'] == 'fictional' else 'パーク史'
         if 'status' in e:
-            e['type'] = STATUS[e['status']]
+            e['type'] = e['category'] if e['category'] in ('公式発表', '展示記録', '物語の追加') else STATUS[e['status']]
         e['key'] = key
         e['href'] = articles[key]['url'] + '#' + anchor
         e['source'] = escape(articles[key]['tocTitle'])
@@ -39,7 +38,7 @@ def load_events(articles, records):
 
 def entry(e, number, changes):
     uid, track = e['id'], e['track']
-    park, area = PLACES[e['park']], escape(e['area'])
+    park, area = PARKS[e['park']], escape(e['area'])
     attrs = ' '.join(f'data-{k}="{escape(e[k])}"' for k in ('era','park','entity','area','type','status','category') if k in e)
     title = f'{escape(e["title"])}<a id="fn-{uid}" class="cite-ref" href="#ref-{uid}" aria-label="出典 {number}">[{number}]</a>'
     links = f'<a href="{e["href"]}">{e["source"]} →</a>'
@@ -52,7 +51,7 @@ def entry(e, number, changes):
     if changes:
         image = f'<div class="chg-photo"><img src="{e["photo"]}" alt="アクアトピアの乗り場" loading="lazy"></div>' if e.get('photo') else ''
         return f"""<article class="chg-item{' has-photo' if image else ''}" id="{uid}" {attrs}>{image}
-<div class="chg-body"><div class="chg-meta"><span class="chg-status chg-status-{e['status']}">{e['type']}</span>
+<div class="chg-body"><div class="chg-meta"><span class="chg-status chg-status-{e['status']}">{STATUS[e['status']]}</span>
 <span class="chg-date">{e['date']}</span><span class="chg-cat">{park} · {e['category']}</span></div>
 <h3 class="chg-title">{title}</h3>{body}</div></article>"""
     return f"""<li class="tl-item" id="{uid}" data-track="{track}" {attrs}>
@@ -86,7 +85,7 @@ def chronology(page, events):
 <div><dt>対応する記述</dt><dd>{e['date']}　{escape(e['title'])}</dd></div>
 <div><dt>掲載記事（二次資料）</dt><dd>BGS Chronicles · <a href="{e['href']}">{e['source']}</a></dd></div>
 {primary_source() if e['record'] == 'tour' else ''}
-<div><dt>記事との照合日</dt><dd>{CITATION_CHECKED}</dd></div></dl>
+{citations(e.get('sources', []))}<div><dt>記事との照合日</dt><dd>{article_checked(e)}</dd></div></dl>
 <div class="cite-dialog-footer"><a href="archives.html#book-{e['key']}">記事の参考文献・出典目録</a>
 <a href="#fn-{uid}">本文へ戻る ↑</a></div></li>''')
         if changes:

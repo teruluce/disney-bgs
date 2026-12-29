@@ -50,8 +50,44 @@ CITATION_SCRIPT = '<script src="citations.js" defer></script>'
 CITATION_CHECKED = "2026年12月26日"
 
 
+SOURCES = json.loads((ROOT / 'research.json').read_text())['sources']
+
+
+def japanese_date(value):
+    stamp = date.fromisoformat(value)
+    return f'{stamp.year}年{stamp.month}月{stamp.day}日'
+
+
+def article_checked(entry):
+    return japanese_date(entry['articleChecked']) if 'articleChecked' in entry else CITATION_CHECKED
+
+
+def source_detail(key):
+    source = SOURCES[key]
+    label = '二次資料' if source.get('secondary') else '公式資料'
+    stamp = japanese_date(source['checked'])
+    link = f'<a href="{escape(source["url"])}" rel="noreferrer">{escape(source["title"])}</a>'
+    return label, f'{link}（{stamp}参照）'
+
+
+def citations(keys):
+    return ''.join(f'<div><dt>{label}</dt><dd>{link}</dd></div>'
+                   for label, link in map(source_detail, keys))
+
+
+def reference_list(key):
+    note = NOTES.get(key, {})
+    items = []
+    for uid, topic in note.get('references', {}).items():
+        label, link = source_detail(uid)
+        items.append(f'<li>{label} · {link} — {escape(topic)}</li>')
+    for item in note.get('unlinked', []):
+        items.append(f'<li>{escape(item)}</li>')
+    return '\n      '.join(items)
+
+
 def primary_source():
-    source = json.loads((ROOT / 'research.json').read_text())['sources']['tower']
+    source = SOURCES['tower']
     return (f'<div><dt>一次資料 · 見学ツアーの主催者</dt><dd><a href="{source["url"]}">'
             f'{escape(source["title"])}</a>（2026年12月26日参照）</dd></div>')
 
@@ -64,6 +100,7 @@ def tools(key):
     for n, (anchor, text) in enumerate(note['points'], 1):
         points.append(f'<li>{escape(text)}<a class="cite-ref" id="fn-{n}" href="#ref-{n}" aria-label="出典 {n}">[{n}]</a></li>')
         official = primary_source() if key == 'tot' and anchor == 'conflict' else ''
+        official += citations(note.get('citations', {}).get(anchor, []))
         article_links = f'<a href="#{anchor}">BGS Chronicles · 該当章へ</a>'
         if key == 'tot' and anchor == 'conflict':
             article_links = ('<a href="#prologue">1912年の見学開始</a>・'
@@ -73,7 +110,7 @@ def tools(key):
                              '<a href="#liners">三本の煙突</a>')
         notes.append(f'<li id="ref-{n}" tabindex="-1"><dl class="cite-dl"><div><dt>対応する記述</dt><dd>{escape(text)}</dd></div>'
                      f'<div><dt>掲載記事（二次資料）</dt><dd>{article_links}</dd></div>'
-                     f'{official}<div><dt>記事との照合日</dt><dd>{CITATION_CHECKED}</dd></div></dl><div class="cite-dialog-footer"><a href="archives.html#book-{key}">資料室</a>'
+                     f'{official}<div><dt>記事との照合日</dt><dd>{article_checked(note)}</dd></div></dl><div class="cite-dialog-footer"><a href="archives.html#book-{key}">資料室</a>'
                      f'<a href="#fn-{n}">要点へ戻る ↑</a></div></li>')
     checks = ''.join(f'<li class="bgs-check-item"><label><input type="checkbox" value="{uid}"><span>'
                      f'<span class="bgs-check-cat">{cat}</span><span class="bgs-check-title">{title}</span>'

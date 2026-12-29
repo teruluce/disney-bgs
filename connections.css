@@ -85,7 +85,7 @@ dialog form { display: block; text-align: right; }
   .enhanced.connections .notes article { margin: 0; padding: 18px 20px; }
   .enhanced.connections:not(.list) #directory { grid-area: 4 / 1 / auto / -1; }
   .enhanced.connections.list #directory, #tree { max-height: max(540px,63vh); overflow: auto; }
-  .frame { height: max(450px,calc(63vh - 90px)); }
+  .frame { height: max(520px,calc(76vh - 90px)); }
 }
 @media (max-width: 1023px) {
   .enhanced.connections.list main { display: flex; flex-direction: column; }
@@ -119,14 +119,14 @@ dialog form { display: block; text-align: right; }
   overflow: clip;
   cursor: grab;
   touch-action: none;
-  aspect-ratio: 1800 / 1130;
+  aspect-ratio: 1800 / 1570;
   min-height: 440px;
 }
 .frame:active { cursor: grabbing; }
 .plot {
   position: absolute;
   width: max(100%, 970px);
-  aspect-ratio: 1800 / 1130;
+  aspect-ratio: 1800 / 1570;
   left: 50%;
   top: 50%;
   translate: -50% -50%;

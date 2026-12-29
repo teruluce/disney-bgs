@@ -101,6 +101,11 @@ const base = process.env.BGS_TEST_URL || 'http://127.0.0.1:8765/';
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
     }
     await page.goto(base + 'archives.html');
+    for (const park of records.sea.parks) {
+      await page.selectOption('#park', park);
+      assert.ok(await page.locator('#book-sea').isVisible(), park);
+    }
+    await reset.click();
     await query.fill('Laughing Place');
     assert.ok(await page.locator('#book-sea[open]').isVisible());
     await reset.click();
