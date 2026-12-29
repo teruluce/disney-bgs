@@ -55,7 +55,7 @@
   <main>
     <form hidden role="search" aria-label="S.E.A. をめぐる相関図">
       <label>キーワード<input type="search" placeholder="人名・施設名・別名" autocomplete="off"></label>
-      <label>パーク<select id="park"><option value="">すべてのパーク</option><option value="tdl">東京ディズニーランド</option><option value="tds">東京ディズニーシー</option><option value="hk">香港ディズニーランド</option><option value="wdw">ウォルト・ディズニー・ワールド</option></select></label>
+      <label>パーク<select id="park"><option value="">すべてのパーク</option><option value="tdl">東京ディズニーランド</option><option value="tds">東京ディズニーシー</option><option value="dlr">カリフォルニア ディズニーランド・リゾート</option><option value="hk">香港ディズニーランド</option><option value="wdw">ウォルト・ディズニー・ワールド</option></select></label>
       <label>分類<select id="kind"><option value="">すべての分類</option><option value="人物">人物</option><option value="組織">組織</option><option value="施設">施設</option><option value="船舶">船舶</option><option value="出来事">出来事</option><option value="資料・品物">資料・品物</option><option value="動物">動物</option></select></label>
       <button type="reset">条件をクリア</button>
     </form>
@@ -80,7 +80,7 @@
     <p class="chart-head" lang="en">Relationship Chart</p>
     <div class="frame" tabindex="0" role="group" aria-label="相関図。矢印キーで移動、プラスとマイナスで拡大縮小">
       <div class="plot">
-        <svg viewBox="0 0 1800 1130" aria-hidden="true"><g data-pair="sea fortress">
+        <svg viewBox="0 -440 1800 1570" aria-hidden="true"><g data-pair="sea fortress">
   <path d="M870 505 Q639.1 392.2 473 196"/>
   <text x="655.3" y="371.3">拠点</text>
 </g>
@@ -235,67 +235,199 @@
 <g data-pair="cruise station">
   <path d="M1626 536 Q1642.4 641.7 1615 745"/>
   <text x="1631.5" y="641.1">上階</text>
+</g>
+<g data-pair="sea hazel">
+  <path d="M870 505 Q761.5 44.0 365 -215"/>
+  <text x="689.5" y="94.5">会員</text>
+</g>
+<g data-pair="hightower hazel">
+  <path d="M615 743 Q748.7 196.5 365 -215"/>
+  <text x="619.3" y="230.2">父と娘</text>
+</g>
+<g data-pair="hazel timeskipper">
+  <path d="M365 -215 Q305.8 -305.8 215 -365"/>
+  <text x="297.9" y="-297.9">発明</text>
+</g>
+<g data-pair="hazel jewel">
+  <path d="M365 -215 Q261.3 -161.9 145 -155"/>
+  <text x="258.1" y="-173.4">返還</text>
+</g>
+<g data-pair="hightower jewel">
+  <path d="M615 743 Q945.7 -2.1 145 -155"/>
+  <text x="662.9" y="145.9">持ち出し</text>
+</g>
+<g data-pair="hazel hideaway">
+  <path d="M365 -215 Q477.6 -275.2 605 -285"/>
+  <text x="481.3" y="-262.6">顕彰</text>
+</g>
+<g data-pair="hideaway aya">
+  <path d="M605 -285 Q738.4 -298.8 855 -365"/>
+  <text x="734.2" y="-311.9">バンダマ川</text>
+</g>
+<g data-pair="hideaway kon">
+  <path d="M605 -285 Q740.1 -250.7 850 -165"/>
+  <text x="733.8" y="-237.9">カサイ川</text>
+</g>
+<g data-pair="aya lens">
+  <path d="M855 -365 Q976.7 -310.7 1110 -310"/>
+  <text x="979.6" y="-324.1">差出人</text>
+</g>
+<g data-pair="treehouse lens">
+  <path d="M1430 -370 Q1276.3 -306.4 1110 -310"/>
+  <text x="1273.2" y="-323.2">観測室</text>
+</g>
+<g data-pair="lens kon">
+  <path d="M1110 -310 Q964.8 -264.8 850 -165"/>
+  <text x="972.4" y="-251.2">送り先</text>
+</g>
+<g data-pair="lens alberta">
+  <path d="M1110 -310 Q1449.0 -524.5 1605 -155"/>
+  <text x="1403.2" y="-378.5">預かり手</text>
+</g>
+<g data-pair="sea kon">
+  <path d="M870 505 Q1148.1 161.4 850 -165"/>
+  <text x="1004.0" y="165.7">会員</text>
+</g>
+<g data-pair="kon nile">
+  <path d="M850 -165 Q965.8 -160.6 1070 -110"/>
+  <text x="962.9" y="-149.1">昆虫学者</text>
+</g>
+<g data-pair="moss nile">
+  <path d="M1330 -80 Q1203.2 -122.3 1070 -110"/>
+  <text x="1201.6" y="-108.7">植物学者</text>
+</g>
+<g data-pair="kon journal">
+  <path d="M850 -165 Q996.2 -227.0 1155 -225"/>
+  <text x="999.4" y="-211.0">共同記録</text>
+</g>
+<g data-pair="moss journal">
+  <path d="M1330 -80 Q1257.7 -170.9 1155 -225"/>
+  <text x="1250.1" y="-161.7">共同記録</text>
+</g>
+<g data-pair="journal nile">
+  <path d="M1155 -225 Q1124.6 -158.6 1070 -110"/>
+  <text x="1118.5" y="-163.0">紛失</text>
+</g>
+<g data-pair="sam journal">
+  <path d="M1400 -240 Q1281.2 -171.2 1155 -225"/>
+  <text x="1279.4" y="-201.9">拾得</text>
+</g>
+<g data-pair="falls alberta">
+  <path d="M1630 30 Q1598.1 -59.9 1605 -155"/>
+  <text x="1607.8" y="-61.2">祖父と孫娘</text>
+</g>
+<g data-pair="falls navigation">
+  <path d="M1630 30 Q1452.8 325.9 1390 665"/>
+  <text x="1481.4" y="336.7">創設</text>
+</g>
+<g data-pair="alberta canteen">
+  <path d="M1605 -155 Q1912.4 432.0 1255 515"/>
+  <text x="1671.2" y="306.0">開店</text>
+</g>
+<g data-pair="fortress magellans">
+  <path d="M473 196 Q485.2 118.2 465 42"/>
+  <text x="477.1" y="118.6">食堂</text>
+</g>
+<g data-pair="alberta kon">
+  <path d="M1605 -155 Q1226.5 -80.7 850 -165"/>
+  <text x="1227.0" y="-120.4">招待</text>
+</g>
+<g data-pair="magellans globe">
+  <path d="M465 42 Q308.9 7.1 152 38"/>
+  <text x="308.7" y="23.6">台座</text>
 </g></svg>
 <a href="#sea" class="sea" aria-label="S.E.A.（探険家・冒険家学会）"
-  style="left:48.333%;top:44.690%">S.E.A.<small>探険家・冒険家学会</small></a>
+  style="left:48.333%;top:60.191%">S.E.A.<small>探険家・冒険家学会</small></a>
 <a href="#fortress" class="photo" aria-label="フォートレス・エクスプロレーション"
-  style="left:26.278%;top:17.345%"><img src="sea-fortress-og.jpg" width="200" height="123" alt=""><small>Fortress</small></a>
+  style="left:26.278%;top:40.510%"><img src="sea-fortress-og.jpg" width="200" height="123" alt=""><small>Fortress</small></a>
 <a href="#falco" class="person" aria-label="カメリア・ファルコ"
-  style="left:65.000%;top:29.115%">カメリア・ファルコ<small>Camellia Falco</small></a>
+  style="left:65.000%;top:48.981%">カメリア・ファルコ<small>Camellia Falco</small></a>
 <a href="#mystic" class="person" aria-label="ヘンリー・ミスティック卿"
-  style="left:28.556%;top:36.195%">ミスティック卿<small>Lord Henry Mystic</small></a>
+  style="left:28.556%;top:54.076%">ミスティック卿<small>Lord Henry Mystic</small></a>
 <a href="#hightower" class="person" aria-label="ハリソン・ハイタワー三世"
-  style="left:34.167%;top:65.752%">ハイタワー三世<small>Harrison Hightower III</small></a>
+  style="left:34.167%;top:75.350%">ハイタワー三世<small>Harrison Hightower III</small></a>
 <a href="#canteen" class="canteen" aria-label="スキッパー・キャンティーン"
-  style="left:69.722%;top:45.575%">スキッパー食堂</a>
+  style="left:69.722%;top:60.828%">スキッパー食堂</a>
 <a href="#galleon" class="galleon" aria-label="要塞のガリオン船"
-  style="left:9.722%;top:20.354%">ガリオン船</a>
+  style="left:9.722%;top:42.675%">ガリオン船</a>
 <a href="#museum" class="photo" aria-label="ファンタスティック・フライト・ミュージアム"
-  style="left:66.111%;top:10.619%"><img src="soarin-interior-display-640.jpg" width="200" height="123" alt=""><small>Flight Museum</small></a>
+  style="left:66.111%;top:35.669%"><img src="soarin-interior-display-640.jpg" width="200" height="123" alt=""><small>Flight Museum</small></a>
 <a href="#exhibition" class="exhibition" aria-label="カメリア生誕100周年記念特別展"
-  style="left:49.167%;top:7.080%">生誕100周年展</a>
+  style="left:49.167%;top:33.121%">生誕100周年展</a>
 <a href="#manor" class="manor" aria-label="ミスティック・マナー"
-  style="left:10.278%;top:33.894%">ミスティック・マナー</a>
+  style="left:10.278%;top:52.420%">ミスティック・マナー</a>
 <a href="#hotel" class="photo" aria-label="ホテル・ハイタワー"
-  style="left:8.056%;top:77.434%"><img src="tot-exterior-archive-800.jpg" width="200" height="123" alt=""><small>Hotel Hightower</small></a>
+  style="left:8.056%;top:83.758%"><img src="tot-exterior-archive-800.jpg" width="200" height="123" alt=""><small>Hotel Hightower</small></a>
 <a href="#disappearance" class="disappearance" aria-label="ハイタワー三世の失踪"
-  style="left:27.222%;top:81.858%">大晦日の失踪<small>1899. 12. 31</small></a>
+  style="left:27.222%;top:86.943%">大晦日の失踪<small>1899. 12. 31</small></a>
 <a href="#endicott" class="person" aria-label="コーネリアス・エンディコット三世"
-  style="left:52.778%;top:74.071%">エンディコット三世<small>Cornelius Endicott III</small></a>
+  style="left:52.778%;top:81.338%">エンディコット三世<small>Cornelius Endicott III</small></a>
 <a href="#steamship" class="steamship" aria-label="U.S.スチームシップカンパニー"
-  style="left:63.611%;top:84.602%">U.S.汽船会社</a>
+  style="left:63.611%;top:88.917%">U.S.汽船会社</a>
 <a href="#columbia" class="photo" aria-label="S.S.コロンビア号"
-  style="left:82.222%;top:86.195%"><img src="columbia-harbor-640.webp" width="200" height="123" alt=""><small>S.S. Columbia</small></a>
+  style="left:82.222%;top:90.064%"><img src="columbia-harbor-640.webp" width="200" height="123" alt=""><small>S.S. Columbia</small></a>
 <a href="#navigation" class="navigation" aria-label="ジャングル・ナビゲーション・カンパニー"
-  style="left:77.222%;top:58.850%">J.N.C.</a>
+  style="left:77.222%;top:70.382%">J.N.C.</a>
 <a href="#cruise" class="photo" aria-label="ジャングルクルーズ"
-  style="left:90.333%;top:47.434%"><img src="jungle-cruise-archive-800.jpg" width="200" height="123" alt=""><small>Jungle Cruise</small></a>
+  style="left:90.333%;top:62.166%"><img src="jungle-cruise-archive-800.jpg" width="200" height="123" alt=""><small>Jungle Cruise</small></a>
 <a href="#aletta" class="aletta" aria-label="アレッタ"
-  style="left:86.111%;top:31.239%">アレッタ</a>
+  style="left:86.111%;top:50.510%">アレッタ</a>
 <a href="#fly" class="fly" aria-label="ドリームフライヤー"
-  style="left:85.556%;top:14.425%">ドリームフライヤー</a>
+  style="left:85.556%;top:38.408%">ドリームフライヤー</a>
 <a href="#portrait" class="portrait" aria-label="1899年の集合肖像画"
-  style="left:27.000%;top:48.850%">1899年の集合肖像画</a>
-<a href="#captain" class="person" aria-label="オーシャニア船長"
-  style="left:9.722%;top:47.788%">オーシャニア船長</a>
+  style="left:27.000%;top:63.185%">1899年の集合肖像画</a>
+<a href="#captain" class="person" aria-label="メアリー・オーシャニア船長"
+  style="left:9.722%;top:62.420%">オーシャニア船長</a>
 <a href="#idol" class="idol" aria-label="シリキ・ウトゥンドゥ"
-  style="left:12.222%;top:61.062%">シリキ・ウトゥンドゥ</a>
+  style="left:12.222%;top:71.975%">シリキ・ウトゥンドゥ</a>
 <a href="#preserve" class="preserve" aria-label="ニューヨーク市保存協会"
-  style="left:26.278%;top:93.540%">ニューヨーク市保存協会</a>
+  style="left:26.278%;top:95.350%">ニューヨーク市保存協会</a>
 <a href="#tour" class="tour" aria-label="見学ツアー"
-  style="left:7.222%;top:93.540%">見学ツアー</a>
+  style="left:7.222%;top:95.350%">見学ツアー</a>
 <a href="#ad" class="ad" aria-label="港の広告"
-  style="left:73.333%;top:71.150%">港の広告</a>
+  style="left:73.333%;top:79.236%">港の広告</a>
 <a href="#press" class="press" aria-label="ニューヨーク・グローブ通信"
-  style="left:47.778%;top:92.478%">グローブ通信</a>
+  style="left:47.778%;top:94.586%">グローブ通信</a>
 <a href="#room" class="room" aria-label="秘密の会議室"
-  style="left:62.778%;top:58.761%">秘密の会議室</a>
-<a href="#fez" class="fez" aria-label="14個のフェズ帽"
-  style="left:50.278%;top:64.159%">14個のフェズ帽</a>
+  style="left:62.778%;top:70.318%">秘密の会議室</a>
+<a href="#fez" class="fez" aria-label="学会の紋章入りのフェズ帽"
+  style="left:50.278%;top:74.204%">紋章入りのフェズ帽</a>
 <a href="#station" class="station" aria-label="二階の鉄道駅"
-  style="left:89.722%;top:65.929%">二階の鉄道駅</a>
+  style="left:89.722%;top:75.478%">二階の鉄道駅</a>
 <a href="#port" class="port" aria-label="メディテレーニアンハーバー"
-  style="left:43.333%;top:16.372%">メディテレーニアンハーバー</a>
+  style="left:43.333%;top:39.809%">メディテレーニアンハーバー</a>
+<a href="#hazel" class="person" aria-label="ヘイゼル・ルイーズ・ハイタワー"
+  style="left:20.278%;top:14.331%">ヘイゼル</a>
+<a href="#timeskipper" class="timeskipper" aria-label="タイムスキッパー"
+  style="left:11.944%;top:4.777%">タイムスキッパー</a>
+<a href="#jewel" class="jewel" aria-label="リッジ・ジュエル"
+  style="left:8.056%;top:18.153%">リッジ・ジュエル</a>
+<a href="#hideaway" class="hideaway" aria-label="ザ・トロピカル・ハイドアウェイ"
+  style="left:33.611%;top:9.873%">ハイドアウェイ</a>
+<a href="#aya" class="person" aria-label="アヤ・コアメ＝ボーシエル"
+  style="left:47.500%;top:4.777%">アヤ</a>
+<a href="#treehouse" class="treehouse" aria-label="アドベンチャーランド・ツリーハウス"
+  style="left:79.444%;top:4.459%">ツリーハウス</a>
+<a href="#lens" class="lens" aria-label="望遠鏡のレンズをめぐる手紙"
+  style="left:61.667%;top:8.280%">アヤの手紙</a>
+<a href="#kon" class="person" aria-label="コン・チュウノスケ博士"
+  style="left:47.222%;top:17.516%">コン博士</a>
+<a href="#nile" class="nile" aria-label="メコン・メイデン号のナイル川遠征"
+  style="left:59.444%;top:21.019%">ナイル川遠征</a>
+<a href="#moss" class="person" aria-label="レナード・モス博士"
+  style="left:73.889%;top:22.930%">モス博士</a>
+<a href="#journal" class="journal" aria-label="ナイル川遠征の野帳"
+  style="left:64.167%;top:13.694%">二博士の野帳</a>
+<a href="#sam" class="person" aria-label="トレーダー・サム"
+  style="left:77.778%;top:12.739%">トレーダー・サム</a>
+<a href="#alberta" class="person" aria-label="アルバータ・フォールズ"
+  style="left:89.167%;top:18.153%">アルバータ</a>
+<a href="#falls" class="person" aria-label="アルバート・フォールズ博士"
+  style="left:90.556%;top:29.936%">フォールズ博士</a>
+<a href="#magellans" class="magellans" aria-label="マゼランズ"
+  style="left:25.833%;top:30.701%">マゼランズ</a>
+<a href="#globe" class="globe" aria-label="マゼランズの地球儀"
+  style="left:8.444%;top:30.446%">地球儀</a>
       </div>
     </div>
     <div class="controls">
@@ -308,7 +440,7 @@
 </section>
 <nav class="hubs" aria-label="主な人物と施設"><a href="#sea">S.E.A.</a><a href="#falco">ファルコ</a><a href="#hightower">ハイタワー三世</a><a href="#mystic">ミスティック卿</a><a href="#endicott">エンディコット三世</a><a href="#cruise">ジャングルクルーズ</a></nav>
 <section id="directory" tabindex="-1"><h2>項目一覧 <small lang="en">Index</small></h2>
-  <ul class="shelves"><li class="entry" data-kind="組織" data-park="tds hk wdw" data-alias="Society of Explorers and Adventurers 探検家 冒険家学会" data-short="S.E.A.">
+  <ul class="shelves"><li class="entry" data-kind="組織" data-park="tds hk wdw dlr" data-alias="Society of Explorers and Adventurers 探検家 冒険家学会" data-short="S.E.A.">
   <a href="#sea"><span>組織</span>S.E.A.（探険家・冒険家学会）</a>
 </li><li class="entry" data-kind="施設" data-park="tds" data-alias="Fortress Explorations" data-short="フォートレス">
   <a href="#fortress"><span>施設</span>フォートレス・エクスプロレーション</a>
@@ -338,7 +470,7 @@
   <a href="#steamship"><span>組織</span>U.S.スチームシップカンパニー</a>
 </li><li class="entry" data-kind="船舶" data-park="tds" data-alias="SS Columbia" data-short="S.S.コロンビア号">
   <a href="#columbia"><span>船舶</span>S.S.コロンビア号</a>
-</li><li class="entry" data-kind="組織" data-park="tdl wdw" data-alias="Jungle Navigation Company JNC" data-short="J.N.C.">
+</li><li class="entry" data-kind="組織" data-park="tdl wdw dlr" data-alias="Jungle Navigation Company JNC" data-short="J.N.C.">
   <a href="#navigation"><span>組織</span>ジャングル・ナビゲーション・カンパニー</a>
 </li><li class="entry" data-kind="施設" data-park="tdl" data-alias="Jungle Cruise ワイルドライフ・エクスペディション" data-short="ジャングルクルーズ">
   <a href="#cruise"><span>施設</span>ジャングルクルーズ</a>
@@ -348,8 +480,8 @@
   <a href="#fly"><span>資料・品物</span>ドリームフライヤー</a>
 </li><li class="entry" data-kind="資料・品物" data-park="hk" data-alias="" data-short="1899年の集合肖像画">
   <a href="#portrait"><span>資料・品物</span>1899年の集合肖像画</a>
-</li><li class="entry" data-kind="人物" data-park="hk" data-alias="" data-short="オーシャニア船長">
-  <a href="#captain"><span>人物</span>オーシャニア船長</a>
+</li><li class="entry" data-kind="人物" data-park="hk wdw dlr" data-alias="Mary Oceaneer" data-short="オーシャニア船長">
+  <a href="#captain"><span>人物</span>メアリー・オーシャニア船長</a>
 </li><li class="entry" data-kind="資料・品物" data-park="tds" data-alias="" data-short="シリキ・ウトゥンドゥ">
   <a href="#idol"><span>資料・品物</span>シリキ・ウトゥンドゥ</a>
 </li><li class="entry" data-kind="組織" data-park="tds" data-alias="" data-short="ニューヨーク市保存協会">
@@ -362,19 +494,51 @@
   <a href="#press"><span>組織</span>ニューヨーク・グローブ通信</a>
 </li><li class="entry" data-kind="施設" data-park="wdw" data-alias="" data-short="秘密の会議室">
   <a href="#room"><span>施設</span>秘密の会議室</a>
-</li><li class="entry" data-kind="資料・品物" data-park="wdw" data-alias="" data-short="14個のフェズ帽">
-  <a href="#fez"><span>資料・品物</span>14個のフェズ帽</a>
+</li><li class="entry" data-kind="資料・品物" data-park="wdw" data-alias="" data-short="紋章入りのフェズ帽">
+  <a href="#fez"><span>資料・品物</span>学会の紋章入りのフェズ帽</a>
 </li><li class="entry" data-kind="施設" data-park="tdl" data-alias="" data-short="二階の鉄道駅">
   <a href="#station"><span>施設</span>二階の鉄道駅</a>
 </li><li class="entry" data-kind="施設" data-park="tds" data-alias="" data-short="メディテレーニアンハーバー">
   <a href="#port"><span>施設</span>メディテレーニアンハーバー</a>
+</li><li class="entry" data-kind="人物" data-park="dlr" data-alias="Hazel Louise Hightower" data-short="ヘイゼル">
+  <a href="#hazel"><span>人物</span>ヘイゼル・ルイーズ・ハイタワー</a>
+</li><li class="entry" data-kind="資料・品物" data-park="dlr" data-alias="Timeskipper" data-short="タイムスキッパー">
+  <a href="#timeskipper"><span>資料・品物</span>タイムスキッパー</a>
+</li><li class="entry" data-kind="資料・品物" data-park="dlr" data-alias="Ridge Jewel Rainbow Ridge" data-short="リッジ・ジュエル">
+  <a href="#jewel"><span>資料・品物</span>リッジ・ジュエル</a>
+</li><li class="entry" data-kind="施設" data-park="dlr" data-alias="Tropical Hideaway オール ハイダウェイ" data-short="ハイドアウェイ">
+  <a href="#hideaway"><span>施設</span>ザ・トロピカル・ハイドアウェイ</a>
+</li><li class="entry" data-kind="人物" data-park="dlr" data-alias="Aya Kouame-Beauciel" data-short="アヤ">
+  <a href="#aya"><span>人物</span>アヤ・コアメ＝ボーシエル</a>
+</li><li class="entry" data-kind="施設" data-park="dlr" data-alias="Adventureland Treehouse" data-short="ツリーハウス">
+  <a href="#treehouse"><span>施設</span>アドベンチャーランド・ツリーハウス</a>
+</li><li class="entry" data-kind="資料・品物" data-park="dlr" data-alias="Aya lens" data-short="アヤの手紙">
+  <a href="#lens"><span>資料・品物</span>望遠鏡のレンズをめぐる手紙</a>
+</li><li class="entry" data-kind="人物" data-park="dlr wdw" data-alias="Dr. Kon Chunosuke" data-short="コン博士">
+  <a href="#kon"><span>人物</span>コン・チュウノスケ博士</a>
+</li><li class="entry" data-kind="出来事" data-park="dlr" data-alias="Mekong Maiden Nile" data-short="ナイル川遠征">
+  <a href="#nile"><span>出来事</span>メコン・メイデン号のナイル川遠征</a>
+</li><li class="entry" data-kind="人物" data-park="dlr" data-alias="Dr. Leonard Moss" data-short="モス博士">
+  <a href="#moss"><span>人物</span>レナード・モス博士</a>
+</li><li class="entry" data-kind="資料・品物" data-park="dlr" data-alias="Field notebook" data-short="二博士の野帳">
+  <a href="#journal"><span>資料・品物</span>ナイル川遠征の野帳</a>
+</li><li class="entry" data-kind="人物" data-park="dlr" data-alias="Trader Sam" data-short="トレーダー・サム">
+  <a href="#sam"><span>人物</span>トレーダー・サム</a>
+</li><li class="entry" data-kind="人物" data-park="wdw dlr" data-alias="Alberta Falls" data-short="アルバータ">
+  <a href="#alberta"><span>人物</span>アルバータ・フォールズ</a>
+</li><li class="entry" data-kind="人物" data-park="wdw dlr" data-alias="Dr. Albert Falls" data-short="フォールズ博士">
+  <a href="#falls"><span>人物</span>アルバート・フォールズ博士</a>
+</li><li class="entry" data-kind="施設" data-park="tds" data-alias="Magellan’s" data-short="マゼランズ">
+  <a href="#magellans"><span>施設</span>マゼランズ</a>
+</li><li class="entry" data-kind="資料・品物" data-park="tds" data-alias="Globe" data-short="地球儀">
+  <a href="#globe"><span>資料・品物</span>マゼランズの地球儀</a>
 </li></ul>
 </section>
 <div class="notes"><article id="sea" tabindex="-1">
   <div class="record">
-  <small>組織　東京ディズニーシー・香港ディズニーランド・ウォルト・ディズニー・ワールド</small>
+  <small>組織　東京ディズニーシー・香港ディズニーランド・ウォルト・ディズニー・ワールド・カリフォルニア ディズニーランド・リゾート</small>
   <h2>S.E.A.（探険家・冒険家学会）</h2>
-  <p>航海の記録や発明の知恵を持ち寄った学会。港の要塞から香港の邸宅まで、会員の足跡が残ります。</p>
+  <p>1538年8月12日に生まれた学会。航海の記録や発明の知恵を持ち寄った港の要塞から、海を隔てた土地にも会員の足跡が残ります。</p>
   <a class="article" href="bgs-sea.html#philosophy"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-sea">資料室で見る →</a>
   </div>
@@ -384,32 +548,42 @@
   <a class="neighbor" href="#fortress">フォートレス・エクスプロレーション</a>
   <span class="relation">拠点</span>
   <p>探険家たちは港の要塞を拠点に、航海や発明の知識を交換しました。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/245/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「ザ・レオナルドチャレンジ」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#falco">カメリア・ファルコ</a>
   <span class="relation">入会</span>
   <p>カメリアは、学会が初めて女性会員として迎えた人物です。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#mystic">ヘンリー・ミスティック卿</a>
   <span class="relation">会員</span>
   <p>ミスティック卿は学会の一員で、学会の収蔵品には彼が寄せたギリシャの壺があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a><a class="source" href="https://www.hongkongdisneyland.com/sales-materials/pdf/en/insiders-guide/files/basic-html/page101.html" rel="noreferrer">公式資料 · 香港ディズニーランド『Disney Insider Guide』101頁 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
   <span class="relation">収蔵品</span>
   <p>学会の収蔵品の中には、ハイタワー三世が持ち込んだ石棺があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#canteen">スキッパー・キャンティーン</a>
   <span class="relation">会議室</span>
   <p>食堂の奥の一室は学会の会議に使われました。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#room">秘密の会議室</a>
   <span class="relation">会合</span>
   <p>学会の会員がこの部屋に集まりました。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#hazel">ヘイゼル・ルイーズ・ハイタワー</a>
+  <span class="relation">会員</span>
+  <p>2026年10月20日、学会員としてヘイゼルが紹介されました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">会員</span>
+  <p>ナイル川を旅した二博士のうち、日本の昆虫学者コン博士は学会員です。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -427,17 +601,22 @@
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">拠点</span>
   <p>探険家たちは港の要塞を拠点に、航海や発明の知識を交換しました。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/245/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「ザ・レオナルドチャレンジ」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#galleon">要塞のガリオン船</a>
   <span class="relation">停泊</span>
   <p>ガリオン船は要塞の探険路から訪ねられます。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/244/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「フォートレス・エクスプロレーション」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tds/attraction/detail/244/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「フォートレス・エクスプロレーション」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#port">メディテレーニアンハーバー</a>
   <span class="relation">港を望む</span>
   <p>要塞からはメディテレーニアンハーバーを見渡せます。</p>
   <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#magellans">マゼランズ</a>
+  <span class="relation">食堂</span>
+  <p>要塞のドームの下に学会員の集う食堂があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/190902/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ 開園18周年特集（2019年9月2日） ↗</a><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/200821/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「アートでめぐる東京ディズニーシー」第5弾（2020年8月21日） ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -456,17 +635,17 @@
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">入会</span>
   <p>カメリアは、学会が初めて女性会員として迎えた人物です。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#museum">ファンタスティック・フライト・ミュージアム</a>
   <span class="relation">館長</span>
   <p>カメリアは創設者である父から館長の職を引き継ぎました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#exhibition">カメリア生誕100周年記念特別展</a>
   <span class="relation">顕彰</span>
   <p>カメリアの生誕100周年を機に、その研究を紹介する特別展が開かれました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#aletta">アレッタ</a>
   <span class="relation">相棒</span>
@@ -484,7 +663,7 @@
   <div class="record">
   <small>人物　香港ディズニーランド</small>
   <h2>ヘンリー・ミスティック卿</h2>
-  <p>世界各地の品々を集めた収集家。香港の邸宅には、学会の仲間と並んだ肖像画が飾られています。</p>
+  <p>19世紀後半、ミスティック・ポイントに学会の分会を設けた収集家です。</p>
   <a class="article" href="bgs-sea.html#members"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-mystic">資料室で見る →</a>
   </div>
@@ -494,22 +673,22 @@
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">会員</span>
   <p>ミスティック卿は学会の一員で、学会の収蔵品には彼が寄せたギリシャの壺があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a><a class="source" href="https://www.hongkongdisneyland.com/sales-materials/pdf/en/insiders-guide/files/basic-html/page101.html" rel="noreferrer">公式資料 · 香港ディズニーランド『Disney Insider Guide』101頁 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#manor">ミスティック・マナー</a>
   <span class="relation">邸宅</span>
   <p>ミスティック卿の邸宅に、旅先で集めた品々が並びます。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://www.hongkongdisneyland.com/en/attractions/mystic-manor/" rel="noreferrer">公式資料 · 香港ディズニーランド・Mystic Manor ↗</a></details>
 </li><li>
   <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
   <span class="relation">集合肖像画</span>
   <p>香港の邸宅に飾られた1899年の集合肖像画には、二人の姿があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#portrait">1899年の集合肖像画</a>
   <span class="relation">集合肖像画</span>
   <p>集合肖像画には、ミスティック卿の姿も描かれています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -520,6 +699,7 @@
   <p>世界各地を巡った探険家で、ニューヨークの実業家。ホテルには彼が持ち帰った品が並びます。</p>
   <a class="article" href="bgs-tot.html#sea"><b>S07</b> Tower of Terror →</a>
 <a class="article" href="bgs-sea.html#history"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#behind"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-hightower">資料室で見る →</a>
   </div>
   <div class="links">
@@ -528,12 +708,12 @@
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">収蔵品</span>
   <p>学会の収蔵品の中には、ハイタワー三世が持ち込んだ石棺があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/?p=392926" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/the-society-of-explorers-and-adventurers-at-d23-event-2026/" rel="noreferrer">公式資料 · Disney Parks Blog「The Society of Explorers and Adventurers at D23 Event 2026」2026年8月12日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#mystic">ヘンリー・ミスティック卿</a>
   <span class="relation">集合肖像画</span>
   <p>香港の邸宅に飾られた1899年の集合肖像画には、二人の姿があります。</p>
-  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#hotel">ホテル・ハイタワー</a>
   <span class="relation">創立</span>
@@ -543,7 +723,7 @@
   <a class="neighbor" href="#disappearance">ハイタワー三世の失踪</a>
   <span class="relation">失踪</span>
   <p>1899年の大晦日を最後に、ハイタワー三世の行方はわからなくなりました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/210826/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「ニューヨークの富を二分する2人の実業家」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/a-to-z/harrison-hightower-iii/" rel="noreferrer">公式資料 · D23・Harrison Hightower III ↗</a></details>
 </li><li>
   <a class="neighbor" href="#endicott">コーネリアス・エンディコット三世</a>
   <span class="relation">競争相手</span>
@@ -553,12 +733,22 @@
   <a class="neighbor" href="#portrait">1899年の集合肖像画</a>
   <span class="relation">集合肖像画</span>
   <p>ハイタワー三世は偶像を掲げています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#idol">シリキ・ウトゥンドゥ</a>
   <span class="relation">収集</span>
   <p>ハイタワー三世が持ち帰った偶像です。</p>
   <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-tot.html" rel="noreferrer">本誌記事 · タワー・オブ・テラー ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#hazel">ヘイゼル・ルイーズ・ハイタワー</a>
+  <span class="relation">父と娘</span>
+  <p>ヘイゼルは手紙に、父ハリソンが自分に冒険の価値を教えたと記しています。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#jewel">リッジ・ジュエル</a>
+  <span class="relation">持ち出し</span>
+  <p>娘の手紙には、父が町から持ち出した宝石を学会の木箱に隠した経緯が残ります。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -576,17 +766,22 @@
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">会議室</span>
   <p>食堂の奥の一室は学会の会議に使われました。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#navigation">ジャングル・ナビゲーション・カンパニー</a>
   <span class="relation">店名</span>
   <p>フロリダの食堂は、英語の店名にジャングル・ナビゲーション・カンパニーの名を掲げています。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#room">秘密の会議室</a>
   <span class="relation">隠し扉</span>
   <p>食堂の隠し扉から会議室へと続きます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#alberta">アルバータ・フォールズ</a>
+  <span class="relation">開店</span>
+  <p>アルバータは観光船の事業を始めたのち、会社の本部に食堂を開きました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -604,7 +799,7 @@
   <a class="neighbor" href="#fortress">フォートレス・エクスプロレーション</a>
   <span class="relation">停泊</span>
   <p>ガリオン船は要塞の探険路から訪ねられます。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/244/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「フォートレス・エクスプロレーション」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tds/attraction/detail/244/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「フォートレス・エクスプロレーション」 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -623,12 +818,12 @@
   <a class="neighbor" href="#falco">カメリア・ファルコ</a>
   <span class="relation">館長</span>
   <p>カメリアは創設者である父から館長の職を引き継ぎました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#exhibition">カメリア生誕100周年記念特別展</a>
   <span class="relation">会場</span>
   <p>博物館での特別展には、カメリアの飛行装置も展示されています。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#fly">ドリームフライヤー</a>
   <span class="relation">展示</span>
@@ -652,12 +847,12 @@
   <a class="neighbor" href="#falco">カメリア・ファルコ</a>
   <span class="relation">顕彰</span>
   <p>カメリアの生誕100周年を機に、その研究を紹介する特別展が開かれました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#museum">ファンタスティック・フライト・ミュージアム</a>
   <span class="relation">会場</span>
   <p>博物館での特別展には、カメリアの飛行装置も展示されています。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.co.jp/tdrblog/detail/220728/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「人類の永遠の憧れを夢見て」2022年7月28日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -675,12 +870,12 @@
   <a class="neighbor" href="#mystic">ヘンリー・ミスティック卿</a>
   <span class="relation">邸宅</span>
   <p>ミスティック卿の邸宅に、旅先で集めた品々が並びます。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://www.hongkongdisneyland.com/en/attractions/mystic-manor/" rel="noreferrer">公式資料 · 香港ディズニーランド・Mystic Manor ↗</a></details>
 </li><li>
   <a class="neighbor" href="#portrait">1899年の集合肖像画</a>
   <span class="relation">展示</span>
   <p>邸宅には1899年の学会員の集合肖像画が飾られています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -704,7 +899,7 @@
   <a class="neighbor" href="#disappearance">ハイタワー三世の失踪</a>
   <span class="relation">閉鎖</span>
   <p>主人の失踪をきっかけに、ホテルは閉鎖されました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/243/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「タワー・オブ・テラー」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/a-to-z/twilight-zone-tower-of-terror-the/" rel="noreferrer">公式資料 · D23・The Twilight Zone Tower of Terror ↗</a></details>
 </li><li>
   <a class="neighbor" href="#idol">シリキ・ウトゥンドゥ</a>
   <span class="relation">披露</span>
@@ -738,12 +933,12 @@
   <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
   <span class="relation">失踪</span>
   <p>1899年の大晦日を最後に、ハイタワー三世の行方はわからなくなりました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/210826/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「ニューヨークの富を二分する2人の実業家」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/a-to-z/harrison-hightower-iii/" rel="noreferrer">公式資料 · D23・Harrison Hightower III ↗</a></details>
 </li><li>
   <a class="neighbor" href="#hotel">ホテル・ハイタワー</a>
   <span class="relation">閉鎖</span>
   <p>主人の失踪をきっかけに、ホテルは閉鎖されました。</p>
-  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tds/attraction/detail/243/" rel="noreferrer">公式資料 · 東京ディズニーリゾート「タワー・オブ・テラー」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/a-to-z/twilight-zone-tower-of-terror-the/" rel="noreferrer">公式資料 · D23・The Twilight Zone Tower of Terror ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -830,9 +1025,9 @@
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
 </article><article id="navigation" tabindex="-1">
   <div class="record">
-  <small>組織　東京ディズニーランド・ウォルト・ディズニー・ワールド</small>
+  <small>組織　東京ディズニーランド・ウォルト・ディズニー・ワールド・カリフォルニア ディズニーランド・リゾート</small>
   <h2>ジャングル・ナビゲーション・カンパニー</h2>
-  <p>東京の船着き場とフロリダの食堂に残る社名。東京での歩みは、1927年に設立された貨物輸送の会社から始まります。</p>
+  <p>東京の船着き場とフロリダの食堂に残る社名。東京での歩みは、1927年に設立された貨物輸送の会社から始まります。フロリダではフォールズ博士の貨物事業を孫娘が継ぎました。</p>
   <a class="article" href="bgs-jungle-cruise.html#railway"><b>L05</b> Jungle Cruise →</a>
 <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-navigation">資料室で見る →</a>
@@ -843,12 +1038,17 @@
   <a class="neighbor" href="#canteen">スキッパー・キャンティーン</a>
   <span class="relation">店名</span>
   <p>フロリダの食堂は、英語の店名にジャングル・ナビゲーション・カンパニーの名を掲げています。</p>
-  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/story-behind-sea-disneys-society-of-explorers-and-adventurers" rel="noreferrer">二次資料 · Attractions Magazine「The story behind S.E.A.」 ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#cruise">ジャングルクルーズ</a>
   <span class="relation">観光船</span>
   <p>東京では、鉄道が貨物輸送を担うようになり、小型蒸気船を使った観光事業が始まりました。</p>
   <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/120528/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「ジャングルクルーズに学ぶ！ベンチャービジネス成功の秘訣」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#falls">アルバート・フォールズ博士</a>
+  <span class="relation">創設</span>
+  <p>フロリダの食堂に伝わる創業の物語では、博士が貨物を運ぶ会社を設立しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -930,31 +1130,32 @@
   <a class="neighbor" href="#mystic">ヘンリー・ミスティック卿</a>
   <span class="relation">集合肖像画</span>
   <p>集合肖像画には、ミスティック卿の姿も描かれています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
   <span class="relation">集合肖像画</span>
   <p>ハイタワー三世は偶像を掲げています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li><li>
-  <a class="neighbor" href="#captain">オーシャニア船長</a>
+  <a class="neighbor" href="#captain">メアリー・オーシャニア船長</a>
   <span class="relation">集合肖像画</span>
   <p>学会員の中にオーシャニア船長がいます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://jungleskipper.com/sea/members/captain-mary-oceaneer" rel="noreferrer">二次資料 · Jungle Skipper「Captain Mary Oceaneer」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#manor">ミスティック・マナー</a>
   <span class="relation">展示</span>
   <p>邸宅には1899年の学会員の集合肖像画が飾られています。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://dejiki.com/2013/12/hkdl-mystic-manor-queue-preshow/" rel="noreferrer">二次資料 · Dejiki「Hong Kong Disneyland – Mystic Manor: pre-show tour」2013年12月5日 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
 </article><article id="captain" tabindex="-1">
   <div class="record">
-  <small>人物　香港ディズニーランド</small>
-  <h2>オーシャニア船長</h2>
+  <small>人物　香港ディズニーランド・ウォルト・ディズニー・ワールド・カリフォルニア ディズニーランド・リゾート</small>
+  <h2>メアリー・オーシャニア船長</h2>
   <p>1899年の学会の肖像画に姿を残す船長です。</p>
   <a class="article" href="bgs-sea.html#history"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-captain">資料室で見る →</a>
   </div>
   <div class="links">
@@ -963,7 +1164,7 @@
   <a class="neighbor" href="#portrait">1899年の集合肖像画</a>
   <span class="relation">集合肖像画</span>
   <p>学会員の中にオーシャニア船長がいます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://jungleskipper.com/sea/members/captain-mary-oceaneer" rel="noreferrer">二次資料 · Jungle Skipper「Captain Mary Oceaneer」 ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -1091,24 +1292,24 @@
   <a class="neighbor" href="#canteen">スキッパー・キャンティーン</a>
   <span class="relation">隠し扉</span>
   <p>食堂の隠し扉から会議室へと続きます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
   <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
   <span class="relation">会合</span>
   <p>学会の会員がこの部屋に集まりました。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <details><summary>出典</summary><a class="source" href="https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/" rel="noreferrer">公式資料 · Walt Disney World「Jungle Navigation Co. LTD Skipper Canteen」 ↗</a></details>
 </li><li>
-  <a class="neighbor" href="#fez">14個のフェズ帽</a>
+  <a class="neighbor" href="#fez">学会の紋章入りのフェズ帽</a>
   <span class="relation">陳列</span>
-  <p>会議室の棚に紋章入りの帽子が並びます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <p>会議室入口の棚に紋章入りの帽子が並びます。</p>
+  <details><summary>出典</summary><a class="source" href="https://seadict.dbstory.jp/skipper-canteen/" rel="noreferrer">二次資料 · S.E.A.大百科・スキッパー・キャンティーン ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
 </article><article id="fez" tabindex="-1">
   <div class="record">
   <small>資料・品物　ウォルト・ディズニー・ワールド</small>
-  <h2>14個のフェズ帽</h2>
+  <h2>学会の紋章入りのフェズ帽</h2>
   <p>学会の紋章が入り、一部には会員の名札が添えられています。</p>
   <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
   <a class="cross" href="archives.html#entry-fez">資料室で見る →</a>
@@ -1118,8 +1319,8 @@
   <ul><li>
   <a class="neighbor" href="#room">秘密の会議室</a>
   <span class="relation">陳列</span>
-  <p>会議室の棚に紋章入りの帽子が並びます。</p>
-  <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+  <p>会議室入口の棚に紋章入りの帽子が並びます。</p>
+  <details><summary>出典</summary><a class="source" href="https://seadict.dbstory.jp/skipper-canteen/" rel="noreferrer">二次資料 · S.E.A.大百科・スキッパー・キャンティーン ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>
@@ -1156,6 +1357,437 @@
   <span class="relation">港を望む</span>
   <p>要塞からはメディテレーニアンハーバーを見渡せます。</p>
   <details><summary>出典</summary><a class="source" href="https://teruluce.github.io/disney-bgs/bgs-sea.html" rel="noreferrer">本誌記事 · S.E.A. ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="hazel" tabindex="-1">
+  <div class="record">
+  <small>人物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>ヘイゼル・ルイーズ・ハイタワー</h2>
+  <p>1881年にエジプトで生まれた発明家。時間を越えて、父が持ち去った宝石を鉱山町へ返しました。</p>
+  <a class="article" href="bgs-sea.html#behind"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#members"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-tot.html#sea"><b>S07</b> Tower of Terror →</a>
+  <a class="cross" href="archives.html#entry-hazel">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
+  <span class="relation">会員</span>
+  <p>2026年10月20日、学会員としてヘイゼルが紹介されました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
+  <span class="relation">父と娘</span>
+  <p>ヘイゼルは手紙に、父ハリソンが自分に冒険の価値を教えたと記しています。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#timeskipper">タイムスキッパー</a>
+  <span class="relation">発明</span>
+  <p>ヘイゼルは学生時代に設計を始めた時間移動装置を完成させました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#jewel">リッジ・ジュエル</a>
+  <span class="relation">返還</span>
+  <p>ヘイゼルは1886年のレインボー・リッジへ宝石を返しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#hideaway">ザ・トロピカル・ハイドアウェイ</a>
+  <span class="relation">顕彰</span>
+  <p>宝石を返したヘイゼルの名を刻んだパドルには、懐中時計が添えられています。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a><a class="source" href="https://wdwnt.com/2026/10/photos-disneyland-expands-s-e-a-lore-with-hazel-hightower-oar-ridge-jewel-souvenir-ticket/" rel="noreferrer">二次資料 · WDWNT「Disneyland Expands S.E.A. Lore With Hazel Hightower Oar, Ridge Jewel, &amp; Souvenir Ticket」2026年10月20日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="timeskipper" tabindex="-1">
+  <div class="record">
+  <small>資料・品物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>タイムスキッパー</h2>
+  <p>ヘイゼルが学生時代から設計を進めた時間移動装置です。</p>
+  <a class="article" href="bgs-sea.html#behind"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-timeskipper">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#hazel">ヘイゼル・ルイーズ・ハイタワー</a>
+  <span class="relation">発明</span>
+  <p>ヘイゼルは学生時代に設計を始めた時間移動装置を完成させました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="jewel" tabindex="-1">
+  <div class="record">
+  <small>資料・品物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>リッジ・ジュエル</h2>
+  <p>レインボー・リッジの鉱山で見つかった、虹色の結晶を抱く石です。</p>
+  <a class="article" href="bgs-sea.html#behind"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-jewel">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#hazel">ヘイゼル・ルイーズ・ハイタワー</a>
+  <span class="relation">返還</span>
+  <p>ヘイゼルは1886年のレインボー・リッジへ宝石を返しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#hightower">ハリソン・ハイタワー三世</a>
+  <span class="relation">持ち出し</span>
+  <p>娘の手紙には、父が町から持ち出した宝石を学会の木箱に隠した経緯が残ります。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="hideaway" tabindex="-1">
+  <div class="record">
+  <small>施設　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>ザ・トロピカル・ハイドアウェイ</h2>
+  <p>学会員の河川遠征を記念したパドルが並ぶ、アドベンチャーランドの店です。</p>
+  <a class="article" href="bgs-sea.html#paddles"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-hideaway">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#hazel">ヘイゼル・ルイーズ・ハイタワー</a>
+  <span class="relation">顕彰</span>
+  <p>宝石を返したヘイゼルの名を刻んだパドルには、懐中時計が添えられています。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/disney-experiences/new-sea-character-disney-parks/" rel="noreferrer">公式資料 · Disney Parks Blog「Introducing S.E.A. Member Hazel Hightower」2026年10月20日 ↗</a><a class="source" href="https://wdwnt.com/2026/10/photos-disneyland-expands-s-e-a-lore-with-hazel-hightower-oar-ridge-jewel-souvenir-ticket/" rel="noreferrer">二次資料 · WDWNT「Disneyland Expands S.E.A. Lore With Hazel Hightower Oar, Ridge Jewel, &amp; Souvenir Ticket」2026年10月20日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#aya">アヤ・コアメ＝ボーシエル</a>
+  <span class="relation">バンダマ川</span>
+  <p>1934年のバンダマ川遠征を記念するパドルには望遠鏡が付いています。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/372513-disneyland-update-exciting-openings-maintenance-concerns-holiday-crush-pin-rules/" rel="noreferrer">二次資料 · MiceChat「Disneyland Update」2023年11月13日 ↗</a><a class="source" href="https://seadict.dbstory.jp/tropical-hideaway/" rel="noreferrer">二次資料 · S.E.A.大百科「トロピカル・ハイダウェイ」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">カサイ川</span>
+  <p>銘板にコン博士の名とカサイ川、1933年の年号があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://seadict.dbstory.jp/tropical-hideaway/" rel="noreferrer">二次資料 · S.E.A.大百科「トロピカル・ハイダウェイ」 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="aya" tabindex="-1">
+  <div class="record">
+  <small>人物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>アヤ・コアメ＝ボーシエル</h2>
+  <p>1934年にバンダマ川を旅した天文学者。望遠鏡のレンズをめぐる手紙が残ります。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#paddles"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-aya">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#hideaway">ザ・トロピカル・ハイドアウェイ</a>
+  <span class="relation">バンダマ川</span>
+  <p>1934年のバンダマ川遠征を記念するパドルには望遠鏡が付いています。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/372513-disneyland-update-exciting-openings-maintenance-concerns-holiday-crush-pin-rules/" rel="noreferrer">二次資料 · MiceChat「Disneyland Update」2023年11月13日 ↗</a><a class="source" href="https://seadict.dbstory.jp/tropical-hideaway/" rel="noreferrer">二次資料 · S.E.A.大百科「トロピカル・ハイダウェイ」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#lens">望遠鏡のレンズをめぐる手紙</a>
+  <span class="relation">差出人</span>
+  <p>アヤが木の上の家の娘に望遠鏡のレンズについて書き送りました。</p>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/adventureland-treehouse-combines-legacy-elements-and-new-innovations/" rel="noreferrer">公式資料 · D23「Adventureland Treehouse Combines Legacy Elements and New Innovations」2023年11月7日 ↗</a><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="treehouse" tabindex="-1">
+  <div class="record">
+  <small>施設　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>アドベンチャーランド・ツリーハウス</h2>
+  <p>木の上の観測室に、小さな樽で組み立てた望遠鏡があります。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-treehouse">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#lens">望遠鏡のレンズをめぐる手紙</a>
+  <span class="relation">観測室</span>
+  <p>一家の娘の机に、望遠鏡のレンズを贈った学会員の手紙があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/adventureland-treehouse-combines-legacy-elements-and-new-innovations/" rel="noreferrer">公式資料 · D23「Adventureland Treehouse Combines Legacy Elements and New Innovations」2023年11月7日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="lens" tabindex="-1">
+  <div class="record">
+  <small>資料・品物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>望遠鏡のレンズをめぐる手紙</h2>
+  <p>机に残された通信。書面には、レンズの送り先と預かり手の名が記されています。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-lens">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#aya">アヤ・コアメ＝ボーシエル</a>
+  <span class="relation">差出人</span>
+  <p>アヤが木の上の家の娘に望遠鏡のレンズについて書き送りました。</p>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/adventureland-treehouse-combines-legacy-elements-and-new-innovations/" rel="noreferrer">公式資料 · D23「Adventureland Treehouse Combines Legacy Elements and New Innovations」2023年11月7日 ↗</a><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#treehouse">アドベンチャーランド・ツリーハウス</a>
+  <span class="relation">観測室</span>
+  <p>一家の娘の机に、望遠鏡のレンズを贈った学会員の手紙があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://d23.com/adventureland-treehouse-combines-legacy-elements-and-new-innovations/" rel="noreferrer">公式資料 · D23「Adventureland Treehouse Combines Legacy Elements and New Innovations」2023年11月7日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">送り先</span>
+  <p>手紙にあるレンズの送り先はコン博士の事務所です。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#alberta">アルバータ・フォールズ</a>
+  <span class="relation">預かり手</span>
+  <p>新しいレンズを預かる人物としてアルバータが登場します。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a><a class="source" href="https://www.micechat.com/372513-disneyland-update-exciting-openings-maintenance-concerns-holiday-crush-pin-rules/" rel="noreferrer">二次資料 · MiceChat「Disneyland Update」2023年11月13日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="kon" tabindex="-1">
+  <div class="record">
+  <small>人物　カリフォルニア ディズニーランド・リゾート・ウォルト・ディズニー・ワールド</small>
+  <h2>コン・チュウノスケ博士</h2>
+  <p>日本の昆虫学者。1933年にカサイ川を旅し、1938年にはナイル川をさかのぼりました。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#paddles"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-kon">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#hideaway">ザ・トロピカル・ハイドアウェイ</a>
+  <span class="relation">カサイ川</span>
+  <p>銘板にコン博士の名とカサイ川、1933年の年号があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://seadict.dbstory.jp/tropical-hideaway/" rel="noreferrer">二次資料 · S.E.A.大百科「トロピカル・ハイダウェイ」 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#lens">望遠鏡のレンズをめぐる手紙</a>
+  <span class="relation">送り先</span>
+  <p>手紙にあるレンズの送り先はコン博士の事務所です。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#sea">S.E.A.（探険家・冒険家学会）</a>
+  <span class="relation">会員</span>
+  <p>ナイル川を旅した二博士のうち、日本の昆虫学者コン博士は学会員です。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#nile">メコン・メイデン号のナイル川遠征</a>
+  <span class="relation">昆虫学者</span>
+  <p>コン博士は1938年、メコン・メイデン号でナイル川をさかのぼりました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#journal">ナイル川遠征の野帳</a>
+  <span class="relation">共同記録</span>
+  <p>コン博士はモス博士と一冊の野帳を使いました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#alberta">アルバータ・フォールズ</a>
+  <span class="relation">招待</span>
+  <p>コン博士の荷物に刷られた学会の紋章に気づいたアルバータが、博士を船旅に誘いました。</p>
+  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="nile" tabindex="-1">
+  <div class="record">
+  <small>出来事　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>メコン・メイデン号のナイル川遠征</h2>
+  <p>1938年の船旅。カバに行く手を阻まれ、岸ではクロサイに追われました。</p>
+  <a class="article" href="bgs-sea.html#history"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-nile">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">昆虫学者</span>
+  <p>コン博士は1938年、メコン・メイデン号でナイル川をさかのぼりました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#moss">レナード・モス博士</a>
+  <span class="relation">植物学者</span>
+  <p>植物学者モス博士も同じ船でナイル川を旅しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#journal">ナイル川遠征の野帳</a>
+  <span class="relation">紛失</span>
+  <p>遠征隊が岸でクロサイに追われた際に野帳が失われました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="moss" tabindex="-1">
+  <div class="record">
+  <small>人物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>レナード・モス博士</h2>
+  <p>ナイル川を旅した植物学者。昆虫学者のコン博士と発見を書き留めました。</p>
+  <a class="article" href="bgs-sea.html#history"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-moss">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#nile">メコン・メイデン号のナイル川遠征</a>
+  <span class="relation">植物学者</span>
+  <p>植物学者モス博士も同じ船でナイル川を旅しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#journal">ナイル川遠征の野帳</a>
+  <span class="relation">共同記録</span>
+  <p>モス博士はコン博士とともに発見を書き留めました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="journal" tabindex="-1">
+  <div class="record">
+  <small>資料・品物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>ナイル川遠征の野帳</h2>
+  <p>二人の科学者の覚え書きやスケッチが残る一冊。遠征中に行方知れずになりました。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-journal">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">共同記録</span>
+  <p>コン博士はモス博士と一冊の野帳を使いました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#moss">レナード・モス博士</a>
+  <span class="relation">共同記録</span>
+  <p>モス博士はコン博士とともに発見を書き留めました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#nile">メコン・メイデン号のナイル川遠征</a>
+  <span class="relation">紛失</span>
+  <p>遠征隊が岸でクロサイに追われた際に野帳が失われました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#sam">トレーダー・サム</a>
+  <span class="relation">拾得</span>
+  <p>サムは拾った野帳のスケッチや覚え書きから飲み物の着想を得ました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="sam" tabindex="-1">
+  <div class="record">
+  <small>人物　カリフォルニア ディズニーランド・リゾート</small>
+  <h2>トレーダー・サム</h2>
+  <p>川の旅で失われた野帳を拾い、新たな飲み物を思いつきました。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-sam">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#journal">ナイル川遠征の野帳</a>
+  <span class="relation">拾得</span>
+  <p>サムは拾った野帳のスケッチや覚え書きから飲み物の着想を得ました。</p>
+  <details><summary>出典</summary><a class="source" href="https://disneyparksblog.com/dlr/drinks-and-mugs-at-trader-sams-enchanted-tiki-bar-disneyland/" rel="noreferrer">公式資料 · Disney Parks Blog「Trader Sam’s Enchanted Tiki Bar at Disneyland Resort」2026年5月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="alberta" tabindex="-1">
+  <div class="record">
+  <small>人物　ウォルト・ディズニー・ワールド・カリフォルニア ディズニーランド・リゾート</small>
+  <h2>アルバータ・フォールズ</h2>
+  <p>祖父から会社を継いで観光船事業を始め、本部に食堂を開きました。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-alberta">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#lens">望遠鏡のレンズをめぐる手紙</a>
+  <span class="relation">預かり手</span>
+  <p>新しいレンズを預かる人物としてアルバータが登場します。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.micechat.com/373264-disneyland-adventureland-treehouse-photos-history/" rel="noreferrer">二次資料 · MiceChat「Disneyland’s Adventureland Treehouse」2023年11月26日 ↗</a><a class="source" href="https://www.micechat.com/372513-disneyland-update-exciting-openings-maintenance-concerns-holiday-crush-pin-rules/" rel="noreferrer">二次資料 · MiceChat「Disneyland Update」2023年11月13日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#falls">アルバート・フォールズ博士</a>
+  <span class="relation">祖父と孫娘</span>
+  <p>博士の死後、孫娘アルバータが貨物事業を継ぎました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#canteen">スキッパー・キャンティーン</a>
+  <span class="relation">開店</span>
+  <p>アルバータは観光船の事業を始めたのち、会社の本部に食堂を開きました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#kon">コン・チュウノスケ博士</a>
+  <span class="relation">招待</span>
+  <p>コン博士の荷物に刷られた学会の紋章に気づいたアルバータが、博士を船旅に誘いました。</p>
+  <details><summary>出典</summary><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="falls" tabindex="-1">
+  <div class="record">
+  <small>人物　ウォルト・ディズニー・ワールド・カリフォルニア ディズニーランド・リゾート</small>
+  <h2>アルバート・フォールズ博士</h2>
+  <p>学会員で、河川を利用した貨物輸送を手がけた会社の創設者です。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+<a class="article" href="bgs-sea.html#paddles"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-falls">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#alberta">アルバータ・フォールズ</a>
+  <span class="relation">祖父と孫娘</span>
+  <p>博士の死後、孫娘アルバータが貨物事業を継ぎました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#navigation">ジャングル・ナビゲーション・カンパニー</a>
+  <span class="relation">創設</span>
+  <p>フロリダの食堂に伝わる創業の物語では、博士が貨物を運ぶ会社を設立しました。</p>
+  <details><summary>出典</summary><a class="source" href="https://secure.cdn3.wdpromedia.com/media/dvc/languagespecific/eng/member/justformembers/disneyfilesmagazine/2017/Disney-Files-2017-fall.pdf#page=28" rel="noreferrer">公式資料 · Disney Vacation Club『Disney Files』2017年秋号、Jim Korkis「The SEAcret History of S.E.A.」27–28頁 ↗</a><a class="source" href="https://attractionsmagazine.com/disney-imagineers-exclusive-details-jungle-cruise-changes/" rel="noreferrer">二次資料 · Attractions Magazine「Q&amp;A: Disney Imagineers share exclusive details about updates coming to the Jungle Cruise」2021年3月19日 ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="magellans" tabindex="-1">
+  <div class="record">
+  <small>施設　東京ディズニーシー</small>
+  <h2>マゼランズ</h2>
+  <p>地球儀の下で会員たちが食事をともにした、要塞のレストランです。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-magellans">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#fortress">フォートレス・エクスプロレーション</a>
+  <span class="relation">食堂</span>
+  <p>要塞のドームの下に学会員の集う食堂があります。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/190902/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ 開園18周年特集（2019年9月2日） ↗</a><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/200821/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「アートでめぐる東京ディズニーシー」第5弾（2020年8月21日） ↗</a></details>
+</li><li>
+  <a class="neighbor" href="#globe">マゼランズの地球儀</a>
+  <span class="relation">台座</span>
+  <p>地球儀の台座には4匹のタツノオトシゴが絡み合っています。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/200821/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「アートでめぐる東京ディズニーシー」第5弾（2020年8月21日） ↗</a></details>
+</li></ul>
+  </div>
+  <a href="#directory" class="back">ほかの項目を選ぶ</a>
+</article><article id="globe" tabindex="-1">
+  <div class="record">
+  <small>資料・品物　東京ディズニーシー</small>
+  <h2>マゼランズの地球儀</h2>
+  <p>16世紀の世界を表した直径4メートルの地球儀。台座に4匹のタツノオトシゴが絡み合います。</p>
+  <a class="article" href="bgs-sea.html#installations"><b>S14</b> S.E.A. Archives →</a>
+  <a class="cross" href="archives.html#entry-globe">資料室で見る →</a>
+  </div>
+  <div class="links">
+  <h3>直接のつながり</h3>
+  <ul><li>
+  <a class="neighbor" href="#magellans">マゼランズ</a>
+  <span class="relation">台座</span>
+  <p>地球儀の台座には4匹のタツノオトシゴが絡み合っています。</p>
+  <details><summary>出典</summary><a class="source" href="https://www.tokyodisneyresort.jp/tdrblog/detail/200821/" rel="noreferrer">公式資料 · 東京ディズニーリゾート・ブログ「アートでめぐる東京ディズニーシー」第5弾（2020年8月21日） ↗</a></details>
 </li></ul>
   </div>
   <a href="#directory" class="back">ほかの項目を選ぶ</a>

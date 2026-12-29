@@ -5,7 +5,7 @@ Card prose/media remain authored in index.html. Edit the park, order and basic t
 then run python scripts/build_archive.py and commit the JSON and changed HTML.
 """
 import argparse
-from reader_tools import WINDOW, dated_card, revision_label, tools as reader_tools, updated
+from reader_tools import reference_list, WINDOW, dated_card, revision_label, tools as reader_tools, updated
 from html import escape, unescape
 import json
 from pathlib import Path
@@ -199,6 +199,10 @@ def render_archive_article(source, group, position):
     key = articles[position]['id'].removesuffix('-card')
     source = re.sub(r'<span>Reading · (\d+) min</span>',
                     r'<span lang="ja">読了目安 · \1分</span>', source, count=1)
+    if items := reference_list(key):
+        def replace_list(match):
+            return re.sub(r'<ol>.*?</ol>', lambda _: f'<ol>\n      {items}\n    </ol>', match[0], flags=re.S)
+        source = ARTICLE_SOURCES.sub(replace_list, source)
     source = ARTICLE_SOURCES.sub(format_sources, source)
     related = re.search(r'<nav class="related-records"(?: id="related-records")? aria-label=', source)
     if related:

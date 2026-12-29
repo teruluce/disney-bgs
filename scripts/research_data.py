@@ -9,6 +9,7 @@ from build_archive import ROOT, load_order
 
 KINDS = ('人物', '組織', '施設', '船舶', '出来事', '資料・品物', '動物')
 PARKS = {'tdl': '東京ディズニーランド', 'tds': '東京ディズニーシー',
+         'dlr': 'カリフォルニア ディズニーランド・リゾート',
          'hk': '香港ディズニーランド', 'wdw': 'ウォルト・ディズニー・ワールド'}
 GROUPS = {**PARKS, 'history': '世界のパーク'}
 
@@ -49,6 +50,8 @@ def validate(data, articles):
         if not re.fullmatch('[a-z][a-z0-9-]*', key):
             raise ValueError(f'Invalid ID: {key}')
     for key, source in sources.items():
+        if 'checked' in source:
+            date.fromisoformat(source['checked'])
         url = urlsplit(source['url'])
         if url.scheme != 'https' or not url.hostname or not source['title'].strip():
             raise ValueError(f'Invalid reference: {key}')

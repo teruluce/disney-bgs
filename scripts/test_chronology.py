@@ -4,7 +4,7 @@ import unittest
 
 from build_archive import ROOT, BASE_URL, CARD
 from chronology import load_events, TRACKS, STATUS
-from reader_tools import NOTES, recent
+from reader_tools import NOTES, SOURCES, recent, reference_list
 from research_data import load
 
 
@@ -45,6 +45,44 @@ class IndexTests(unittest.TestCase):
         for track in TRACKS:
             years = [e['date'][:4] for e in self.events if e['track'] == track]
             self.assertEqual(years, sorted(years))
+
+    def test_sea_references(self):
+        note = NOTES['sea']
+        article = (ROOT / 'bgs-sea.html').read_text()
+        archive = (ROOT / 'archives.html').read_text()
+        bibliography = reference_list('sea')
+        self.assertTrue(bibliography)
+        self.assertIn(bibliography, article)
+        self.assertIn(bibliography, archive)
+        urls = [SOURCES[key]['url'] for key in note['references']]
+        self.assertEqual(len(urls), len(set(urls)))
+        self.assertEqual(set(note['citations']), {a for a, _ in note['points']})
+        for i, (anchor, _) in enumerate(note['points'], 1):
+            footnote = article.split(f'id="ref-{i}"')[1].split('</li>')[0]
+            self.assertIn(f'href="#{anchor}"', footnote)
+            self.assertTrue(note['citations'][anchor])
+            for key in note['citations'][anchor]:
+                self.assertIn(key, note['references'])
+                self.assertIn(SOURCES[key]['url'], footnote)
+
+    def test_sea_chronology(self):
+        sea = {e['id']: e for e in self.events if e['key'] == 'sea'}
+        article = (ROOT / 'bgs-sea.html').read_text()
+        self.assertEqual(sea['fic-1538']['date'], '1538年8月12日')
+        self.assertEqual(sea['fic-1938-nile']['park'], 'dlr')
+        self.assertEqual(sea['fic-1938-nile']['record'], 'sea')
+        self.assertEqual(sea['chg-2026-hazel']['track'], 'facilities')
+        self.assertEqual(sea['chg-2026-notebook']['type'], '公式発表')
+        for uid, event in sea.items():
+            self.assertTrue(event.get('sources'), uid)
+            self.assertTrue(set(event['sources']) <= NOTES['sea']['references'].keys(), uid)
+            if uid.startswith(('fic-', 'paddle-')):
+                self.assertEqual(event['track'], 'fictional')
+                anchor = event['chapter'].split('#')[1]
+                chapter = article.split(f'id="{anchor}"')[1].split('</section>')[0]
+                self.assertIn(event['date'], chapter, uid)
+        self.assertEqual({e['date'] for uid, e in sea.items() if uid.startswith('paddle-')},
+                         set(re.findall(r'<td>([0-9]{4}年)</td>', article.split('id="paddles"')[1].split('</section>')[0])))
 
     def test_index_and_new(self):
         self.assertTrue(recent('2026-11-25', '2026-12-25'))

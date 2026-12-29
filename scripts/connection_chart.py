@@ -1,7 +1,16 @@
-"""Typeset the illustrated plate. Coordinates are in an 1800 x 1130 view box."""
+"""Typeset the illustrated plate. Coordinates are in an 1800 x 1570 view box."""
 from html import escape
 
+# Keep the original plate intact below the additional expedition records.
+TOP = 440
+HEIGHT = 1130 + TOP
 POSITIONS = {
+    'jewel': (145, -155), 'hazel': (365, -215), 'timeskipper': (215, -365),
+    'hideaway': (605, -285), 'aya': (855, -365), 'treehouse': (1430, -370),
+    'lens': (1110, -310), 'alberta': (1605, -155), 'falls': (1630, 30),
+    'kon': (850, -165), 'nile': (1070, -110), 'moss': (1330, -80),
+    'journal': (1155, -225), 'sam': (1400, -240),
+    'magellans': (465, 42), 'globe': (152, 38),
     'sea': (870, 505), 'fortress': (473, 196), 'galleon': (175, 230),
     'falco': (1170, 329), 'museum': (1190, 120), 'exhibition': (885, 80),
     'aletta': (1550, 353), 'fly': (1540, 163), 'mystic': (514, 409),
@@ -25,7 +34,11 @@ CAPTIONS = {
     'hightower': 'Harrison Hightower III', 'endicott': 'Cornelius Endicott III',
     'disappearance': '1899. 12. 31', 'sea': '探険家・冒険家学会',
 }
-BENDS = {('mystic', 'hightower'): -.83, ('sea', 'canteen'): -.18,
+BENDS = {('hightower', 'hazel'): .27, ('hightower', 'jewel'): .63,
+         ('sea', 'hazel'): .2, ('sea', 'kon'): .43,
+         ('lens', 'alberta'): -.59, ('sam', 'journal'): -.25,
+         ('alberta', 'canteen'): -.72, ('falls', 'navigation'): .09,
+         ('mystic', 'hightower'): -.83, ('sea', 'canteen'): -.18,
          ('sea', 'mystic'): .15, ('sea', 'falco'): -.16}
 
 
@@ -56,6 +69,6 @@ def chart(data):
         if caption:
             body += f'<small>{escape(caption)}</small>'
         nodes.append(f'''<a href="#{key}" class="{style}" aria-label="{escape(record['name'])}"
-  style="left:{x/18:.3f}%;top:{y/11.3:.3f}%">{body}</a>''')
-    return ('<svg viewBox="0 0 1800 1130" aria-hidden="true">' +
+  style="left:{x/18:.3f}%;top:{(y + TOP) * 100 / HEIGHT:.3f}%">{body}</a>''')
+    return (f'<svg viewBox="0 {-TOP} 1800 {HEIGHT}" aria-hidden="true">' +
             '\n'.join(lines) + '</svg>\n' + '\n'.join(nodes))

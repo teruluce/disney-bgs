@@ -10,7 +10,7 @@
   const url = new URL(location.href);
   const normalize = text => text.normalize('NFKC').toLowerCase().trim();
   const labels = {tdl:'東京ディズニーランド', tds:'東京ディズニーシー', hk:'香港ディズニーランド',
-    wdw:'ウォルト・ディズニー・ワールド', dlr:'カリフォルニア ディズニーランド',
+    wdw:'ウォルト・ディズニー・ワールド', dlr:'カリフォルニア ディズニーランド・リゾート',
     closed:'終了済み', updated:'変更済み', scheduled:'予定'};
   let current;
 

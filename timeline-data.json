@@ -2,14 +2,19 @@
   {
     "id": "fic-1538",
     "track": "fictional",
-    "date": "1538年",
+    "date": "1538年8月12日",
     "park": "tds",
     "area": "メディテレーニアンハーバー",
     "entity": "出来事",
     "title": "S.E.A.の設立",
-    "text": "ポルト・パラディーゾの要塞で、探険家・冒険家学会が誕生します。",
+    "text": "船乗り、科学者、発明家、芸術家たちが学会を結成。最古の拠点として知られるのがポルト・パラディーゾの要塞です。",
     "chapter": "sea#history",
-    "record": "sea"
+    "record": "sea",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-fall",
+      "society"
+    ]
   },
   {
     "id": "fic-1815",
@@ -33,7 +38,46 @@
     "title": "カメリア・ファルコの遠征",
     "text": "木製のパドルに、カメリア・ファルコの名とザンベジ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "falco",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
+  },
+  {
+    "id": "fic-1850-falco",
+    "track": "fictional",
+    "date": "1850年",
+    "park": "tds",
+    "area": "メディテレーニアンハーバー",
+    "entity": "人物",
+    "title": "カメリア・ファルコが館長職を継承",
+    "text": "父チェッリーノから博物館を引き継ぎました。年次は二次資料に基づきます。",
+    "chapter": "sea#history",
+    "record": "falco",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "flight",
+      "falco-years"
+    ]
+  },
+  {
+    "id": "fic-1851-falco",
+    "track": "fictional",
+    "date": "1851年",
+    "park": "tds",
+    "area": "メディテレーニアンハーバー",
+    "entity": "人物",
+    "title": "カメリア・ファルコが学会に入会",
+    "text": "学会初の女性会員となりました。年次は二次資料に基づきます。",
+    "chapter": "sea#history",
+    "record": "falco",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "flight",
+      "falco-years"
+    ]
   },
   {
     "id": "paddle-1870",
@@ -45,7 +89,12 @@
     "title": "バーナバス・T・ブリオンの遠征",
     "text": "木製のパドルに、バーナバス・T・ブリオンの名とコロラド川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "paddle-1872",
@@ -57,7 +106,12 @@
     "title": "ハリソン・ハイタワー三世の遠征",
     "text": "木製のパドルに、ハリソン・ハイタワー三世の名と長江を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hightower",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "paddle-1874",
@@ -69,7 +123,28 @@
     "title": "ヘンリー・ミスティック卿の遠征",
     "text": "木製のパドルに、ヘンリー・ミスティック卿の名とガンジス川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "mystic",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
+  },
+  {
+    "id": "fic-1881-hazel",
+    "track": "fictional",
+    "date": "1881年4月1日",
+    "park": "dlr",
+    "area": "フロンティアランド",
+    "entity": "人物",
+    "title": "ヘイゼルの誕生",
+    "text": "ハリソン・ハイタワー三世の娘がエジプトで生まれました。生年月日と出生地は本人の手紙に残ります。",
+    "chapter": "sea#history",
+    "record": "hazel",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "hazel"
+    ]
   },
   {
     "id": "paddle-1882",
@@ -81,7 +156,28 @@
     "title": "ジェイソン・チャンドラーの遠征",
     "text": "木製のパドルに、ジェイソン・チャンドラーの名とエラホ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
+  },
+  {
+    "id": "fic-1886-jewel",
+    "track": "fictional",
+    "date": "1886年",
+    "park": "dlr",
+    "area": "フロンティアランド",
+    "entity": "資料・品物",
+    "title": "レインボー・リッジに戻った宝石",
+    "text": "ハイタワー三世が持ち去ったリッジ・ジュエルを、時を越えて旅した娘が町に返しました。",
+    "chapter": "sea#history",
+    "record": "jewel",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "hazel"
+    ]
   },
   {
     "id": "fic-1892",
@@ -96,6 +192,56 @@
     "record": "hotel"
   },
   {
+    "id": "fic-1896-manor",
+    "track": "fictional",
+    "date": "1896年",
+    "park": "hk",
+    "area": "ミスティック・ポイント",
+    "entity": "施設",
+    "title": "ミスティック・マナーの開館",
+    "text": "屋敷の白黒写真が開館当時の様子を伝えます。",
+    "chapter": "sea#history",
+    "record": "manor",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-fall"
+    ]
+  },
+  {
+    "id": "paddle-1899",
+    "track": "fictional",
+    "date": "1899年",
+    "park": "dlr",
+    "area": "ザ・トロピカル・ハイドアウェイ",
+    "entity": "人物",
+    "title": "メアリー・オーシャニア船長の遠征",
+    "text": "木製のパドルに、メアリー・オーシャニア船長の名とオリノコ川を旅した年が刻まれています。",
+    "chapter": "sea#paddles",
+    "record": "captain",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
+  },
+  {
+    "id": "fic-1899-manor",
+    "track": "fictional",
+    "date": "1899年",
+    "park": "hk",
+    "area": "ミスティック・ポイント",
+    "entity": "資料・品物",
+    "title": "学会員の集合肖像画",
+    "text": "ミスティック卿やハイタワー三世の姿が並びます。赤い幕にはこの年が記されています。",
+    "chapter": "sea#installations",
+    "record": "portrait",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-fall",
+      "portrait"
+    ]
+  },
+  {
     "id": "fic-1899",
     "track": "fictional",
     "date": "1899年12月31日",
@@ -108,18 +254,6 @@
     "record": "disappearance"
   },
   {
-    "id": "paddle-1899",
-    "track": "fictional",
-    "date": "1899年",
-    "park": "dlr",
-    "area": "ザ・トロピカル・ハイドアウェイ",
-    "entity": "人物",
-    "title": "メアリー・オーシャニア船長の遠征",
-    "text": "木製のパドルに、メアリー・オーシャニア船長の名とオリノコ川を旅した年が刻まれています。",
-    "chapter": "sea#paddles",
-    "record": ""
-  },
-  {
     "id": "paddle-1900",
     "track": "fictional",
     "date": "1900年",
@@ -129,7 +263,12 @@
     "title": "メリウェザー・A・プレジャーの遠征",
     "text": "木製のパドルに、メリウェザー・A・プレジャーの名とキシミー川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "paddle-1903",
@@ -141,7 +280,12 @@
     "title": "アルバート・フォールズ博士の遠征",
     "text": "木製のパドルに、アルバート・フォールズ博士の名とムベイ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "falls",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "paddle-1904",
@@ -153,7 +297,12 @@
     "title": "R・ブラウアーヒメル教授の遠征",
     "text": "木製のパドルに、R・ブラウアーヒメル教授の名とウカヤリ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "paddle-1906",
@@ -165,7 +314,29 @@
     "title": "J・L・バテリスタ博士の遠征",
     "text": "木製のパドルに、J・L・バテリスタ博士の名とコンゴ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
+  },
+  {
+    "id": "fic-1908-manor",
+    "track": "fictional",
+    "date": "1908年",
+    "park": "hk",
+    "area": "ミスティック・ポイント",
+    "entity": "施設",
+    "title": "ミスティック・ポイントの来訪者",
+    "text": "ミスティック卿の屋敷で人々が世界各地の収集品を見学します。",
+    "chapter": "sea#history",
+    "record": "manor",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-spring",
+      "mystic-manor"
+    ]
   },
   {
     "id": "paddle-1910",
@@ -177,7 +348,12 @@
     "title": "サンゴ・シオの遠征",
     "text": "木製のパドルに、サンゴ・シオの名とアマゾン川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "fic-1912",
@@ -213,7 +389,12 @@
     "title": "シェフ・タンダジの遠征",
     "text": "木製のパドルに、シェフ・タンダジの名とイラワジ川を旅した年が刻まれています。",
     "chapter": "sea#paddles",
-    "record": ""
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles",
+      "paddle-photos"
+    ]
   },
   {
     "id": "fic-1927-jnc",
@@ -228,16 +409,52 @@
     "record": "cruise"
   },
   {
+    "id": "paddle-1933",
+    "track": "fictional",
+    "date": "1933年",
+    "park": "dlr",
+    "area": "ザ・トロピカル・ハイドアウェイ",
+    "entity": "人物",
+    "title": "コン・チュウノスケ博士の遠征",
+    "text": "コン・チュウノスケ博士がカサイ川を旅しました。年代はパドルの銘板に残る遠征年です。",
+    "chapter": "sea#paddles",
+    "record": "kon",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles"
+    ]
+  },
+  {
+    "id": "paddle-1934",
+    "track": "fictional",
+    "date": "1934年",
+    "park": "dlr",
+    "area": "ザ・トロピカル・ハイドアウェイ",
+    "entity": "人物",
+    "title": "アヤ・コアメ＝ボーシエルの遠征",
+    "text": "アヤ・コアメ＝ボーシエルがバンダマ川を旅しました。年代はパドルの銘板に残る遠征年です。",
+    "chapter": "sea#paddles",
+    "record": "aya",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "paddles"
+    ]
+  },
+  {
     "id": "fic-1938-nile",
     "track": "fictional",
     "date": "1938年",
-    "park": "tdl",
-    "area": "アドベンチャーランド",
+    "park": "dlr",
+    "area": "ディズニーランド・ホテル／トレーダー・サムズ",
     "entity": "人物",
     "title": "メコン・メイデン号の旅",
-    "text": "昆虫学者コン・チュウノスケ博士と植物学者レナード・モス博士がナイル川を旅します。",
+    "text": "ナイル川をさかのぼるコン博士とモス博士が一冊の野帳に発見を記しました。岸で失われた野帳を拾ったのはトレーダー・サムです。",
     "chapter": "sea#history",
-    "record": "cruise"
+    "record": "sea",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "notebook"
+    ]
   },
   {
     "id": "tdr-1983",
@@ -254,14 +471,18 @@
   {
     "id": "fac-1989",
     "track": "facilities",
-    "date": "1989年",
+    "date": "1989年5月1日",
     "park": "wdw",
     "area": "プレジャー・アイランド",
     "entity": "施設",
     "title": "アドベンチャーズ・クラブ開業",
     "text": "冒険家たちの社交場がフロリダに誕生しました。",
     "chapter": "sea#behind",
-    "record": ""
+    "record": "",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "club"
+    ]
   },
   {
     "id": "tdr-1992",
@@ -288,6 +509,23 @@
     "record": ""
   },
   {
+    "id": "fac-2001-fortress",
+    "track": "facilities",
+    "date": "2001年9月4日",
+    "park": "tds",
+    "area": "メディテレーニアンハーバー",
+    "entity": "施設",
+    "title": "フォートレス・エクスプロレーション開業",
+    "text": "東京ディズニーシーの要塞に学会が初めて姿を現しました。",
+    "chapter": "sea#behind",
+    "record": "fortress",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-fall",
+      "fort-date"
+    ]
+  },
+  {
     "id": "fac-2006-tot",
     "track": "facilities",
     "date": "2006年9月4日",
@@ -300,6 +538,25 @@
     "record": "hotel"
   },
   {
+    "id": "chg-2008-club",
+    "track": "facilities",
+    "date": "2008年9月27日",
+    "park": "wdw",
+    "area": "プレジャー・アイランド",
+    "entity": "施設",
+    "title": "アドベンチャーズ・クラブ閉店",
+    "text": "冒険家の旅の品々を飾った社交場が閉店。後年、香港の開発で調度品の再利用が検討されます。",
+    "chapter": "sea#behind",
+    "record": "",
+    "status": "closed",
+    "category": "飲食施設",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "club",
+      "files-spring"
+    ]
+  },
+  {
     "id": "fac-2013",
     "track": "facilities",
     "date": "2013年",
@@ -309,7 +566,31 @@
     "title": "ミスティック・マナー開業",
     "text": "香港にミスティック・マナーとエクスプローラーズ・クラブ・レストランが誕生しました。",
     "chapter": "sea#behind",
-    "record": "manor"
+    "record": "manor",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-spring",
+      "history"
+    ]
+  },
+  {
+    "id": "chg-2013-mine",
+    "track": "facilities",
+    "date": "2013年",
+    "park": "wdw",
+    "area": "マジック・キングダム",
+    "entity": "施設",
+    "title": "鉱山の待ち列に学会員の物語が加わる",
+    "text": "フロリダのビッグサンダー・マウンテンで、ブリオンとチャンドラーの関係が描かれました。",
+    "chapter": "sea#behind",
+    "record": "sea",
+    "status": "updated",
+    "category": "物語の追加",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "history",
+      "warning"
+    ]
   },
   {
     "id": "fac-2015",
@@ -321,7 +602,12 @@
     "title": "スキッパー・キャンティーン開業",
     "text": "学会の秘密の会議室が物語に加わりました。",
     "chapter": "sea#behind",
-    "record": "canteen"
+    "record": "canteen",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "skipper",
+      "history"
+    ]
   },
   {
     "id": "chg-2016-stormrider",
@@ -354,6 +640,40 @@
     "photo": ""
   },
   {
+    "id": "fac-2017-falls",
+    "track": "facilities",
+    "date": "2017年",
+    "park": "wdw",
+    "area": "タイフーン・ラグーン",
+    "entity": "施設",
+    "title": "ミス・アドベンチャー・フォールズ開業",
+    "text": "オーシャニア船長の冒険をたどる水上アトラクションが開業しました。",
+    "chapter": "sea#behind",
+    "record": "captain",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "files-fall",
+      "history"
+    ]
+  },
+  {
+    "id": "fac-2018-hideaway",
+    "track": "facilities",
+    "date": "2018年12月21日",
+    "park": "dlr",
+    "area": "アドベンチャーランド",
+    "entity": "施設",
+    "title": "ザ・トロピカル・ハイドアウェイ開業",
+    "text": "カリフォルニアに川沿いの店が開業。学会員をたたえるパドルはその後も加わりました。",
+    "chapter": "sea#behind",
+    "record": "hideaway",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "hideaway",
+      "paddles"
+    ]
+  },
+  {
     "id": "fac-2019-soaring",
     "track": "facilities",
     "date": "2019年7月23日",
@@ -364,6 +684,81 @@
     "text": "東京版の空の旅は、夕暮れの東京と富士山を経て東京ディズニーシーの上空へと帰ってきます。",
     "chapter": "soarin#worldwide",
     "record": "museum"
+  },
+  {
+    "id": "chg-2021-kon",
+    "track": "facilities",
+    "date": "2021年",
+    "park": "dlr",
+    "area": "アドベンチャーランド",
+    "entity": "人物",
+    "title": "ジャングルクルーズにコン博士が登場",
+    "text": "カリフォルニアとフロリダで新たに展開された船旅に、日本の昆虫学者が加わりました。",
+    "chapter": "sea#behind",
+    "record": "kon",
+    "status": "updated",
+    "category": "物語の追加",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "jungle-interview",
+      "letter"
+    ]
+  },
+  {
+    "id": "chg-2023-treehouse",
+    "track": "facilities",
+    "date": "2023年11月10日",
+    "park": "dlr",
+    "area": "アドベンチャーランド",
+    "entity": "施設",
+    "title": "ツリーハウスの新装公開",
+    "text": "木の上の観測室に、学会員から届いた望遠鏡のレンズと手紙が登場しました。",
+    "chapter": "sea#behind",
+    "record": "treehouse",
+    "status": "updated",
+    "category": "展示",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "treehouse",
+      "letter"
+    ]
+  },
+  {
+    "id": "chg-2023-aya",
+    "track": "facilities",
+    "date": "2023年11月13日",
+    "park": "dlr",
+    "area": "アドベンチャーランド",
+    "entity": "資料・品物",
+    "title": "アヤのパドルの取材記録",
+    "text": "ザ・トロピカル・ハイドアウェイで望遠鏡付きのパドルが撮影されました。日付は現地記事の公開日で、設置日は不明です。",
+    "chapter": "sea#behind",
+    "record": "aya",
+    "status": "updated",
+    "category": "展示記録",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "telescope",
+      "paddles"
+    ]
+  },
+  {
+    "id": "chg-2026-notebook",
+    "track": "facilities",
+    "date": "2026年5月19日",
+    "park": "dlr",
+    "area": "ディズニーランド・ホテル／トレーダー・サムズ",
+    "entity": "出来事",
+    "title": "失われた野帳の物語を公開",
+    "text": "ディズニーがトレーダー・サムと二博士の野帳のつながりを紹介しました。物語の舞台は1938年のナイル川です。",
+    "chapter": "sea#behind",
+    "record": "journal",
+    "status": "updated",
+    "category": "公式発表",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "notebook"
+    ]
   },
   {
     "id": "chg-2026-aquatopia",
@@ -383,16 +778,40 @@
   {
     "id": "chg-2026-hazel",
     "track": "facilities",
-    "date": "2026年10月",
+    "date": "2026年10月20日",
     "park": "dlr",
     "area": "アドベンチャーランド",
     "entity": "人物",
     "title": "ヘイゼルのパドルが仲間入り",
-    "text": "ザ・トロピカル・ハイドアウェイに並ぶ探険家たちのパドルの右端に、ヘイゼル・ハイタワーの一本が加わりました。",
+    "text": "学会員として紹介されたヘイゼル。ザ・トロピカル・ハイドアウェイでは懐中時計の付いた一本が同日の現地写真に残ります。日付は紹介記事の公開日です。パドルの設置日は不明です。",
     "chapter": "sea#behind",
-    "record": "sea",
+    "record": "hazel",
     "status": "updated",
-    "category": "展示"
+    "category": "展示記録",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "hazel",
+      "ticket"
+    ]
+  },
+  {
+    "id": "chg-2026-jewel",
+    "track": "facilities",
+    "date": "2026年10月20日",
+    "park": "dlr",
+    "area": "フロンティアランド",
+    "entity": "資料・品物",
+    "title": "リッジ・ジュエルの期間限定展示開始",
+    "text": "チケットブースでの展示が始まり、記念チケットも数量限定で用意されました。終了日は不明です。",
+    "chapter": "sea#behind",
+    "record": "jewel",
+    "status": "updated",
+    "category": "展示",
+    "articleChecked": "2026-12-29",
+    "sources": [
+      "hazel",
+      "ticket"
+    ]
   },
   {
     "id": "chg-2027-electricalparade",

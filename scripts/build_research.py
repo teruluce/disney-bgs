@@ -2,7 +2,7 @@
 import argparse
 from connection_chart import chart
 from chronology import load_events, catalogue, chronology
-from reader_tools import WINDOW, updated
+from reader_tools import NOTES, WINDOW, reference_list, updated
 import re
 from html import escape as esc
 import json
@@ -148,30 +148,35 @@ def archives(data, articles, events):
         references = article['references']
         kind = '参考文献・出典' if references else '出典未確認'
         note = f'{len(references)}件' if references else kind
-        refs = ''.join(f'<li>{esc(item)}</li>' for item in references)
+        refs = reference_list(key) or ''.join(f'<li>{esc(item)}</li>' for item in references)
         content = f'<ol>{refs}</ol>' if refs else '<p>記事末に参考資料の記載がありません。</p>'
         for event in events:
             if event['key'] == key:
                 content += f'<a class="cross" href="timeline.html?track={event["track"]}#{event["id"]}">年表 · {event["date"]} {esc(event["title"])}</a>'
-        books.append(f"""<details class="entry book" id="book-{key}" data-kind="{kind}" data-park="{article['park']}">
+        regions = NOTES.get(key, {}).get('regions', [article['park']])
+        books.append(f"""<details class="entry book" id="book-{key}" data-kind="{kind}" data-park="{' '.join(regions)}">
   <summary><b>{article['number']}</b>{esc(article['tocTitle'])}<small>{note}</small></summary>
   <div>{content}{link_to_article(article, '#sources' if references else '')}</div>
 </details>""")
     sources = []
-    for key in data['sources']:
-        tags = ' '.join(dict.fromkeys(park for edge in data['relations'] if key in edge['sources']
+    for key, source in data['sources'].items():
+        edges = [edge for edge in data['relations'] if key in edge['sources']]
+        if not edges:
+            continue
+        checked = source.get('checked', data['checked'])
+        tags = ' '.join(dict.fromkeys(park for edge in edges
                                      for node in (edge['from'], edge['to']) for park in data['records'][node]['parks']))
-        sources.append(f'<li class="entry" data-kind="相関図の出典" data-park="{tags}">{source_link(data, key)}</li>')
+        sources.append(f'<li class="entry" data-kind="相関図の出典" data-park="{tags}">{source_link(data, key)} <time>{checked}</time></li>')
     return f"""
 <section class="collection">{heading('人物・組織・施設・船舶・出来事・資料・動物', 'Index')}
   <div class="shelves">{''.join(items)}</div>
 </section>
 <section class="collection" id="bibliography">{heading('参考文献・出典目録', 'Bibliography')}
-  <p>記事名を開くと、巻末の参考資料を掲載順に読めます。書誌情報は各記事の表記に従い、原典の内容は未確認です。</p>
+  <p>記事名を開くと、巻末の参考資料を掲載順に読めます。書誌情報と原典の参照日は各記事の表記に従います。</p>
   {''.join(books)}
 </section>
 <section class="collection">{heading('相関図の出典', 'Sources')}
-  <p>関係を調べる際に照合した資料です。確認日 <time>{data['checked']}</time></p>
+  <p>関係を調べる際に照合した資料と確認日です。</p>
   <ul>{''.join(sources)}</ul>
 </section>"""
 
