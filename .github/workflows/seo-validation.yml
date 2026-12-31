@@ -12,10 +12,11 @@ on:
       - "scripts/**"
       - "**.css"
       - "**.js"
-      - "**.jpg"
-      - "**.jpeg"
-      - "**.png"
-      - "**.svg"
+      - "**.[jJ][pP][gG]"
+      - "**.[jJ][pP][eE][gG]"
+      - "**.[pP][nN][gG]"
+      - "**.[sS][vV][gG]"
+      - "**.[wW][eE][bB][pP]"
       - ".github/workflows/seo-validation.yml"
   push:
     branches:
@@ -30,10 +31,11 @@ on:
       - "scripts/**"
       - "**.css"
       - "**.js"
-      - "**.jpg"
-      - "**.jpeg"
-      - "**.png"
-      - "**.svg"
+      - "**.[jJ][pP][gG]"
+      - "**.[jJ][pP][eE][gG]"
+      - "**.[pP][nN][gG]"
+      - "**.[sS][vV][gG]"
+      - "**.[wW][eE][bB][pP]"
       - ".github/workflows/seo-validation.yml"
 
 permissions:
