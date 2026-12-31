@@ -46,6 +46,12 @@ const articles = require('../archive-order.json').groups.flatMap(g => g.articles
         assert.equal(await panel.locator('p').isVisible(), false, url);
         assert.equal(await panel.locator('textarea').isVisible(), false, url);
         assert.ok((await panel.boundingBox()).height <= 56, url);
+        if (width >= 1024) {
+          const [ask, copy, choose] = await Promise.all([link, panel.locator(".rh-copy-inline"), summary].map(el => el.boundingBox()));
+          for (const box of [copy, choose]) {
+            assert.ok(Math.abs(box.y + box.height / 2 - ask.y - ask.height / 2) < 2, url);
+          }
+        }
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, url);
         await summary.press('Enter');
         assert.equal(await panel.locator('p').isVisible(), true, url);
