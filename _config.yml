@@ -1,0 +1,17 @@
+# Keep Pages on main / (root). Only the public site belongs in the build.
+exclude:
+  - .github
+  - docs
+  - scripts
+  - tools
+  - AGENTS.md
+  - AI_GOVERNANCE.md
+  - EDITORIAL_STANDARDS.md
+  - README.md
+
+# Keep static files (including the font attribution notes) byte-for-byte.
+optional_front_matter:
+  enabled: false
+readme_index:
+  enabled: false
+theme: null
