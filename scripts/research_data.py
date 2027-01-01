@@ -1,6 +1,6 @@
 """Build the research index from the existing manifest, article notes and checked relations."""
 from datetime import date
-from html import unescape
+from html import escape, unescape
 import json
 import re
 from urllib.parse import urlsplit
@@ -14,7 +14,7 @@ PARKS = {'tdl': '東京ディズニーランド', 'tds': '東京ディズニー�
 GROUPS = {**PARKS, 'history': '世界のパーク'}
 
 
-def bibliography(html):
+def bibliography(html, *, linked=False):
     """Preserve the wording and order of each article's numbered source lists."""
     note = re.search(r'<details\b[^>]*class="source-note"[^>]*>(.*?)</details>', html, re.S)
     if not note:
@@ -22,7 +22,26 @@ def bibliography(html):
     items = re.findall(r'<li\b[^>]*>(.*?)</li>', note[1], re.S)
     if not items or 'id="sources"' not in note[0]:
         raise ValueError('Expected numbered references and a sources anchor')
-    return [unescape(re.sub('<[^>]+>', '', item)).strip() for item in items]
+    def plain(fragment):
+        return unescape(re.sub('<[^>]+>', '', fragment))
+
+    if not linked:
+        return [plain(item).strip() for item in items]
+    rendered = []
+    anchor = re.compile(r'<a\s+href="([^"]+)"[^>]*>(.*?)</a>', re.S)
+    for item in items:
+        parts = []
+        end = 0
+        for match in anchor.finditer(item):
+            url = unescape(match[1])
+            if not url.startswith('https://') or not urlsplit(url).hostname:
+                continue
+            parts.append(escape(plain(item[end:match.start()])))
+            parts.append(f'<a href="{escape(url)}" rel="noreferrer">{escape(plain(match[2]))}</a>')
+            end = match.end()
+        parts.append(escape(plain(item[end:])))
+        rendered.append(''.join(parts).strip())
+    return rendered
 
 
 def article_index():
