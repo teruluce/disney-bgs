@@ -10,7 +10,7 @@ from pathlib import Path
 from string import Template
 
 from build_archive import ROOT, BASE_URL
-from research_data import KINDS, PARKS, GROUPS, load
+from research_data import KINDS, PARKS, GROUPS, bibliography, load
 
 TEMPLATE = Path(__file__).with_name('research-page.template')
 GRAPH = """
@@ -148,7 +148,10 @@ def archives(data, articles, events):
         references = article['references']
         kind = '参考文献・出典' if references else '出典未確認'
         note = f'{len(references)}件' if references else kind
-        refs = reference_list(key) or ''.join(f'<li>{esc(item)}</li>' for item in references)
+        refs = reference_list(key)
+        if not refs and references:
+            html = (ROOT / article['url']).read_text(encoding='utf-8')
+            refs = ''.join(f'<li>{item}</li>' for item in bibliography(html, linked=True))
         content = f'<ol>{refs}</ol>' if refs else '<p>記事末に参考資料の記載がありません。</p>'
         for event in events:
             if event['key'] == key:
