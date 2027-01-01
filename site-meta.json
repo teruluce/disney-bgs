@@ -1,12 +1,12 @@
 {
-  "checkedDate": "2026-12-29",
+  "checkedDate": "2027-01-02",
   "newWindowDays": 30,
   "articles": [
     {
       "fileNo": "L01",
       "href": "bgs-tdlhistory.html",
       "title": "TDL History",
-      "updated": "2026-12-26"
+      "updated": "2027-01-02"
     },
     {
       "fileNo": "L02",
@@ -42,7 +42,7 @@
       "fileNo": "L07",
       "href": "bgs-sm.html",
       "title": "Splash Mountain",
-      "updated": "2026-11-22"
+      "updated": "2027-01-02"
     },
     {
       "fileNo": "L08",
@@ -60,7 +60,7 @@
       "fileNo": "L10",
       "href": "bgs-bb.html",
       "title": "Beauty and the Beast",
-      "updated": "2026-11-24"
+      "updated": "2027-01-02"
     },
     {
       "fileNo": "L11",
@@ -84,7 +84,7 @@
       "fileNo": "S02",
       "href": "bgs-spatial-epic.html",
       "title": "Spatial Epic",
-      "updated": "2026-11-24"
+      "updated": "2027-01-02"
     },
     {
       "fileNo": "S03",
@@ -144,7 +144,7 @@
       "fileNo": "S12",
       "href": "bgs-sindbad.html",
       "title": "Sindbad’s Storybook Voyage",
-      "updated": "2026-11-24"
+      "updated": "2027-01-02"
     },
     {
       "fileNo": "S13",
@@ -162,7 +162,7 @@
       "fileNo": "W01",
       "href": "bgs-genesis.html",
       "title": "A World of Stories",
-      "updated": "2026-12-26"
+      "updated": "2027-01-02"
     }
   ]
 }
