@@ -27,10 +27,7 @@ REQUIRED_META = (
 SHARE_IMAGES = (("property", "og:image"), ("name", "twitter:image"))
 # These dates predate publishing dateModified consistently. A later edit
 # must synchronize all three fields and remove the corresponding entry.
-LEGACY_ARTICLE_DATES = {
-    "bgs-origins.html": date(2026, 11, 21),
-    "bgs-portdiscovery.html": date(2026, 11, 21),
-}
+LEGACY_ARTICLE_DATES = {}
 
 class PageParser(HTMLParser):
     def __init__(self):
